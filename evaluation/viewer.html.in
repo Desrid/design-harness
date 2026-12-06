@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Слепое сравнение · три задачи</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#192322;font:16px/1.45 system-ui,sans-serif}main{max-width:1360px;margin:auto;padding:28px clamp(14px,3vw,48px) 60px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.055em;font-weight:650;margin:0}h2{font-size:20px;margin:0}p{margin:8px 0 16px}.tasks,.bar,.choices,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tasks{margin:20px 0;padding-bottom:16px;border-bottom:1px solid #bec9c5}button,select,input,textarea{font:inherit}button,select{background:white;color:inherit;border:1px solid #9faea8;border-radius:4px;padding:8px 12px;cursor:pointer}button[aria-pressed=true],button.strong{background:#214f45;color:white;border-color:#214f45}button:hover{background:#e5ebe8}button[aria-pressed=true]:hover,button.strong:hover{background:#173f36}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #185a9a;outline-offset:2px}button:disabled{opacity:.55;cursor:default}.bar{justify-content:space-between;margin:16px 0 10px}.viewer{background:white;border:1px solid #c1ccc6;overflow:auto;max-height:76vh;text-align:center}.viewer img{display:block;width:100%;height:auto;margin:auto}.viewer img.mobile{max-width:390px}.ballot{margin-top:24px;padding-top:16px;border-top:1px solid #bec9c5}.choices{margin:12px 0}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.fields label{display:grid;gap:4px}textarea{width:100%;border:1px solid #9faea8;border-radius:4px;resize:vertical;min-height:65px;padding:8px}details{margin-top:8px}summary{cursor:pointer}.actions{margin-top:16px}dialog{border:0;padding:0;width:min(1440px,96vw);height:94vh}dialog::backdrop{background:#14231ed9}dialog form{text-align:right;padding:8px}iframe{width:100%;height:calc(100% - 60px);border:0}#status{color:#375348}#brief{white-space:pre-line}.scene{display:flex;gap:8px;align-items:center}#instructions{max-width:74ch}
+</style></head><body><main>
+<h1>Слепое сравнение</h1><p id="instructions">В каждой задаче сравните A и B на одинаковых данных. Можно выбрать оба наравне или отклонить оба. Запишите, что пришлось бы исправить, и сохраните оценки в файл.</p>
+<nav class="tasks" aria-label="Задачи"></nav><h2 id="title"></h2><details><summary>Исходное задание</summary><p id="brief"></p></details>
+<div class="bar"><div class="choices" id="variants"></div><label class="scene">Состояние <select id="scene"></select></label><button id="open">Открыть рабочий макет</button></div>
+<div class="viewer"><img id="shot" alt=""></div>
+<section class="ballot"><h2>Ваш выбор</h2><div class="choices" id="votes"></div>
+<div class="fields"><label>Основание выбора<textarea id="why"></textarea></label><label>Что исправить в A<textarea id="fixA"></textarea></label><label>Что исправить в B<textarea id="fixB"></textarea></label></div>
+<div class="actions"><button id="next">Следующая задача</button><button class="strong" id="save">Скачать оценки</button><span id="status" role="status"></span></div></section>
+<dialog id="modal"><form method="dialog"><button>Закрыть макет</button></form><iframe id="live" title="Рабочий макет" sandbox="allow-scripts allow-forms"></iframe></dialog>
+</main><script id="payload" type="application/json">PAYLOAD</script><script>
+const data=JSON.parse(document.getElementById('payload').textContent), $=id=>document.getElementById(id);
+const entry=()=>({vote:'',why:'',fixA:'',fixB:''}), key='desrid-blind-'+data.round;
+let answers=Object.fromEntries(data.tasks.map(t=>[t.id,entry()])), index=0, variant='A', scene=0;
+try{const old=JSON.parse(localStorage.getItem(key));if(old && data.tasks.every(t=>old[t.id]))answers=old}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify(answers))}catch{}status()}
+function status(){const n=data.tasks.filter(t=>answers[t.id].vote&&answers[t.id].why.trim()).length;$('status').textContent=n+' из '+data.tasks.length+' оценено';$('save').disabled=n!==data.tasks.length}
+function button(parent,label,selected,cb){const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(selected));b.onclick=cb;parent.append(b)}
+function view(){
+ const task=data.tasks[index],answer=answers[task.id];$('title').textContent=task.title;$('brief').textContent=task.brief;
+ const nav=document.querySelector('nav');nav.replaceChildren();data.tasks.forEach((t,i)=>button(nav,t.short,i===index,()=>{index=i;scene=0;variant='A';view()}));
+ $('variants').replaceChildren();for(const id of Object.keys(task.variants))button($('variants'),id==='ref'?'Эталон':id,variant===id,()=>{variant=id;view()});
+ $('scene').replaceChildren();task.scenes.forEach((v,i)=>$('scene').add(new Option(v,String(i))));$('scene').value=String(scene);
+ const visual=task.variants[variant];$('shot').src=visual.shots[scene];$('shot').classList.toggle('mobile',task.scenes[scene].includes('390'));$('shot').alt=task.short+', '+variant+', '+task.scenes[scene];document.querySelector('.viewer').scrollTop=0;
+ $('votes').replaceChildren();for(const [id,title] of [['A','A'],['B','B'],['tie','Равноценны'],['neither','Оба требуют переделки']])button($('votes'),title,answer.vote===id,()=>{answer.vote=id;persist();view()});
+ for(const field of ['why','fixA','fixB']){$(field).value=answer[field];$(field).oninput=()=>{answer[field]=$(field).value;persist()}}
+ status();
+}
+$('scene').onchange=()=>{scene=Number($('scene').value);view()};$('next').onclick=()=>{index=(index+1)%data.tasks.length;variant='A';scene=0;view();window.scrollTo(0,0)};
+let liveUrl='';
+$('open').onclick=()=>{liveUrl=URL.createObjectURL(new Blob([data.tasks[index].variants[variant].html],{type:'text/html;charset=utf-8'}));$('live').src=liveUrl;$('modal').showModal()};
+$('modal').onclose=()=>{$('live').src='about:blank';URL.revokeObjectURL(liveUrl);liveUrl='';$('open').focus()};
+$('save').onclick=()=>{const blob=new Blob([JSON.stringify({schema:1,round:data.round,answers},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='desrid-votes-'+data.round+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};view();
+</script></body></html>

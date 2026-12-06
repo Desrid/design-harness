@@ -1,0 +1,59 @@
+{
+  "viewport": [
+    1280,
+    600
+  ],
+  "dpr": 1,
+  "boxes": {
+    "copy": {
+      "left": 189,
+      "top": 159.390625,
+      "right": 720.921875,
+      "bottom": 205.765625,
+      "width": 531.921875,
+      "height": 46.375,
+      "centerX": 454.9609375,
+      "centerY": 182.578125
+    },
+    "button": {
+      "left": 732.921875,
+      "top": 159.390625,
+      "right": 839,
+      "bottom": 191.390625,
+      "width": 106.078125,
+      "height": 32,
+      "centerX": 785.9609375,
+      "centerY": 175.390625
+    },
+    "steps": {
+      "left": 851,
+      "top": 159.390625,
+      "right": 1091,
+      "bottom": 208.234375,
+      "width": 240,
+      "height": 48.84375,
+      "centerX": 971,
+      "centerY": 183.8125
+    },
+    "marker": {
+      "left": 851,
+      "top": 167.390625,
+      "right": 867,
+      "bottom": 183.390625,
+      "width": 16,
+      "height": 16,
+      "centerX": 859,
+      "centerY": 175.390625
+    },
+    "summary": {
+      "left": 164,
+      "top": 296.390625,
+      "right": 1116,
+      "bottom": 319.578125,
+      "width": 952,
+      "height": 23.1875,
+      "centerX": 640,
+      "centerY": 307.984375
+    }
+  }
+}

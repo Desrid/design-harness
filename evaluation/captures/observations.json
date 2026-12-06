@@ -1,0 +1,37 @@
+{
+  "desk-one": {
+    "initialRows": 6,
+    "filteredRows": 1,
+    "detail": true,
+    "restored": true,
+    "externalRequests": 0
+  },
+  "desk-two": {
+    "initialRows": 6,
+    "filteredRows": 1,
+    "detail": true,
+    "restored": true,
+    "externalRequests": 0
+  },
+  "story-one": {
+    "mobileOverflow": false,
+    "anchor": true,
+    "allParagraphs": true,
+    "externalRequests": 0
+  },
+  "story-two": {
+    "mobileOverflow": false,
+    "anchor": true,
+    "allParagraphs": true,
+    "externalRequests": 0
+  },
+  "fix-one": {
+    "externalRequests": 0
+  },
+  "fix-two": {
+    "externalRequests": 0
+  },
+  "fix-ref": {
+    "externalRequests": 0
+  }
+}

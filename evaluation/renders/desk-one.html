@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявки на монтаж · 12 декабря</title>
+<style>
+:root{color-scheme:light;--ink:#172e29;--muted:#5e6b65;--line:#d4dad3;--paper:#f4f5ef;--red:#a42e22}
+*{box-sizing:border-box}
+body{margin:0;min-width:880px;background:var(--paper);color:var(--ink);font:15px/1.4 "Segoe UI",Arial,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #197a9d;outline-offset:3px}
+.wrap{width:min(1360px,100%);padding:0 4.4%;margin:auto}
+.mast{background:#19362f;color:#f5f7ea}
+.mast .wrap,.identity,.date,.heading,.filters,.filter,.badge,.detail-head{display:flex;align-items:center}
+.mast .wrap{height:55px;justify-content:space-between}
+.identity{gap:12px;font-weight:600;letter-spacing:.01em}
+.brand{width:26px;height:26px;color:#c5e29b}
+.date{gap:9px;font-size:14px;font-weight:500}
+svg{display:block;flex-shrink:0}
+.heading{padding:42px 0 29px;gap:16px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(38px,3.8vw,56px);line-height:1.04;font-weight:650;letter-spacing:-.05em}
+.filters{gap:5px;margin:0 0 21px;flex-wrap:wrap}
+.filter{border:1px solid #c9d1c8;background:transparent;border-radius:6px;gap:9px;padding:7px 12px;min-height:36px;font-size:14px;font-weight:550}
+.filter:hover{background:#e5e9e1}
+.filter[aria-pressed=true]{color:white;border-color:#244b3e;background:#244b3e}
+.filter span{background:#e0e5dc;border-radius:4px;padding:0 5px;font:12px/18px Consolas,monospace;color:#415549}
+.filter[aria-pressed=true] span{color:white;background:#446453}
+.list{overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+col.num{width:12%}col.site{width:27%}col.time{width:12%}col.status{width:21%}col.arrow{width:45px}
+th,td{padding:0 16px}
+th:first-child,td:first-child{padding-left:22px}
+th{height:38px;background:#e9ede6;color:#536258;font-size:12px;font-weight:600}
+td{height:59px;border-top:1px solid #e0e5dd}
+tbody tr{cursor:pointer}
+tbody tr:hover,tbody tr:focus-within{background:#f2f6ef}
+tbody tr.late{background:#fff3ec}
+tbody tr.late:hover,tbody tr.late:focus-within{background:#fceade}
+tr.late td:first-child{box-shadow:inset 4px 0 #c9533d}
+.id,.time-text,.detail-value.code{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.id{font-size:15px;color:#43594e}
+.late .id,.late .time-text{color:#8f3428}
+.object{font-weight:620;font-size:16px}
+.badge{display:inline-flex;gap:7px;font-size:13px;font-weight:600;border-radius:5px;padding:4px 9px;white-space:nowrap}
+.s0{color:#973021;background:#f8dcd0}.s1{color:#245d72;background:#e2eef2}.s2{color:#49624e;background:#e9eee4}
+.open{display:grid;place-items:center;width:30px;height:30px;background:transparent;border:0;border-radius:4px;color:#66776a}
+td:last-child{padding:0 11px 0 0}
+.open:hover{background:#dce4d9}
+dialog{position:fixed;inset:0 0 0 auto;margin:0;width:min(460px,48vw);max-width:100%;height:100%;max-height:100%;border:0;border-left:1px solid var(--line);padding:0;background:#f9faf5;color:var(--ink);box-shadow:-10px 0 42px #192c261a}
+dialog::backdrop{background:#10231e65}
+.detail-head{height:55px;justify-content:space-between;padding:0 26px;background:#19362f;color:white;font-size:14px;font-weight:550}
+.close{display:grid;place-items:center;border:1px solid #678074;border-radius:5px;width:30px;height:30px;color:white;background:transparent;font-size:21px;line-height:1}
+.details{padding:30px}
+.details h2{font-size:32px;line-height:1.15;letter-spacing:-.04em}
+dl{margin:26px 0}
+.field{display:grid;grid-template-columns:42% 1fr;align-items:center;min-height:56px;border-top:1px solid var(--line)}
+.field:last-child{border-bottom:1px solid var(--line)}
+dt{color:#596a60;font-size:14px}dd{margin:0;font-weight:550}
+.back{display:flex;align-items:center;gap:9px;background:#244b3e;color:white;border:0;border-radius:6px;padding:9px 14px}
+@media(max-height:700px){.heading{padding:23px 0 19px}h1{font-size:40px}.filters{margin-bottom:16px}td{height:51px}.mast .wrap{height:48px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap"><div class="identity"><svg class="brand" viewBox="0 0 26 26" fill="currentColor" aria-hidden="true"><path d="M1 2h10v9H1zM14 2h10v5H14zM14 10h10v14H14zM1 14h10v10H1z"/></svg>Рабочий экран смены</div><div class="date"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 2.5v5m9-5v5m-13 3.5h17"/></svg>12 декабря</div></div></header>
+<main class="wrap"><div class="heading"><h1>Заявки на монтаж</h1></div>
+<div class="filters" role="group" aria-label="Фильтр по статусу" id="filters"></div>
+<div class="list"><table aria-label="Заявки на монтаж"><colgroup><col class="num"><col class="site"><col class="time"><col class="status"><col><col class="arrow"></colgroup><thead><tr><th>Номер</th><th>Объект</th><th>Время</th><th>Статус</th><th>Ответственный</th><th aria-label="Детали"></th></tr></thead><tbody id="rows"></tbody></table></div></main>
+<dialog id="panel" aria-labelledby="detailTitle"><div class="detail-head">Детали заявки<button type="button" class="close" aria-label="Закрыть">×</button></div><div class="details"><h2 id="detailTitle"></h2><dl id="fields"></dl><button type="button" class="back"><span aria-hidden="true">←</span>К списку</button></div></dialog>
+<script>
+const statuses=['Просрочена','В работе','Назначена'];
+const requests=[
+  [1048,'Склад Северный','09:00',0,'Елена Миронова'],
+  [1051,'Школа № 18','10:30',1,'Иван Левин'],
+  [1053,'Архив на Лесной','11:15',2,'Антон Белый'],
+  [1055,'Корпус Б','12:00',2,'Елена Миронова'],
+  [1058,'Депо','13:15',1,'Иван Левин'],
+  [1060,'Галерея','14:30',2,'Антон Белый']
+];
+const filters=document.querySelector('#filters'), rows=document.querySelector('#rows'), panel=document.querySelector('#panel');
+const marks=['<path d="M6 1.5 11 10H1z"/><path d="M6 4v2.6m0 1v1"/>','<circle cx="6" cy="6" r="4.4"/><path d="M6 3.1v3l2 1"/>','<rect x="2" y="2.6" width="8" height="7.5" rx="1"/><path d="M4 1v3m4-3v3M2 5h8"/>'];
+function badge(status){return '<span class="badge s'+status+'"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true">'+marks[status]+'</svg>'+statuses[status]+'</span>'}
+let active=-1, opener=null;
+function renderList(){
+  filters.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.value)===active)));
+  rows.innerHTML=requests.filter(item=>active===-1||item[3]===active).map(([id,site,time,status,owner])=>
+    '<tr data-id="'+id+'" class="'+(status===0?'late':'')+'"><td class="id">№ '+id+'</td><td class="object">'+site+'</td><td class="time-text">'+time+'</td><td>'+badge(status)+'</td><td>'+owner+'</td><td><button class="open" aria-label="Открыть заявку № '+id+'"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></td></tr>'
+  ).join('');
+}
+['Все','Просрочена','В работе','Назначена'].forEach((label,index)=>{
+  const status=index-1,button=document.createElement('button');
+  button.type='button';button.className='filter';button.value=status;
+  button.innerHTML=label+' <span>'+(status===-1?requests.length:requests.filter(item=>item[3]===status).length)+'</span>';
+  button.addEventListener('click',()=>{active=status;renderList()});filters.append(button);
+});
+function openDetails(id){
+  const [number,site,time,status,owner]=requests.find(item=>item[0]===id);
+  opener=rows.querySelector('[data-id="'+id+'"] .open');
+  document.querySelector('#detailTitle').textContent=site;
+  const values=['№ '+number,site,time,badge(status),owner];
+  document.querySelector('#fields').innerHTML=['Номер','Объект','Время','Статус','Ответственный'].map((name,i)=>'<div class="field"><dt>'+name+'</dt><dd class="detail-value '+(i===0||i===2?'code':'')+'">'+values[i]+'</dd></div>').join('');
+  panel.showModal();
+}
+rows.addEventListener('click',event=>{const row=event.target.closest('tr');if(row)openDetails(Number(row.dataset.id))});
+panel.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>panel.close()));
+panel.addEventListener('click',event=>{if(event.target===panel&&event.clientX<panel.getBoundingClientRect().left)panel.close()});
+panel.addEventListener('close',()=>opener?.focus());
+renderList();
+</script>
+</body>
+</html>

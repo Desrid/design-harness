@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+node_modules/
+.venv/
+.env
+.env.*
+evaluation/private/
+desrid-votes-*.json
