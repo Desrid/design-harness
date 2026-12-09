@@ -1,6 +1,6 @@
 # Desrid Design Harness
 
-Инструмент помогает начать с задачи человека и материала, выбрать подходящие правила и проверить первый результат до тиражирования. Внутри — оркестратор, пять мастер-навыков, 36 карточек, 12 профилей и шесть независимо выбираемых сред. Для работы без Python приложи Desrid-Design-Guide.md к брифу или скопируй шесть папок из skills в .agents/skills (Codex) либо .claude/skills (Claude Code). Для CLI требуется Python 3.8 или новее.
+Инструмент помогает начать с задачи человека и материала, выбрать подходящие правила и проверить первый результат до тиражирования. Внутри — оркестратор, пять мастер-навыков, 37 карточек, 12 профилей и шесть независимо выбираемых сред. Для работы без Python приложи Desrid-Design-Guide.md к брифу или скопируй шесть папок из skills в .agents/skills (Codex) либо .claude/skills (Claude Code). Для CLI требуется Python 3.8 или новее.
 
 ## Быстрый старт
 
@@ -30,6 +30,7 @@ python desrid_design.py plan editorial --focus media
 python desrid_design.py plan commerce --env kiosk phone
 python desrid_design.py plan product --env phone --focus locale
 python desrid_design.py stress --kind commerce locale
+python desrid_design.py scale --base 16
 python desrid_design.py sources
 python desrid_design.py font "Golos Text" --weights 400 600
 ```
@@ -55,6 +56,6 @@ python desrid_design.py font "Golos Text" --weights 400 600
 
 Для дополнительной проверки в Chromium есть tests/browser.cjs. Запускай `node tests/browser.cjs` в среде с Playwright. При необходимости укажи PLAYWRIGHT_MODULE и CHROMIUM_PATH. Прогон открывает локальный пример, проверяет мышь, клавиатуру, кириллицу, два исхода записи и обновляет снимок.
 
-Для живой веб-страницы `python desrid_design.py probe` печатает диагностическое выражение JavaScript. Выполни его в консоли страницы или через browser evaluate. Оно считывает размеры, зоны вертикального скролла, изображения без alt и кандидаты на кнопки без имени. Для фокуса, доступных имён, контраста и художественной оценки нужны соответствующие проверки на самом результате.
+Для живой веб-страницы `python desrid_design.py probe` печатает диагностическое выражение JavaScript. Выполни его в консоли страницы или через browser evaluate. Оно считывает размеры, зоны вертикального скролла, изображения без alt и кандидаты на кнопки без имени. После загрузки шрифтов выполни её на узкой и широкой версии: `possibleHangingWords` показывает кандидатов с фактическим переносом, `possibleHeadingStops` — заголовки с одиночной точкой. Сокращения и текстовые роли проверяются по контексту. Браузерный тест: `node tests/typography.cjs` в той же среде с Playwright. Для фокуса, доступных имён, контраста и художественной оценки нужны соответствующие проверки на самом результате.
 
 При новой правке запиши в проекте исходник, изменение, границу применимости и наблюдаемый критерий. Для изменения общей системы редактируй `src/catalog.json`, поведение CLI — в `src/desrid_design.py`, веб-пробу — в `src/probe.js`. Из корня выполни `python build.py`, затем `python verify.py`. Так переносимый файл и читаемые навыки получат одну версию правил.

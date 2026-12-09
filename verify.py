@@ -54,6 +54,16 @@ def verify():
         assert "getBoundingClientRect" in call(isolated, "measure")
         snap = {"viewport":[1280,600],"dpr":1,"boxes":{"button":{"top":20,"right":40,"centerY":30},"steps":{"left":52,"centerY":30}}}
         import json
+        scale = json.loads(call(isolated, "scale"))
+        assert scale[:10] == [0, 2, 4, 6, 10, 16, 26, 42, 68, 110]
+        for base in (2, 15, 16, 20, 4096):
+            sizes = json.loads(call(isolated, "scale", "--base", base))
+            assert sizes == sorted(set(sizes)) and all(type(n) is int and n % 2 == 0 for n in sizes)
+        call(isolated, "scale", "--base", "15.5", ok=False)
+        call(isolated, "scale", "--base", 0, ok=False)
+        for profile in portable["PROFILES"]:
+            assert portable["pick"](profile, "new", [])[:4] == ["copy", "type", "scale", "spacing"]
+        assert portable["pick"]("widget", "fix", ["spacing"]) == ["spacing"]
         first, second = folder / "first.json", folder / "second.json"
         first.write_text(json.dumps(snap),encoding="utf-8")
         second.write_text(json.dumps(snap),encoding="utf-8")

@@ -31,9 +31,22 @@ def unique(items):
     return list(dict.fromkeys(items))
 
 
+def size_scale(base=16):
+    if not 2 <= base <= 4096:
+        raise ValueError("База должна быть целым числом от 2 до 4096.")
+    phi = (1 + math.sqrt(5)) / 2
+    sizes = {0}
+    for step in range(-16, 11):
+        raw = base * phi ** step
+        sizes.add(2 * math.floor((raw + 1) / 2))
+    return sorted(sizes)
+
+
 def card(key):
     item = ATOMS[key]
     steps = "\n".join(f"{i}. {s}" for i, s in enumerate(item["steps"], 1))
+    if key == "scale":
+        steps += "\n\nШкала при базе 16 px: " + ", ".join(map(str, size_scale())) + " px."
     return f"# {item['title']}\n\n{item['when']}\n\n{steps}\n\n**Принцип**\n\n{item['principle']}\n\n**Проверка**\n\n{item['check']}\n"
 
 
@@ -68,7 +81,7 @@ def pick(profile, mode, focus):
         if not focus:
             raise ValueError("Для точечной правки укажите хотя бы одну карточку через --focus.")
         return unique(focus)
-    extra = {"redesign": ["fidelity", "existing-system"], "extend": ["existing-system","components"], "audit": ["critique","render-review"]}.get(mode, [])
+    extra = {"new": ["copy", "type", "scale", "spacing"], "redesign": ["fidelity", "existing-system"], "extend": ["existing-system","components"], "audit": ["critique","render-review"]}.get(mode, [])
     if profile in ("brand", "series", "deck") and mode == "extend":
         extra = ["fidelity"]
     return unique(extra + PROFILES[profile][3].split() + focus)
@@ -123,8 +136,8 @@ def skill_files():
         body.append(handoff)
         files[f"{name}/SKILL.md"] = front(name, description, "\n\n".join(body))
     guide += ["", "## Стартовые маршруты", ""]
-    for name, question, sample, route in PROFILES.values():
-        links = ", ".join(f"[{ATOMS[key]['title']}](../{atom_path(key)})" for key in route.split())
+    for profile, (name, question, sample, _) in PROFILES.items():
+        links = ", ".join(f"[{ATOMS[key]['title']}](../{atom_path(key)})" for key in pick(profile, "new", []))
         guide.append(f"- **{name}**. {question} {sample} {links}.")
     guide += ["", "## Среды использования", ""]
     guide += [f"- **{title}**. {challenge}" for title, challenge in DATA["environments"].values()]
@@ -250,6 +263,8 @@ def main():
     font.add_argument("--weights", nargs="+", type=int, default=[400])
     sub.add_parser("probe", help="вывести JavaScript для диагностики открытого веб-экрана")
     sub.add_parser("measure", help="функция browser evaluate для снимка геометрии")
+    scale = sub.add_parser("scale", help="целые чётные размеры по золотому сечению для макета")
+    scale.add_argument("--base", type=int, default=16)
     stress = sub.add_parser("stress", help="показать входные данные и ожидаемое поведение")
     stress.add_argument("--kind", choices=DATA["stress_cases"], nargs="+", default=[])
     check = sub.add_parser("compare", help="сравнить два JSON-снимка measure")
@@ -287,6 +302,8 @@ def main():
         print(PROBE)
     elif args.action == "measure":
         print(DATA["measure"])
+    elif args.action == "scale":
+        print(json.dumps(size_scale(args.base)))
     elif args.action == "stress":
         print(stress_cases(args.kind))
     elif args.action == "compare":

@@ -9,7 +9,7 @@ import tempfile
 from pathlib import Path
 from urllib.parse import quote_plus
 
-DATA = {'version': '3.1',
+DATA = {'version': '3.2',
  'revision': 'Перед правкой назови изменяемый файл или экран, конкретный элемент и разрешённое изменение. '
              'Отдельно укажи, что должно остаться на месте и что допустимо сдвинуть. При повторном замечании '
              'воспроизведи его на текущей версии; если просят вернуть одну деталь, восстанови её из нужной '
@@ -135,7 +135,11 @@ DATA = {'version': '3.1',
                               'ошибкой либо требованием доступности. Выполни тест удаления. Для '
                               'надзаголовков, введений и поясняющих описаний требуется явное ТЗ.',
                               'Дай кнопке короткий глагол с объектом. Ошибка сообщает, что произошло, и '
-                              'какой шаг доступен. Опиши пользу словами человека, работающего с продуктом.',
+                              'какой шаг доступен. Опиши пользу словами человека, работающего с продуктом. У '
+                              'самостоятельного заголовка и подзаголовка убери конечную повествовательную '
+                              'точку. Сохраняй смысловые ?, !, многоточие, точки внутри текста и сокращений. '
+                              'Если сокращение с точкой завершает редактируемый заголовок, по возможности '
+                              'раскрой его. Обычный лид и текст абзаца сохраняют пунктуацию.',
                               'При адаптации готового прототипа сохрани подписи, числа, порядок и единицы. В '
                               'кейсе различай фактическую метрику и целевую. Данные для прототипа явно '
                               'оговори в сдаче.'],
@@ -154,19 +158,46 @@ DATA = {'version': '3.1',
                               'подписью отдельно укажи выравнивание по верхнему краю, базовой линии или '
                               'центру оптической фигуры.',
                               'Задай переход при фактическом столкновении содержимого. Проверь ширину '
-                              'непосредственно до и после перехода.'],
+                              'непосредственно до и после перехода. Назначай фиксированные поля, '
+                              'межколонники и ширины по шкале scale. Остаток в резиновой сетке получает '
+                              'гибкая колонка; проверяй порядок групп на обеих сторонах перехода.'],
                     'check': 'Наложи направляющие на целевой экран. Любое отклонение должно поддерживать '
                              'намеренное чтение или оптически компенсировать форму.',
                     'principle': 'Выравнивай сущности, которые человек сравнивает взглядом. Изображение и '
                                  'длинный текст могут иметь разные границы при общей опорной оси.'},
+           'scale': {'group': 'system',
+                     'title': 'Золотое сечение и целые размеры',
+                     'when': 'Первая сетка размеров или расширение набора токенов.',
+                     'steps': ['Для каждой семьи задай целую базу B и целые номера ступеней n. Рассчитай B × '
+                               'φⁿ от исходной базы для каждой ступени, затем округли к ближайшему чётному '
+                               'целому. При равном расстоянии выбери большее. Повторы объедини, ноль '
+                               'зарезервируй для отсутствующего отступа или скругления.',
+                               'Назначь из шкалы кегли, высоты строк, padding, gap, поля и межколонники, '
+                               'фиксированные ширины и высоты, радиусы, толщины и оптические смещения. '
+                               'Например, при базе 16 основной текст 16 px, подзаголовок 26 px, заголовок 42 '
+                               'px. Для высоты строки допустима отдельная база: при 20 px доступны 20, 32 и '
+                               '52 px. Проверь чтение живого абзаца, при необходимости выбери другую '
+                               'ступень.',
+                               'В токены и макеты записывай готовые целые значения. Деление пространства '
+                               'гибкой сеткой или пользовательский зум может дать браузеру дробную '
+                               'координату: проверяй отдельно назначенные размеры и фактическую группировку. '
+                               'Существующий обязательный размер из ТЗ имеет приоритет; интерфейсные SVG '
+                               'остаются 16, 24 или 32 px. Область нажатия выбирай следующей подходящей '
+                               'ступенью с учётом задачи.'],
+                     'principle': 'Золотое сечение строит ряд кандидатов. Связь между элементами определяет, '
+                                  'какая ступень нужна в каждом месте.',
+                     'check': 'Проверь таблицу токенов на дроби, повторы и нечётные значения новых размеров. '
+                              'Сверь значения компонентов с таблицей, на контрольной ширине оцени переносы и '
+                              'иерархию вложений.'},
            'spacing': {'group': 'system',
                        'title': 'Отступы, вложенность и плотность',
                        'when': 'Локальный отступ, карточка, панель, переключатель, общий ритм.',
-                       'steps': ['Раздели три расстояния: между связанными элементами, от содержимого до '
-                                 'границы, между независимыми группами. Начни с токенов проекта. Для новой '
-                                 'системы попробуй 4/8/12/16/24/32 и 2 px для оптической поправки; оставь '
-                                 'только нужные ступени. Если в системе уже принята модульная шкала или '
-                                 'пропорция φ, начинай с её токенов; оптическую правку обоснуй измерением.',
+                       'steps': ['Начни со смысла. Определи ближайшую пару, соседнюю группу и ось сравнения. '
+                                 'Отступ до своего элемента должен быть меньше отступа до конкурирующего '
+                                 'соседа. Равные расстояния подходят равноправным объектам. Выбирай целые '
+                                 'чётные значения из карточки scale. Внутренний отступ контейнера и '
+                                 'промежуток между контейнерами решают разные задачи; видимая подложка уже '
+                                 'группирует содержимое.',
                                  'Измеряй расстояние от видимых границ. У степпера выровняй центры кругов, у '
                                  'соседнего многострочного блока — начало текста. Учитывай внутренний '
                                  'padding отдельно от внешнего gap.',
@@ -178,10 +209,16 @@ DATA = {'version': '3.1',
                                  'соединительной линии — место стыка с первым маркером. При смене режима '
                                  'сравни стык, ось и верх текста по отдельности. Число из замечания '
                                  'относится к указанной паре элементов.'],
-                       'check': 'Подставь одну и три строки, переключи оба режима, измерь промежуток и ось '
-                                'повторно. Проверь, что контроль достижим на коротком экране.',
-                       'principle': 'Стабильная оптическая ось должна переживать замену короткой подписи '
-                                    'длинной. Измеряй внешний gap отдельно от внутреннего padding.'},
+                       'check': 'На первом экране измерь зазоры внутри пары и до ближайшей чужой группы. В '
+                                'форме попробуй 6 px от подписи до поля, 16 px между полями, 26 px между '
+                                'разделами. Покажи ошибку, растяни подпись до трёх строк и повтори. У '
+                                'видимых рамок сравни также расстояния от содержимого до границ. Выбери '
+                                'другие ступени, если глаз всё ещё объединяет соседей неверно.',
+                       'principle': 'Применяй правило последовательно внутри каждой группы. Заголовок ближе '
+                                    'к своему абзацу, подпись — к своему полю или изображению, ошибка — к '
+                                    'своему полю, иконка — к своему действию. Сверяй связи по вертикали и '
+                                    'горизонтали. Одинаковая базовая линия в соседней колонке может создать '
+                                    'ложную пару.'},
            'type': {'group': 'system',
                     'title': 'Шрифты, иерархия и набор',
                     'when': 'Выбор гарнитуры, длинные русские подписи, числа.',
@@ -193,19 +230,25 @@ DATA = {'version': '3.1',
                               'важны различимые метки и стабильные табличные цифры. На обложке допускай '
                               'выразительный масштаб, проверяя самую длинную строку. Избегай имитации '
                               'жирности обводкой.',
-                              'Для русского отображаемого текста связывай короткий предлог со следующим '
-                              'словом, число с единицей, инициалы с фамилией. Сохрани возможность переноса '
-                              'остальной фразы и оригинал данных в полях, поиске, URL и экспорте. Проверь '
-                              'связь и на границе вложенных тегов. Если заголовок заканчивается короткой '
-                              'строкой, сравни варианты в живом размере; уменьшение кегля ради плотного '
-                              'прямоугольника может ухудшить чтение.',
+                              'Готовь русский отображаемый текст при первом наполнении. Свяжи короткие '
+                              'предлоги и союзы со следующим словом неразрывным пробелом U+00A0: «в\xa0'
+                              'проекте», «на\xa0экране», «и\xa0позже». Удерживай число с единицей («24\xa0'
+                              'км»), номер со значением («№\xa012»), инициалы с фамилией. Используй внешние '
+                              '«ёлочки», различай дефис и тире, убери сдвоенные пробелы. Сохраняй исходные '
+                              'значения в поиске, полях, коде и URL. Проверь также границу ссылки и обычного '
+                              'текста.',
                               'Для подбора или подключения по запросу открой карточку google-fonts. Сравни '
                               'реальный шрифт с fallback на том же тексте и ширине.'],
-                    'check': 'Открой после загрузки шрифтов и с резервной гарнитурой. Осмотри реальный '
-                             'перенос и масштаб 200%; отметь обрезание, искусственную жирность и скачок '
-                             'кнопок.',
-                    'principle': 'Проверь слова с выносными элементами, кириллицу, валюту, дату, длинную '
-                                 'метку и табличные цифры в целевой ширине.'},
+                    'check': 'Дождись загрузки шрифта. Посмотри заголовок в одну и две строки, длинную '
+                             'подпись, число с единицей и абзац на минимальной и максимальной ширине. '
+                             'Исправь повисший предлог, одинокий хвост строки или переполнение от слишком '
+                             'длинной склейки подбором ширины либо редактурой разрешённого текста. При '
+                             'увеличении текста дай блоку вырасти.',
+                    'principle': 'В обычном тексте сохраняй естественный рисунок гарнитуры. В крупной '
+                                 'надписи отдельно смотри просвет буквы, расстояния между буквами и словами. '
+                                 'В многострочном заголовке сравни видимый межстрочный просвет с расстоянием '
+                                 'до первого абзаца: чужая строка не должна вклиниваться между своими. '
+                                 'Line-height включает высоту самих букв.'},
            'icons': {'group': 'system',
                      'title': 'Пиктограммы и оптический вес',
                      'when': 'Кнопки, навигация, состояния, набор пиктограмм.',
@@ -381,7 +424,11 @@ DATA = {'version': '3.1',
                                     'клавиатуру, данные и тексты.',
                                     'Проверь компонент с короткой, многострочной и отсутствующей '
                                     'необязательной частью. Отличие должно иметь имя и причину до '
-                                    'распространения по всему интерфейсу.'],
+                                    'распространения по всему интерфейсу. У концентрических углов измерь '
+                                    'расстояние между внешним и внутренним контурами по нормали, включая '
+                                    'рамку. Внутренний радиус равен внешнему за вычетом этого расстояния, '
+                                    'минимум ноль. Например, внешний 26 px и отступ 10 px дают внутренний 16 '
+                                    'px. У отдельно стоящей кнопки собственная форма.'],
                           'check': 'Проверь замену через обычную точку входа приложения, сопоставь пилот с '
                                    'исходником до раскатки на другие экраны.',
                           'principle': 'Проверь варианты в месте реального использования. Локальный '
@@ -821,9 +868,12 @@ DATA = {'version': '3.1',
              '\n'
              '## Выбор объёма\n'
              '\n'
-             '- Новый продукт. В одной фразе сформулируй, какой выбор должен стать проще. Собери самый '
-             'показательный фрагмент на настоящем содержании. До тиражирования проверь доминанту, следующий '
-             'шаг и один сложный случай на целевом размере.\n'
+             '- Новый продукт. Сначала подготовь реальные тексты, пройди карточки copy, type, scale и '
+             'spacing. Набери самый длинный заголовок, подзаголовок, подпись и значение в целевой ширине. '
+             'Зафиксируй роли и целочисленные токены до тиражирования компонентов. В одной фразе '
+             'сформулируй, какой выбор должен стать проще. Собери самый показательный фрагмент на настоящем '
+             'содержании. До тиражирования проверь доминанту, следующий шаг и один сложный случай на целевом '
+             'размере.\n'
              '- Редизайн. Сохрани исходную версию, отдели утверждённые данные от оформления. Сделай один '
              'пилот, сравни в одинаковых состояниях, затем переноси решение.\n'
              '- Расширение. Унаследуй компоненты и типографику ближайшего рабочего сценария. Проверь переход '
@@ -875,7 +925,10 @@ DATA = {'version': '3.1',
            'границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге.\n'
            '4. Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь '
            'семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной '
-           'поставки бери файл и лицензию из официального каталога.',
+           'поставки бери файл и лицензию из официального каталога.\n'
+           '5. При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, '
+           'связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. '
+           'Различай связи по видимым расстояниям внутри группы и между соседними группами.',
  'environments': {'web': ['Публичный веб',
                           'Переход по прямой ссылке и кнопка «Назад» должны восстановить контекст. Проверь '
                           'узкую ширину, zoom и клавиатуру.'],
@@ -1075,7 +1128,30 @@ DATA = {'version': '3.1',
             'принятое решение, способ его опровергнуть. Укажи, какие страницы удалось открыть, а где были '
             'видны лишь описание или публичное превью. Гипотезу о том, что люди быстрее выбирают, можно '
             'подтвердить исследованием на людях. Визуальный просмотр и DOM-проба дают более узкое '
-            'свидетельство: элемент читается, доступен, помещается и срабатывает.\n',
+            'свидетельство: элемент читается, доступен, помещается и срабатывает.\n'
+            '\n'
+            '## Внутреннее и внешнее в типографике и интерфейсе\n'
+            '\n'
+            'Начни с вопроса, какие элементы человек прочтёт как одну группу. Пройди уровни от слова и '
+            'строки до абзаца, пары «заголовок и текст», карточки и секции. На каждом уровне сравнивай '
+            'видимые просветы вокруг связанных объектов. Значение line-height само по себе не измеряет белое '
+            'пространство между строками. Разбери многострочный пример, даже если на первом экране заголовок '
+            'помещается в одну строку. [Артём Горбунов, лекция с '
+            'разборами](https://bureau.ru/lectures/typography/inner-outer/)\n'
+            '\n'
+            'В формах проверь, к какому полю глаз относит подпись, подсказку и ошибку. В таблице и '
+            'двухколоночной раскладке проверь ложные связи поперёк колонок. Подложка, общий контур, жирность '
+            'и оптическая масса влияют на результат. Увеличение всех зазоров на один шаг может сохранить '
+            'двусмысленность. Изменяй конкретное отношение и повторяй проверку после переноса строк. '
+            '[Контур.Гайды, отступы и выравнивание](https://guides.kontur.ru/principles/base/indents/)\n'
+            '\n'
+            'У отдельного заголовка снимается завершающая повествовательная точка. Вопрос, восклицание и '
+            'многоточие могут быть частью смысла. Та же редакционная договорённость действует для '
+            'подзаголовков харнесса. [Грамота.ру, ответ о '
+            'заголовках](https://gramota.ru/spravka/vopros/278240)\n'
+            '\n'
+            'Чётная размерная шкала на основе золотого сечения — договорённость этого харнесса. Конкретный '
+            'коэффициент не следует из теории близости.\n',
  'measure': '(async (anchors) => {\n'
             '  await document.fonts.ready;\n'
             '  await Promise.all([...document.images].filter(el => el.getClientRects().length > 0 && '
@@ -1135,7 +1211,7 @@ DATA = {'version': '3.1',
              "draw(){document.querySelectorAll('.copy').forEach(e=>e.textContent=long?'Проверить комплект "
              'документов перед '
              "согласованием':'Кратко')}draw();document.getElementById('length').onclick=()=>{long=!long;draw()}</script></html>\n"}
-PROBE = '(() => {\n  const page = document.documentElement;\n  const elements = [];\n  function collect(root) {\n    for (const el of root.querySelectorAll(\'*\')) {\n      if (el.shadowRoot) collect(el.shadowRoot);\n      if (el.getClientRects().length && getComputedStyle(el).visibility === \'visible\') elements.push(el);\n    }\n  }\n  collect(document.body);\n  const controlSelector = \'button,a[href],input:not([type="hidden"]),select,textarea,summary,[role="button"],[role="tab"],[role="radio"]\';\n  const controls = elements.filter(el => el.matches(controlSelector));\n  const rect = el => {\n    const r = el.getBoundingClientRect();\n    return {element: el.localName, id: el.id, x: Math.round(r.x), y: Math.round(r.y),\n            width: r.width, height: r.height};\n  };\n  function label(el) {\n    const ids = (el.getAttribute(\'aria-labelledby\') || \'\').split(/\\s+/).filter(Boolean);\n    return ids.map(id => el.getRootNode().getElementById?.(id)?.textContent || \'\').join(\' \').trim()\n      || el.getAttribute(\'aria-label\')?.trim() || el.innerText?.trim()\n      || Array.from(el.labels || [], l => l.innerText).join(\' \').trim()\n      || el.getAttribute(\'value\') || el.querySelector(\'img[alt]\')?.alt || el.title || \'\';\n  }\n  const glyph = /[\\u2190-\\u21ff\\u2300-\\u23ff\\u25a0-\\u25ff\\u2600-\\u27bf\\ue000-\\uf8ff]|\\p{Extended_Pictographic}/u;\n  const iconFont = /material (icons|symbols)|font\\s*awesome|icomoon|bootstrap-icons|iconfont/i;\n  const textIcons = [], svgIssues = [], reviewIcons = [], extraRings = [], copyReview = [];\n  const allowed = [16,24,32];\n  for (const el of elements) {\n    const css = getComputedStyle(el);\n    const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(\'\').trim();\n    if (own && (glyph.test(own) || iconFont.test(css.fontFamily) || (/^[x×+<>]$/i.test(own) && el.closest(controlSelector)))) {\n      textIcons.push({...rect(el), reason:\'текст или иконочный шрифт\'});\n    }\n    for (const pseudo of [\'::before\',\'::after\',\'::marker\']) {\n      const p = getComputedStyle(el, pseudo);\n      if (glyph.test(p.content) || (p.content && ![\'normal\',\'none\',\'""\'].includes(p.content) && iconFont.test(p.fontFamily))) {\n        textIcons.push({...rect(el), reason:pseudo});\n      }\n    }\n    const declared = el.matches(\'[data-icon],.icon,[class*="icon-" i]\');\n    if (el.localName === \'svg\' || (el.localName === \'img\' && (declared || el.closest(controlSelector)))) {\n      const r = rect(el);\n      const possible = declared || !!el.closest(controlSelector) || (r.width <= 40 && r.height <= 40);\n      if (possible) {\n        const isSvg = el.localName === \'svg\' || /\\.svg(?:[?#]|$)|^data:image\\/svg\\+xml/i.test(el.currentSrc || el.src);\n        if (!isSvg || !allowed.includes(r.width) || r.width !== r.height || el.querySelector(\'image,text,foreignObject\')) svgIssues.push(r);\n      }\n    } else if (declared && !el.querySelector(\'svg,img\') && !el.closest(\'svg\')) reviewIcons.push(rect(el));\n    if (el.matches(controlSelector) || declared || el.matches(\'label,[data-control]\')) {\n      const hasBorder = [\'Top\',\'Right\',\'Bottom\',\'Left\'].some(side => parseFloat(css[\'border\'+side+\'Width\']) > 0 && ![\'none\',\'hidden\'].includes(css[\'border\'+side+\'Style\']));\n      const outline = css.outlineStyle !== \'none\' && parseFloat(css.outlineWidth) > 0;\n      const shadows = css.boxShadow.split(/,(?![^()]*\\))/);\n      const ringShadow = shadows.some(shadow => {\n        const px = shadow.match(/-?[\\d.]+px/g)?.map(parseFloat) || [];\n        return px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;\n      });\n      if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) extraRings.push({...rect(el),hover:el.matches(\':hover\'),active:el.matches(\':active\'),focusVisible:el.matches(\':focus-visible\')});\n    }\n    if (el.matches(\'[class*="eyebrow" i],[class*="subtitle" i],[class*="kicker" i],[class*="badge" i],[class~="lead" i]\') && own) copyReview.push(rect(el));\n  }\n  return {\n    viewport: [page.clientWidth, page.clientHeight], documentWidth: page.scrollWidth,\n    horizontalOverflow: page.scrollWidth > page.clientWidth + 1,\n    possibleUnnamedControls: controls.filter(el => !label(el)).map(rect),\n    possibleTextIcons: textIcons, possibleSvgIssues: svgIssues, possibleNonSvgIcons: reviewIcons,\n    possibleDoubleRings: extraRings, copyToMatchAgainstBrief: copyReview,\n    verticalScrollRegions: elements.filter(el => /auto|scroll/.test(getComputedStyle(el).overflowY)\n      && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1).map(rect),\n    missingImageAlternatives: elements.filter(el => el.matches(\'img:not([alt])\')).map(rect),\n    reducedMotion: matchMedia(\'(prefers-reduced-motion: reduce)\').matches,\n    note: \'Кандидаты в текущем состоянии. Сверьте роль знака, CSS-маски, вложенные рамки, фокус после реального ввода и ТЗ. Большие SVG-графики и логотипы требуют отдельной классификации.\'\n  };\n})()\n'
+PROBE = '(() => {\n  const page = document.documentElement;\n  const elements = [];\n  function collect(root) {\n    for (const el of root.querySelectorAll(\'*\')) {\n      if (el.shadowRoot) collect(el.shadowRoot);\n      if (el.getClientRects().length && getComputedStyle(el).visibility === \'visible\') elements.push(el);\n    }\n  }\n  collect(document.body);\n  const controlSelector = \'button,a[href],input:not([type="hidden"]),select,textarea,summary,[role="button"],[role="tab"],[role="radio"]\';\n  const controls = elements.filter(el => el.matches(controlSelector));\n  const rect = el => {\n    const r = el.getBoundingClientRect();\n    return {element: el.localName, id: el.id, x: Math.round(r.x), y: Math.round(r.y),\n            width: r.width, height: r.height};\n  };\n  function label(el) {\n    const ids = (el.getAttribute(\'aria-labelledby\') || \'\').split(/\\s+/).filter(Boolean);\n    return ids.map(id => el.getRootNode().getElementById?.(id)?.textContent || \'\').join(\' \').trim()\n      || el.getAttribute(\'aria-label\')?.trim() || el.innerText?.trim()\n      || Array.from(el.labels || [], l => l.innerText).join(\' \').trim()\n      || el.getAttribute(\'value\') || el.querySelector(\'img[alt]\')?.alt || el.title || \'\';\n  }\n  const glyph = /[\\u2190-\\u21ff\\u2300-\\u23ff\\u25a0-\\u25ff\\u2600-\\u27bf\\ue000-\\uf8ff]|\\p{Extended_Pictographic}/u;\n  const iconFont = /material (icons|symbols)|font\\s*awesome|icomoon|bootstrap-icons|iconfont/i;\n  const textIcons = [], svgIssues = [], reviewIcons = [], extraRings = [], copyReview = [];\n  const headingStops = [], hangingWords = [];\n  const heading = \'h1,h2,h3,h4,h5,h6,[role="heading"],[data-subtitle],.subtitle\';\n  const textBlock = heading + \',p,li,dt,dd,label,figcaption,button,th,td\';\n  function checkRussianLines(el) {\n    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);\n    const spans = [];\n    let text = \'\';\n    for (let node = walker.nextNode(); node; node = walker.nextNode()) {\n      const owner = node.parentElement;\n      if (owner.closest(textBlock) !== el || owner.closest(\'script,style,code,pre,textarea,[contenteditable="true"]\')\n          || !owner.getClientRects().length || getComputedStyle(owner).visibility !== \'visible\') {\n        text += \'\\u0000\';\n        continue;\n      }\n      spans.push({node, start:text.length, end:text.length + node.length});\n      text += node.data;\n    }\n    const short = /(?:^|[^\\p{L}\\p{N}_])(без|для|при|про|над|под|из|на|по|от|до|за|со|во|об|ко|но|в|к|с|у|о|и|а)([ \\t\\r\\n]+)(?=[«„"(\\p{L}\\p{N}])/giu;\n    const range = document.createRange();\n    let index = 0;\n    function glyphAt(offset) {\n      while (index < spans.length && spans[index].end <= offset) index++;\n      const span = spans[index];\n      if (!span || span.start > offset) return null;\n      range.setStart(span.node, offset - span.start);\n      range.setEnd(span.node, offset - span.start + 1);\n      return range.getBoundingClientRect();\n    }\n    for (const match of text.matchAll(short)) {\n      const next = match.index + match[0].length;\n      const last = glyphAt(next - match[2].length - 1);\n      const first = glyphAt(next);\n      if (last?.width && first?.width && first.top >= last.bottom - 1)\n        hangingWords.push({...rect(el), word:match[1], context:text.slice(next, next + 24)});\n    }\n  }\n  const allowed = [16,24,32];\n  for (const el of elements) {\n    if (el.matches(heading) && /(?<!\\.)\\.$/u.test(el.innerText?.trim() || \'\')) headingStops.push(rect(el));\n    if (el.matches(textBlock) && /[А-Яа-яЁё]/u.test(el.textContent) && !el.isContentEditable) checkRussianLines(el);\n    const css = getComputedStyle(el);\n    const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(\'\').trim();\n    if (own && (glyph.test(own) || iconFont.test(css.fontFamily) || (/^[x×+<>]$/i.test(own) && el.closest(controlSelector)))) {\n      textIcons.push({...rect(el), reason:\'текст или иконочный шрифт\'});\n    }\n    for (const pseudo of [\'::before\',\'::after\',\'::marker\']) {\n      const p = getComputedStyle(el, pseudo);\n      if (glyph.test(p.content) || (p.content && ![\'normal\',\'none\',\'""\'].includes(p.content) && iconFont.test(p.fontFamily))) {\n        textIcons.push({...rect(el), reason:pseudo});\n      }\n    }\n    const declared = el.matches(\'[data-icon],.icon,[class*="icon-" i]\');\n    if (el.localName === \'svg\' || (el.localName === \'img\' && (declared || el.closest(controlSelector)))) {\n      const r = rect(el);\n      const possible = declared || !!el.closest(controlSelector) || (r.width <= 40 && r.height <= 40);\n      if (possible) {\n        const isSvg = el.localName === \'svg\' || /\\.svg(?:[?#]|$)|^data:image\\/svg\\+xml/i.test(el.currentSrc || el.src);\n        if (!isSvg || !allowed.includes(r.width) || r.width !== r.height || el.querySelector(\'image,text,foreignObject\')) svgIssues.push(r);\n      }\n    } else if (declared && !el.querySelector(\'svg,img\') && !el.closest(\'svg\')) reviewIcons.push(rect(el));\n    if (el.matches(controlSelector) || declared || el.matches(\'label,[data-control]\')) {\n      const hasBorder = [\'Top\',\'Right\',\'Bottom\',\'Left\'].some(side => parseFloat(css[\'border\'+side+\'Width\']) > 0 && ![\'none\',\'hidden\'].includes(css[\'border\'+side+\'Style\']));\n      const outline = css.outlineStyle !== \'none\' && parseFloat(css.outlineWidth) > 0;\n      const shadows = css.boxShadow.split(/,(?![^()]*\\))/);\n      const ringShadow = shadows.some(shadow => {\n        const px = shadow.match(/-?[\\d.]+px/g)?.map(parseFloat) || [];\n        return px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;\n      });\n      if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) extraRings.push({...rect(el),hover:el.matches(\':hover\'),active:el.matches(\':active\'),focusVisible:el.matches(\':focus-visible\')});\n    }\n    if (el.matches(\'[class*="eyebrow" i],[class*="subtitle" i],[class*="kicker" i],[class*="badge" i],[class~="lead" i]\') && own) copyReview.push(rect(el));\n  }\n  return {\n    viewport: [page.clientWidth, page.clientHeight], documentWidth: page.scrollWidth,\n    horizontalOverflow: page.scrollWidth > page.clientWidth + 1,\n    possibleUnnamedControls: controls.filter(el => !label(el)).map(rect),\n    possibleTextIcons: textIcons, possibleSvgIssues: svgIssues, possibleNonSvgIcons: reviewIcons,\n    possibleDoubleRings: extraRings, copyToMatchAgainstBrief: copyReview,\n    possibleHeadingStops: headingStops, possibleHangingWords: hangingWords,\n    verticalScrollRegions: elements.filter(el => /auto|scroll/.test(getComputedStyle(el).overflowY)\n      && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1).map(rect),\n    missingImageAlternatives: elements.filter(el => el.matches(\'img:not([alt])\')).map(rect),\n    reducedMotion: matchMedia(\'(prefers-reduced-motion: reduce)\').matches,\n    note: \'Кандидаты в текущем состоянии. Сверьте роль знака, CSS-маски, вложенные рамки, фокус после реального ввода и ТЗ. Большие SVG-графики и логотипы требуют отдельной классификации.\'\n  };\n})()\n'
 GROUPS = DATA["groups"]
 ATOMS = DATA["atoms"]
 PROFILES = DATA["profiles"]
@@ -1147,9 +1223,22 @@ def unique(items):
     return list(dict.fromkeys(items))
 
 
+def size_scale(base=16):
+    if not 2 <= base <= 4096:
+        raise ValueError("База должна быть целым числом от 2 до 4096.")
+    phi = (1 + math.sqrt(5)) / 2
+    sizes = {0}
+    for step in range(-16, 11):
+        raw = base * phi ** step
+        sizes.add(2 * math.floor((raw + 1) / 2))
+    return sorted(sizes)
+
+
 def card(key):
     item = ATOMS[key]
     steps = "\n".join(f"{i}. {s}" for i, s in enumerate(item["steps"], 1))
+    if key == "scale":
+        steps += "\n\nШкала при базе 16 px: " + ", ".join(map(str, size_scale())) + " px."
     return f"# {item['title']}\n\n{item['when']}\n\n{steps}\n\n**Принцип**\n\n{item['principle']}\n\n**Проверка**\n\n{item['check']}\n"
 
 
@@ -1184,7 +1273,7 @@ def pick(profile, mode, focus):
         if not focus:
             raise ValueError("Для точечной правки укажите хотя бы одну карточку через --focus.")
         return unique(focus)
-    extra = {"redesign": ["fidelity", "existing-system"], "extend": ["existing-system","components"], "audit": ["critique","render-review"]}.get(mode, [])
+    extra = {"new": ["copy", "type", "scale", "spacing"], "redesign": ["fidelity", "existing-system"], "extend": ["existing-system","components"], "audit": ["critique","render-review"]}.get(mode, [])
     if profile in ("brand", "series", "deck") and mode == "extend":
         extra = ["fidelity"]
     return unique(extra + PROFILES[profile][3].split() + focus)
@@ -1239,8 +1328,8 @@ def skill_files():
         body.append(handoff)
         files[f"{name}/SKILL.md"] = front(name, description, "\n\n".join(body))
     guide += ["", "## Стартовые маршруты", ""]
-    for name, question, sample, route in PROFILES.values():
-        links = ", ".join(f"[{ATOMS[key]['title']}](../{atom_path(key)})" for key in route.split())
+    for profile, (name, question, sample, _) in PROFILES.items():
+        links = ", ".join(f"[{ATOMS[key]['title']}](../{atom_path(key)})" for key in pick(profile, "new", []))
         guide.append(f"- **{name}**. {question} {sample} {links}.")
     guide += ["", "## Среды использования", ""]
     guide += [f"- **{title}**. {challenge}" for title, challenge in DATA["environments"].values()]
@@ -1366,6 +1455,8 @@ def main():
     font.add_argument("--weights", nargs="+", type=int, default=[400])
     sub.add_parser("probe", help="вывести JavaScript для диагностики открытого веб-экрана")
     sub.add_parser("measure", help="функция browser evaluate для снимка геометрии")
+    scale = sub.add_parser("scale", help="целые чётные размеры по золотому сечению для макета")
+    scale.add_argument("--base", type=int, default=16)
     stress = sub.add_parser("stress", help="показать входные данные и ожидаемое поведение")
     stress.add_argument("--kind", choices=DATA["stress_cases"], nargs="+", default=[])
     check = sub.add_parser("compare", help="сравнить два JSON-снимка measure")
@@ -1403,6 +1494,8 @@ def main():
         print(PROBE)
     elif args.action == "measure":
         print(DATA["measure"])
+    elif args.action == "scale":
+        print(json.dumps(size_scale(args.base)))
     elif args.action == "stress":
         print(stress_cases(args.kind))
     elif args.action == "compare":

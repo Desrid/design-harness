@@ -28,8 +28,8 @@ guide = [
     data["policy"],
     "## Маршруты по типу задачи",
 ]
-for name, question, sample, route in data["profiles"].values():
-    cards = ", ".join(data["atoms"][key]["title"] for key in route.split())
+for profile, (name, question, sample, _) in data["profiles"].items():
+    cards = ", ".join(data["atoms"][key]["title"] for key in runtime["pick"](profile, "new", []))
     guide += [f"### {name}", f"{question} {sample}", f"Карточки: {cards}."]
 guide.append("## Среды использования")
 guide.extend(f"**{title}**. {challenge}" for title, challenge in data["environments"].values())

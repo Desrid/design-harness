@@ -25,8 +25,46 @@
   const glyph = /[\u2190-\u21ff\u2300-\u23ff\u25a0-\u25ff\u2600-\u27bf\ue000-\uf8ff]|\p{Extended_Pictographic}/u;
   const iconFont = /material (icons|symbols)|font\s*awesome|icomoon|bootstrap-icons|iconfont/i;
   const textIcons = [], svgIssues = [], reviewIcons = [], extraRings = [], copyReview = [];
+  const headingStops = [], hangingWords = [];
+  const heading = 'h1,h2,h3,h4,h5,h6,[role="heading"],[data-subtitle],.subtitle';
+  const textBlock = heading + ',p,li,dt,dd,label,figcaption,button,th,td';
+  function checkRussianLines(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const spans = [];
+    let text = '';
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const owner = node.parentElement;
+      if (owner.closest(textBlock) !== el || owner.closest('script,style,code,pre,textarea,[contenteditable="true"]')
+          || !owner.getClientRects().length || getComputedStyle(owner).visibility !== 'visible') {
+        text += '\u0000';
+        continue;
+      }
+      spans.push({node, start:text.length, end:text.length + node.length});
+      text += node.data;
+    }
+    const short = /(?:^|[^\p{L}\p{N}_])(без|для|при|про|над|под|из|на|по|от|до|за|со|во|об|ко|но|в|к|с|у|о|и|а)([ \t\r\n]+)(?=[«„"(\p{L}\p{N}])/giu;
+    const range = document.createRange();
+    let index = 0;
+    function glyphAt(offset) {
+      while (index < spans.length && spans[index].end <= offset) index++;
+      const span = spans[index];
+      if (!span || span.start > offset) return null;
+      range.setStart(span.node, offset - span.start);
+      range.setEnd(span.node, offset - span.start + 1);
+      return range.getBoundingClientRect();
+    }
+    for (const match of text.matchAll(short)) {
+      const next = match.index + match[0].length;
+      const last = glyphAt(next - match[2].length - 1);
+      const first = glyphAt(next);
+      if (last?.width && first?.width && first.top >= last.bottom - 1)
+        hangingWords.push({...rect(el), word:match[1], context:text.slice(next, next + 24)});
+    }
+  }
   const allowed = [16,24,32];
   for (const el of elements) {
+    if (el.matches(heading) && /(?<!\.)\.$/u.test(el.innerText?.trim() || '')) headingStops.push(rect(el));
+    if (el.matches(textBlock) && /[А-Яа-яЁё]/u.test(el.textContent) && !el.isContentEditable) checkRussianLines(el);
     const css = getComputedStyle(el);
     const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim();
     if (own && (glyph.test(own) || iconFont.test(css.fontFamily) || (/^[x×+<>]$/i.test(own) && el.closest(controlSelector)))) {
@@ -65,6 +103,7 @@
     possibleUnnamedControls: controls.filter(el => !label(el)).map(rect),
     possibleTextIcons: textIcons, possibleSvgIssues: svgIssues, possibleNonSvgIcons: reviewIcons,
     possibleDoubleRings: extraRings, copyToMatchAgainstBrief: copyReview,
+    possibleHeadingStops: headingStops, possibleHangingWords: hangingWords,
     verticalScrollRegions: elements.filter(el => /auto|scroll/.test(getComputedStyle(el).overflowY)
       && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1).map(rect),
     missingImageAlternatives: elements.filter(el => el.matches('img:not([alt])')).map(rect),
