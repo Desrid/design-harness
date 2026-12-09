@@ -66,6 +66,11 @@ def verify():
         second.write_text(json.dumps(snap),encoding="utf-8")
         call(isolated,"compare",first,second,"--stable","button.top",ok=False)
         single = call(isolated, "plan", "dashboard", "--mode", "fix", "--focus", "scroll", "--full")
+        revision = portable["DATA"]["revision"]
+        assert revision in single
+        assert revision in (ROOT / "skills/desrid-design/SKILL.md").read_text(encoding="utf-8")
+        assert revision in (ROOT / "Desrid-Design-Guide.md").read_text(encoding="utf-8")
+        assert revision not in call(isolated, "plan", "dashboard", "--mode", "new")
         assert single.count("**Проверка**") == 1 and "PageDown" in single and "###" not in single
         assert "--focus" in call(isolated, "plan", "product", "--mode", "fix", ok=False)
         call(isolated, "show", "unknown", ok=False)
