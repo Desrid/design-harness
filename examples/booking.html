@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запись на просмотр</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0 auto;width:min(90%,460px);color:#182d33;background:#f8f6f0;font:16px/1.5 system-ui}
+  main{padding-block:26px}
+  h1{font:normal 32px/1.1 Georgia,serif;margin:10px 0 26px}
+  input,button{width:100%;font:inherit;min-height:48px;padding:10px 16px;border:1px solid #536864;border-radius:6px}
+  input{margin:6px 0 16px;background:white;color:inherit}
+  button{cursor:pointer;background:#183f42;color:white;border:0}
+  :focus-visible{outline:2px solid #984013;outline-offset:2px}
+  input:focus{border:2px solid #984013;outline:none}
+  [role=alert]{color:#8f2d10;margin:0 0 16px}
+  p{margin:16px 0}
+  @media(max-height:440px){main{padding-block:10px}h1{font-size:26px;margin:6px 0 10px}}
+</style>
+<main>
+  <small>Учебная форма</small>
+  <h1>Запись на&nbsp;просмотр</h1>
+  <form>
+    <label for="guest">Имя</label>
+    <input id="guest" autocomplete="off" required>
+    <p id="conflict" role="alert" hidden>Время 14:00 уже занято. Есть место в&nbsp;16:00.</p>
+    <button id="submit">Записаться на 14:00</button>
+  </form>
+  <section hidden>
+    <p id="receipt" role="status">Просмотр в 16:00</p>
+    <button id="undo">Отменить запись</button>
+  </section>
+  <p id="total" aria-live="polite">Записей нет</p>
+</main>
+<script>
+  const form=document.querySelector('form'), conflict=document.querySelector('#conflict');
+  const send=document.querySelector('#submit'), undo=document.querySelector('#undo');
+  const receipt=document.querySelector('section'), total=document.querySelector('#total');
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+    if(form.hidden || send.disabled) return;
+    if(conflict.hidden){
+      conflict.hidden=false;
+      send.textContent='Записаться на 16:00';
+      send.focus();
+      return;
+    }
+    send.disabled=true;
+    form.hidden=true;
+    receipt.hidden=false;
+    total.textContent='Одна запись';
+    undo.focus();
+  });
+  undo.onclick=()=>{
+    receipt.hidden=true;
+    form.hidden=false;
+    send.disabled=false;
+    total.textContent='Записей нет';
+    send.focus();
+  };
+</script>
+</html>

@@ -31,6 +31,16 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       });
       assert.deepEqual(gaps, [6, 26, 10]);
     }
-    console.log('OK: Russian line breaks, heading punctuation and nested spacing at two widths.');
+    await page.setContent('<style>#more::after{content:"＋"}</style>' +
+      '<button onclick="this.firstChild.textContent=\'−\'"><span id="sign">＋</span>Программа</button>' +
+      '<button id="read">＋ Добавить 20 страниц</button><button id="more">Подробнее</button>' +
+      '<button>+600 ₽</button><button>− 15 °C</button><button>2 + 3</button>' +
+      '<button><span>+</span>600 ₽</button><button>Ноябрь-декабрь</button>');
+    for (const sign of ['＋','−']) {
+      if (sign === '−') await page.locator('#sign').click();
+      assert.equal(await page.locator('#sign').innerText(), sign);
+      assert.deepEqual((await page.evaluate(probe)).possibleTextIcons.map(x=>x.id), ['sign','read','more']);
+    }
+    console.log('OK: typography, spacing, text icons before/after, pseudo-elements and signed values.');
   } finally { await browser.close(); }
 })().catch(err => { console.error(err); process.exitCode = 1; });

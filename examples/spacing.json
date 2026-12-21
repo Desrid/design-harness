@@ -1,0 +1,8 @@
+{
+  "background": "#faf9f5",
+  "visible": ["button"],
+  "groups": [
+    {"name":"Название и пояснение","axis":"y","inner":["h1","p"],"outer":["p","button"],"minDelta":6},
+    {"name":"Дата и время","axis":"x","inner":["time","strong"],"outer":["strong","em"],"maxOuter":42}
+  ]
+}

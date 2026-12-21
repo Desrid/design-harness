@@ -1,0 +1,19 @@
+[
+  {
+    "name": "brass",
+    "click": "#brass",
+    "waitFor": "#brass[aria-pressed=true]",
+    "brief": {
+      "scope": "main",
+      "firstScreen": ["#time", "#aluminum"],
+      "facts": [
+        {"id":"lead-time", "selector":"#time", "text":"12 дней", "source":"Учебный бриф, образец из латуни"}
+      ]
+    }
+  },
+  {
+    "name": "back",
+    "click": "#aluminum",
+    "waitFor": "#aluminum[aria-pressed=true]"
+  }
+]

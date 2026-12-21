@@ -1,0 +1,5 @@
+[
+  {"name":"title","selector":"h1","properties":["x","y","width","height","text"],"tolerance":1},
+  {"name":"total","selector":"#total","properties":["y","text"],"tolerance":1},
+  {"name":"input","selector":"#guest","properties":["width","height"],"tolerance":0,"stages":["initial","draft","conflict","undo"]}
+]

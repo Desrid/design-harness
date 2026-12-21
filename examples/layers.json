@@ -1,0 +1,7 @@
+{
+  "anchors": ["header b", "#open", "main", "h1"],
+  "cases": [
+    {"name":"menu-close","open":"#open","layer":"dialog","close":"#close"},
+    {"name":"menu-escape","open":"#open","layer":"dialog","close":"Escape"}
+  ]
+}

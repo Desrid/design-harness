@@ -1,0 +1,83 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright')
+const fs=require('node:fs'),{pathToFileURL}=require('node:url'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
+ try{
+ for(const blocked of [false,true]){
+  const p=await b.newPage({viewport:{width:1366,height:900},offline:true})
+  const errors=[]
+  p.setDefaultTimeout(4000)
+  p.on('pageerror',e=>errors.push(String(e)))
+  if(blocked)await p.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw new Error('disabled')}}))
+  await p.goto(pathToFileURL(process.argv[2]||'Desrid-Review-4.0.html').href)
+  const save=p.locator('#save'),select=p.locator('#controls select')
+  const download=async()=>{
+    const wait=p.waitForEvent('download')
+    await save.click()
+    return JSON.parse(fs.readFileSync(await (await wait).path(),'utf8'))
+  }
+  assert.ok(await save.isDisabled())
+  await p.selectOption('#task','2')
+  await p.locator('#pick button').first().click()
+  assert.match(await p.locator('#progress').innerText(),/Выбрано 1 из 6/)
+  assert.ok((await p.locator('#hint').innerText()).includes(blocked?'Только в этой вкладке':'Сохранено в браузере'))
+  const third=await download()
+  assert.equal(third.votes['03'].pick,'A')
+  assert.equal(third.votes['03'].why,'')
+  const load=async file=>p.locator('#file').setInputFiles({name:'file.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(file))})
+  if(!blocked){
+    await p.reload()
+    await p.selectOption('#task','2')
+    assert.equal(await p.locator('#pick button[aria-pressed=true]').innerText(),'A')
+  }
+  await p.locator('#pick button').last().click()
+  await load(third)
+  await p.waitForFunction(()=>document.querySelector('#message').textContent.includes('Заданий'))
+  assert.equal(await p.locator('#pick button[aria-pressed=true]').innerText(),'A')
+  await p.locator('#pick button').nth(1).click()
+  await load(third)
+  await p.waitForFunction(()=>document.querySelector('#message').textContent.includes('Расхождений'))
+  assert.equal((await download()).votes['03'].pick,'B')
+  await p.locator('#pick button').last().click()
+  await load({...third,round:'wrong'})
+  await p.waitForFunction(()=>document.querySelector('#message').textContent.includes('другому'))
+  third.votes['03'].pick=''
+  await load(third)
+  await p.waitForFunction(()=>document.querySelector('#message').textContent.includes('нет отметок'))
+  assert.ok(await save.isDisabled())
+  await p.selectOption('#task','0')
+  await select.selectOption('B')
+  assert.equal(await p.locator('iframe:visible').count(),1)
+  assert.ok(await save.isDisabled())
+  await p.locator('.vote:visible').click()
+  assert.equal(await p.locator('#record button').first().textContent(),'01 · B')
+  await p.locator('#pick button').last().click()
+  assert.ok(await save.isDisabled())
+  await p.locator('.vote:visible').click()
+  await p.locator('#next').click()
+  assert.deepEqual(Object.keys((await download()).votes),['01'])
+  for(let i=1;i<6;i++){
+   await p.selectOption('#task',String(i))
+   await p.locator('.vote').nth(i%3).click()
+   await p.locator('#controls div button').last().click()
+   assert.equal(await p.locator('.vote[aria-pressed=true]').count(),1)
+  }
+  await p.getByRole('button',{name:'Рекомендации'}).click()
+  assert.ok(await save.isDisabled())
+  await p.fill('#why','Причина')
+  assert.equal((await download()).votes['01'].why,'Причина')
+  await p.getByRole('button',{name:'Интерфейсы'}).click()
+  if(!blocked)await p.reload()
+  const file=await download()
+  assert.equal(file.round,'5a949d3cb05bff42')
+  assert.deepEqual(Object.values(file.votes).map(v=>v.pick),['B','B','C','A','B','C'])
+  for(const width of [320,360,390,1280]){
+   await p.setViewportSize({width,height:720})
+   await p.waitForFunction(()=>document.documentElement.scrollWidth<=innerWidth)
+  }
+  assert.deepEqual(errors,[])
+  await p.close()
+ }
+ }finally{await b.close()}
+ console.log('OK: disabled empty export, preview vs vote, six picks, reset, drafts, tabs, storage off/on, four widths')
+})().catch(e=>{console.error(e);process.exitCode=1})

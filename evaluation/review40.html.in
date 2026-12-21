@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Слепое сравнение · Desrid 4.0.2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182525;background:#f3f4f0;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main,header{width:min(1520px,94%);margin:auto}header,.row,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid #cdd5cf}header strong{letter-spacing:.1em;font-size:13px;margin-right:16px}
+button,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #c9d1cb;border-radius:8px;padding:8px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#376358}button[aria-pressed=true]{background:#153f35;color:white;border-color:#153f35}
+button:disabled{opacity:.5;cursor:default} :focus-visible{outline:3px solid #227bcb;outline-offset:3px}
+#progress{margin-left:auto;color:#53645d;font-size:14px}
+nav{margin:24px 0 16px}select{max-width:100%;font-weight:600}h1{font-size:clamp(22px,2.4vw,36px);line-height:1.16;letter-spacing:-.03em;margin:0}
+p{margin:10px 0 18px;max-width:86ch}#views{margin:16px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+#views.single{display:block}.single article{max-width:100%}article{min-width:0}article>b{display:block;margin:0 0 8px}
+.viewport{margin:auto;position:relative;max-width:100%;overflow:hidden;background:white;border-radius:4px;box-shadow:0 1px 5px #2545361c}
+iframe{position:absolute;inset:0;border:0;transform-origin:top left;background:white}
+.viewport img{position:absolute;inset:0;width:100%;height:100%;background:white}
+#views article.inactive{position:fixed;inset:0 auto auto 0;width:100%;opacity:0;pointer-events:none;z-index:-1}
+#steps:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+#steps span{font-size:14px}textarea[hidden]{display:none}
+.answer,.criteria,footer{background:white;border-radius:10px;padding:18px}.answer{margin:0 0 12px;white-space:pre-line}
+.criteria{margin-top:12px}.criteria .row{justify-content:space-between;margin:10px 0;gap:6px}.criteria span{flex:1;min-width:135px;font-size:15px}
+.criteria button{padding:6px 12px}footer{margin:10px 0 42px}textarea{display:block;cursor:text;width:100%;resize:vertical;margin:8px 0 12px}
+#counter{margin-left:auto;color:#43574c}#controls{margin-top:12px}
+.vote{width:100%;margin-bottom:10px;font-weight:600;border-color:#376358}
+#record{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;color:#153f35}
+#record button{padding:5px 10px;font-size:14px}
+#notice{display:block;color:#833d18;font-size:14px}
+#pick{margin-bottom:14px}#controls label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+@media(max-width:1020px){#views{grid-template-columns:1fr}#progress{margin-left:0}main,header{width:93%}nav{margin-top:16px}}
+</style>
+<header><strong>DESRID / 4.0.2</strong><div id="modes" class="row"></div><span id="progress" role="status"></span>
+<input type="file" id="file" accept=".json,application/json" hidden><button id="load">Загрузить JSON</button>
+<button id="save" disabled>Скачать оценки</button><button id="copy" disabled>Скопировать выбор</button></header>
+<main><nav><select id="task" aria-label="Задача"></select><button id="prev">Назад</button><button id="next">Дальше</button><span id="counter"></span></nav>
+<h1></h1><p id="brief"></p><div id="controls" class="row"></div>
+<div id="steps" hidden></div>
+<div id="record"></div><span id="notice" role="status"></span><span id="message" role="status"></span>
+<textarea hidden readonly id="summary" aria-label="Выбор для отправки в чат" rows="3"></textarea>
+<div id="views"></div>
+<footer><div class="row" id="pick"></div><label for="why">Что повлияло на выбор?</label><textarea rows="2" id="why"></textarea>
+<div class="row"><button id="advance">К следующей задаче</button><span id="hint" role="status"></span></div></footer></main>
+<script>
+EMBED_ADAPTER
+const data=REVIEW_PAYLOAD, $=s=>document.querySelector(s), titles=['Практика игры на гитаре','Бронирование зала','Заказы в мастерской','Выбор отделки стула','Афиша кинопоказа','Подписка на архив']
+let mode='screen',pos=0,size=0,display='all',votes,review,t,row
+const memory={},positions={},names={A:'A',B:'B',C:'C',tie:'Равноценны',reject:'Ни один'}
+const stored={}
+function tag(name,text){let e=document.createElement(name);e.textContent=text;return e}
+function btn(text,fn){let e=tag('button',text);e.onclick=fn;return e}
+function choices(el,options,value,fn){
+ for(let [k,label] of options){let e=btn(label,()=>{fn(k);el.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===e)))});e.setAttribute('aria-pressed',String(k===value));el.append(e)}
+}
+function done(task){
+ let r=votes[task.id];return !!(r&&r.pick&&r.why.trim()&&[...'ABC'].every(l=>r.scores[l].every(x=>x===1||x===0)))
+}
+function entered(source=votes){
+ return Object.fromEntries(review.tasks.map(({id})=>[id,source[id]]).filter(([,v])=>v&&(v.pick||v.why.trim()||Object.values(v.scores).flat().some(x=>x===1||x===0))))
+}
+function valid(r,v){
+ return r&&typeof r.why==='string'&&typeof r.pick==='string'&&(r.pick===''||Object.hasOwn(names,r.pick))&&
+  [...'ABC'].every(l=>Array.isArray(r.scores?.[l])&&r.scores[l].length===v.criteria.length&&r.scores[l].every(x=>[null,0,1].includes(x)))
+}
+function sync(write=true){
+ const current=entered(),n=review.tasks.filter(q=>votes[q.id]?.pick).length
+ $('#progress').textContent='Выбрано '+n+' из '+review.tasks.length
+ $('#copy').disabled=!n
+ $('#summary').hidden=true
+ $('#save').disabled=!Object.keys(current).length
+ $('#save').textContent='Скачать JSON'
+ for(const b of document.querySelectorAll('.vote')){
+  const l=b.dataset.letter,active=row.pick===l
+  b.textContent=(active?'Выбрано — ':'Выбрать ')+l
+  b.setAttribute('aria-pressed',String(active))
+ }
+ for(const b of document.querySelectorAll('#pick button')){
+  if(b.dataset.value)b.setAttribute('aria-pressed',String(b.dataset.value===row.pick))
+  else b.disabled=!row.pick
+ }
+ $('#record').replaceChildren(tag('b','Мой выбор'))
+ review.tasks.forEach((v,i)=>{
+  const chosen=names[votes[v.id]?.pick],title=v.title||titles[i]
+  $('#task').options[i].textContent=v.id+' · '+title+(chosen?' — '+chosen:'')
+  if(mode==='text'&&!chosen)return
+  const b=btn(v.id+' · '+(chosen||'—'),()=>show(i))
+  b.title=title;b.setAttribute('aria-label',title+' · '+(chosen||'Без выбора'));$('#record').append(b)
+ })
+ if(!n&&mode==='text')$('#record').append(tag('span','Пока нет выбранных ответов'))
+ if(write){
+  $('#message').textContent=''
+  try{
+   const value=JSON.stringify(current)
+   localStorage.setItem(review.round,value)
+   stored[mode]=localStorage.getItem(review.round)===value
+  }catch{stored[mode]=false}
+ }
+ const hasData=Object.keys(current).length>0
+ const warning=stored[mode]===false?'Скачай JSON до закрытия вкладки. Автосохранение недоступно.':''
+ $('#notice').textContent=warning
+ const status=warning?'Только в этой вкладке':hasData?'Сохранено в браузере':''
+ if(status)$('#progress').textContent+=' · '+status
+ $('#hint').textContent=row.pick?'Выбор — '+names[row.pick]+'. '+status+'.':'Выбери вариант. Комментарий и оценки по критериям по желанию.'
+ if(pos===review.tasks.length-1)$('#advance').textContent=n===review.tasks.length?'Скопировать выбор для чата':'К первому пропуску'
+}
+function choose(k){
+ row.pick=k;sync()
+}
+function switchMode(k){
+ $('#message').textContent=''
+ mode=k;review=data[k]
+ if(!memory[k]){
+  memory[k]={}
+  try{const saved=JSON.parse(localStorage.getItem(review.round)||'{}')
+   stored[k]=true
+   for(const v of review.tasks){
+    const r=saved?.[v.id]
+    if(valid(r,v))memory[k][v.id]=r
+   }
+  }catch{stored[k]=false}
+ }
+ votes=memory[k]
+ $('#task').replaceChildren()
+ review.tasks.forEach((v,i)=>$('#task').append(new Option(v.id+' · '+(v.title||titles[i]),i)))
+ show(positions[k]??Math.max(0,review.tasks.findIndex(v=>!votes[v.id]?.pick)))
+}
+function show(index){
+ pos=index;size=0;display='all';t=review.tasks[pos];row=votes[t.id]??={scores:Object.fromEntries([...'ABC'].map(l=>[l,Array(t.criteria.length).fill(null)])),pick:'',why:''}
+ positions[mode]=pos;$('#task').value=pos;$('#prev').disabled=!pos;$('#next').disabled=pos===review.tasks.length-1
+ $('#counter').textContent='Задача '+(pos+1)+' из '+review.tasks.length
+ $('h1').textContent=t.title||titles[pos];$('#brief').textContent=t.brief
+ $('#pick').replaceChildren(tag('b',mode==='screen'?'Какой вариант оставить?':'Какой ответ передать коллеге?'))
+ for(const [k,name] of Object.entries({...names,'':'Снять выбор'})){
+  const b=btn(name,()=>choose(k));b.dataset.value=k;$('#pick').append(b)
+ }
+ $('#why').value=row.why;$('#why').oninput=e=>{row.why=e.target.value;sync()}
+ $('#advance').textContent=$('#next').disabled?'Копировать выбор для чата':'К следующей задаче'
+ controls();draw();window.scrollTo(0,0)
+}
+function controls(){
+ let el=$('#controls');el.replaceChildren()
+ if(mode==='text')return
+ let sizes=tag('div',''),view=tag('label','Просмотр'),select=tag('select','');sizes.className='row'
+ choices(sizes,t.sizes.map(([w,h],i)=>[i,w+' × '+h]),size,i=>{size=i;draw()})
+ for(const k of ['all','A','B','C'])select.append(new Option(k==='all'?'Все рядом':'Только '+k,k))
+ select.onchange=()=>{display=select.value;layout()};view.append(select)
+ el.append(sizes,view,btn('Перезапустить макеты',draw))
+}
+function layout(){
+ let views=$('#views');views.className=display==='all'?'':'single'
+ for(const c of views.children){
+ c.inert=display!=='all'&&display!==c.dataset.letter
+ c.classList.toggle('inactive',c.inert)
+ if(mode==='text')continue
+ let [w,h]=t.sizes[size],box=c.querySelector('.viewport'),scale=Math.min(1,c.getBoundingClientRect().width/w)
+ box.style.width=w*scale+'px';box.style.height=h*scale+'px';box.firstChild.style.transform='scale('+scale+')'
+ }
+}
+let step=0,stills=false,ready=false,loading
+function showState(){
+ const useShots=!ready||stills
+ for(const article of document.querySelectorAll('#views article')){
+  const img=article.querySelector('.viewport img'),frame=article.querySelector('iframe')
+  if(!img)continue
+  img.hidden=!useShots
+  frame.inert=stills
+  frame.tabIndex=useShots?-1:0
+  if(useShots)img.src=data.frames[t.id+article.dataset.letter+'-'+t.sizes[size][0]+'-'+step]
+ }
+ const panel=$('#steps')
+ panel.replaceChildren()
+ panel.hidden=false
+ if(useShots){
+  panel.append(tag('span',ready?'Снимки макетов':'Просмотр по шагам'))
+  for(const [i,label] of ['Начало','После первого действия','После второго действия'].entries()){
+   const b=btn(label,()=>{step=i;stills=true;showState()})
+   b.setAttribute('aria-pressed',String(step===i));panel.append(b)
+  }
+ }
+ if(ready)panel.append(btn(stills?'Открыть интерактивные макеты':'Посмотреть по шагам',()=>{stills=!stills;showState()}))
+ else if(loading===null)panel.append(tag('span','Интерактив недоступен. Можно сравнить снимки и проголосовать.'))
+}
+window.addEventListener('message',e=>{
+ if(!data.frames||e.data!=='desrid-review-ready')return
+ const frames=[...document.querySelectorAll('#views iframe')]
+ const source=frames.find(f=>f.contentWindow===e.source)
+ if(!source)return
+ source.dataset.ready='yes'
+ if(frames.length===3&&frames.every(f=>f.dataset.ready)){
+  ready=true;clearTimeout(loading);showState()
+ }
+})
+function draw(){
+ const views=$('#views')
+ clearTimeout(loading);ready=false;stills=false;step=0
+ views.replaceChildren()
+ for(let l of 'ABC'){
+ let a=tag('article','');a.dataset.letter=l
+ let vote=btn('Выбрать '+l,()=>choose(l));vote.className='vote';vote.dataset.letter=l;a.append(vote)
+ if(mode==='screen'){
+ let [w,h]=t.sizes[size],box=tag('div',''),frame=document.createElement('iframe')
+ box.className='viewport';frame.title='Вариант '+l;frame.setAttribute('sandbox','allow-scripts')
+ frame.width=w;frame.height=h
+ const source=data.html[t.id+l]
+ box.append(frame)
+ if(!data.frames)frame.srcdoc=source
+ else{
+  // Resolve same-document program navigation in srcdoc without navigating the host.
+  frame.pendingSource=embeddedDocument(source)+
+   '<script>if(document.querySelector("[data-test=act]"))parent.postMessage("desrid-review-ready","*")<\/script>'
+  const img=document.createElement('img');img.alt='Вариант '+l;box.append(img)
+ }
+ a.append(box)
+ }else{let p=tag('p',t.answers[l]);p.className='answer';a.append(p)}
+ let form=tag('div','');form.className='criteria'
+ t.criteria.forEach((v,i)=>{let item=tag('div','');item.className='row';item.append(tag('span',v))
+ choices(item,[[1,'Да'],[0,'Нет']],row.scores[l][i],k=>{row.scores[l][i]=k;sync()});form.append(item)})
+ a.append(form);views.append(a)
+ }
+ if(data.frames){
+  loading=setTimeout(()=>{loading=null;if(!ready)showState()},3000)
+  showState()
+ }
+ layout();sync(false)
+ for(const frame of views.querySelectorAll('iframe')){
+  if(!frame.pendingSource)continue
+  frame.getBoundingClientRect()
+  frame.srcdoc=frame.pendingSource
+  delete frame.pendingSource
+ }
+}
+$('#load').onclick=()=>$('#file').click()
+$('#file').onchange=async e=>{
+ const file=e.target.files[0];e.target.value=''
+ if(!file)return
+ try{
+  const source=JSON.parse(await file.text())
+  if(source.round!==review.round){$('#message').textContent='Файл относится к другому набору заданий. Проверь вкладку.';return}
+  const entries=Object.entries(source.votes)
+  const incoming={}
+  for(const [id,r] of entries){
+   const task=review.tasks.find(q=>q.id===id)
+   if(!task||!valid(r,task))throw Error()
+   incoming[id]=r
+  }
+  const filled=Object.entries(entered(incoming))
+  if(!filled.length){$('#message').textContent='В файле нет отметок. Текущие оценки сохранены без изменений.';return}
+  let conflicts=0
+  for(const [id,r] of filled){
+   const old=votes[id]
+   if(!old){votes[id]=r;continue}
+   const merge=(a,b,empty)=>{
+    if(a===empty)return b
+    if(b!==empty&&a!==b)conflicts++
+    return a
+   }
+   old.pick=merge(old.pick,r.pick,'')
+   old.why=merge(old.why,r.why,'')
+   for(const l of 'ABC')old.scores[l]=old.scores[l].map((x,i)=>merge(x,r.scores[l][i],null))
+  }
+  $('#why').value=row.why;sync()
+  $('#message').textContent='Заданий с отметками в файле — '+filled.length+'.'+(conflicts?' Расхождений — '+conflicts+'. Оставлены текущие значения.':'')
+ }catch{$('#message').textContent='Не удалось прочитать оценки. Проверь файл JSON.'}
+}
+$('#save').onclick=()=>{
+ const current=entered();if(!Object.keys(current).length)return
+ const link=tag('a','');link.href=URL.createObjectURL(new Blob([JSON.stringify({round:review.round,votes:current})],{type:'application/json'}))
+ link.download='desrid-'+mode+'-'+review.round+(review.tasks.every(done)?'':'-draft')+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+$('#copy').onclick=async()=>{
+ const summary=$('#summary')
+ const text=review.tasks.filter(v=>votes[v.id]?.pick).map(v=>{
+  const {pick,why}=votes[v.id]
+  return Number(v.id)+' — '+names[pick]+(why.trim()?' ('+why.trim()+')':'')
+ }).join('\n')
+ if(!text)return
+ try{
+  await navigator.clipboard.writeText(text)
+  $('#message').textContent='Выбор скопирован. Вставь его в чат.'
+  $('#message').scrollIntoView({block:'center'})
+ }catch{
+  summary.value=text;summary.hidden=false;summary.focus();summary.select()
+  $('#message').textContent='Скопируй выделенный текст и вставь в чат.'
+ }
+}
+$('#task').onchange=e=>show(Number(e.target.value));$('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1)
+$('#advance').onclick=()=>{
+ if(pos+1<review.tasks.length)show(pos+1)
+ else {
+  const missing=review.tasks.findIndex(v=>!votes[v.id]?.pick)
+  if(missing<0)$('#copy').click()
+  else show(missing)
+ }
+}
+window.addEventListener('resize',layout)
+choices($('#modes'),[['screen','Интерфейсы'],['text','Рекомендации']],mode,switchMode)
+switchMode(mode)
+</script></html>

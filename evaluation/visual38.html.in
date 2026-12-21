@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; frame-src 'self' about:; form-action 'none'; base-uri 'none'; media-src data:">
+<title>Слепое сравнение · 24 задания</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b2929;background:#f3f5f4;font:16px/1.45 'Segoe UI',Arial,sans-serif;--accent:#106249;--line:#cbd5d0;--mute:#53635f}
+main,header>div{max-width:2100px;margin:auto;padding:0 clamp(16px,3vw,60px)}
+header{background:#fff;border-bottom:1px solid var(--line)}.flex,button,.seg{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header .flex{min-height:72px;gap:16px}header strong{font-size:18px;letter-spacing:-.3px}.mark{width:32px;height:32px;color:var(--accent)}
+.push{margin-left:auto}button,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer;min-height:40px;padding:8px 14px;background:white;border:1px solid var(--line);border-radius:8px;justify-content:center;line-height:1.3;font-size:14px;font-weight:600}
+button:enabled:hover,select:hover{background:#e2ede8}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,select:focus-visible,textarea:focus-visible,iframe:focus-visible{outline:2px solid #19755b;outline-offset:3px}
+button.primary,button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+button.primary:enabled:hover,button[aria-pressed=true]:hover{background:#0e4939}
+#count{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px}
+#progress{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;padding-top:16px}
+#progress button{min-height:24px;padding:0;position:relative;background:none;border:0}
+#progress button:before{content:'';width:100%;height:4px;border-radius:4px;background:#d3dcd8}
+#progress button.done:before{background:#44977a}#progress button[aria-current=step]:before,#progress button:hover:before{background:#172d26;height:8px}
+#picker{max-width:100%;font-size:14px;color:#405851}#picker option{color:#172321}
+h1{font-size:clamp(28px,3vw,44px);line-height:1.12;letter-spacing:-1px;margin:12px 0}
+#brief{margin:0;max-width:90ch;color:#394844}#category{font-size:14px;font-weight:600;color:var(--accent)}
+#settings{margin:24px 0 16px;justify-content:space-between}
+.seg{gap:4px;padding:4px;background:#e4e9e6;border-radius:10px}
+.seg button{background:transparent;border-color:transparent;min-height:34px;padding:6px 12px}
+.seg button[aria-pressed=true]{background:white;color:#16382d;box-shadow:0 1px 3px #162b2420}
+#stage{display:grid;gap:16px;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr))}
+#stage.single{grid-template-columns:minmax(0,1fr)}
+article{min-width:0}article>.flex{margin-bottom:8px}article b{font-size:16px}
+article button{font-size:14px;padding:4px 10px;min-height:34px}
+.scale{font:13px/1.4 Consolas,monospace;color:var(--mute)}
+.view{margin:auto;position:relative;border-radius:6px;overflow:hidden;background:#fff;outline:1px solid #152c261c;box-shadow:0 3px 8px #132f2410}
+iframe{display:block;border:0;transform-origin:top left;background:#fff}
+#stage.actual .view{overflow:auto;width:100%!important;max-height:85vh}
+#vote{padding:20px 0;border-top:1px solid var(--line);margin-top:24px}
+#vote strong{margin-right:12px}#vote button{min-width:48px}#why{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:64px;resize:vertical;margin:14px 0}
+#state{font-size:14px;color:var(--mute)}footer{padding-bottom:40px}
+svg{flex-shrink:0}button svg{width:16px;height:16px}
+[hidden]{display:none!important}
+@media(max-width:900px){#stage{grid-template-columns:minmax(0,1fr)}header .flex{gap:8px;padding-top:12px;padding-bottom:12px}#settings .seg{flex-wrap:wrap}#progress{gap:3px}#vote strong{width:100%}#state{width:100%}header strong{font-size:16px}}
+@media(max-width:620px){#picker{width:100%}#count{margin-left:0}header .primary{margin-left:auto}#settings{margin-top:16px}header strong{width:calc(100% - 44px)}#mode button{padding:6px 9px}.flex{gap:6px}#progress{padding-top:6px}}
+</style></head>
+<body><header><div class="flex">
+<svg class="mark" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M1 4h8v24H1zm11 0h8v15h-8zm11 0h8v20h-8z"/></svg>
+<strong>Слепое сравнение</strong><span class="push" id="count" aria-live="polite"></span>
+<button class="primary" id="export" disabled><svg aria-hidden="true" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>Скачать оценки</button>
+</div></header>
+<main><nav id="progress" aria-label="Задания"></nav>
+<div class="flex"><span id="category"></span><select id="picker" class="push" aria-label="Перейти к заданию"></select></div>
+<h1></h1><p id="brief"></p>
+<div class="flex" id="settings"><div id="mode" class="seg" role="group" aria-label="Режим просмотра"></div>
+<div class="flex"><div id="sizes" class="seg" role="group" aria-label="Размер окна"></div>
+<button id="actual" hidden>Масштаб 100%</button>
+<button id="reset" title="Сбросить состояние прототипа"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 1v5h5M2 6a6 6 0 1 1 0 5"/></svg>Сначала</button></div></div>
+<section id="stage"></section>
+<section id="vote"><div class="flex" id="options"><strong>Какой вариант лучше решает задачу?</strong></div>
+<textarea id="why" rows="2" placeholder="Что повлияло на выбор? Комментарий необязателен" aria-label="Комментарий к выбору"></textarea>
+<footer class="flex"><span id="state" role="status"></span><button class="push" id="prev">Назад</button><button class="primary" id="next">Следующее задание</button></footer>
+</section></main>
+<script>
+const data=ROUND_PAYLOAD
+const $=s=>document.querySelector(s), tasks=data.tasks, key='visual-38-'+data.round
+const choices={A:'A',B:'B',C:'C',tie:'Равноценны',reject:'Ни один'}
+let idx=0,mode='all',size=0,actual=false,votes={},stored=true
+try{votes=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{stored=false}
+const button=(txt,fn)=>{const b=document.createElement('button');b.textContent=txt;b.onclick=fn;return b}
+function segment(sel,items,current,fn){
+ const host=$(sel);host.replaceChildren()
+ for(const [k,v] of Object.entries(items)){
+  const b=button(v,()=>fn(k));b.setAttribute('aria-pressed',String(k===current));host.append(b)
+ }
+}
+function refresh(){
+ const n=tasks.filter(t=>Object.hasOwn(choices,votes[t.id]?.pick)).length
+ $('#count').textContent='Оценено '+n+' из 24'
+ $('#export').disabled=n!==24
+ $('#state').textContent=stored?(n===24?'Все оценки готовы к выгрузке':'Черновик хранится в этом браузере'):'Автосохранение недоступно. Оставьте страницу открытой'
+ $('#next').textContent=idx===23?'К пропущенному':'Следующее задание'
+ $('#next').disabled=idx===23&&n===24
+ $('#prev').disabled=!idx
+ document.querySelectorAll('#progress button').forEach((b,i)=>{
+  b.classList.toggle('done',!!votes[tasks[i].id]?.pick)
+  b.setAttribute('aria-current',i===idx?'step':'false')
+ })
+ for(const b of document.querySelectorAll('#options button'))b.setAttribute('aria-pressed',String(b.value===votes[tasks[idx].id]?.pick))
+}
+function commit(fields){
+ const id=tasks[idx].id
+ votes[id]={...votes[id],...fields}
+ try{localStorage.setItem(key,JSON.stringify(votes))}catch{stored=false}
+ refresh()
+}
+function fit(){
+ const [w,h]=tasks[idx].sizes[size]
+ for(const article of document.querySelectorAll('article')){
+  const scale=actual?1:Math.min(1,article.clientWidth/w)
+  const view=article.querySelector('.view'),f=view.firstChild
+  view.style.width=Math.floor(w*scale)+'px'
+  view.style.height=Math.ceil(h*scale)+'px'
+  f.style.transform='scale('+scale+')'
+  article.querySelector('.scale').textContent=Math.round(scale*100)+'%'
+ }
+}
+function render(){
+ const t=tasks[idx],stage=$('#stage'),[w,h]=t.sizes[size]
+ const modes={all:'Сравнить',A:'A',B:'B',C:'C'}
+ if(t.source)modes.source='Исходник'
+ if(t.ref)modes.ref='Эталон'
+ segment('#mode',modes,mode,k=>{mode=k;actual=false;render()})
+ segment('#sizes',t.sizes.map(s=>s.join(' × ')),String(size),k=>{size=Number(k);render()})
+ $('#actual').hidden=mode==='all';$('#actual').setAttribute('aria-pressed',String(actual))
+ stage.className=(mode==='all'?'':'single')+(actual?' actual':'')
+ stage.replaceChildren()
+ for(const k of mode==='all'?['A','B','C']:[mode]){
+  const title=t.html[k]?'Вариант '+k:modes[k]
+  const article=document.createElement('article')
+  const bar=document.createElement('div');bar.className='flex'
+  const b=document.createElement('b');b.textContent=title
+  const label=document.createElement('span');label.className='scale'
+  const zoom=button(mode==='all'?'Развернуть':'К сравнению',()=>{mode=mode==='all'?k:'all';actual=false;render()});zoom.className='push'
+  bar.append(b,label,zoom)
+  const view=document.createElement('div');view.className='view'
+  const f=document.createElement('iframe')
+  f.title=title;f.setAttribute('sandbox','allow-scripts allow-forms');f.width=w;f.height=h;f.srcdoc=t.html[k]||t[k]
+  view.append(f);article.append(bar,view);stage.append(article)
+ }
+ fit()
+}
+function navigate(i){
+ if(i<0||i>=tasks.length)return
+ idx=i;mode='all';actual=false;size=0
+ const t=tasks[i]
+ $('#picker').value=String(i)
+ $('#category').textContent=t.id+' / 24  ·  '+t.category
+ $('h1').textContent=t.title;$('#brief').textContent=t.brief
+ $('#why').value=votes[t.id]?.why||''
+ render();refresh();window.scrollTo(0,0)
+}
+for(const [i,t] of tasks.entries()){
+ const b=button('',()=>navigate(i));b.title=t.id+' · '+t.title;b.setAttribute('aria-label',b.title);$('#progress').append(b)
+ $('#picker').add(new Option(b.title,String(i)))
+}
+for(const [k,title] of Object.entries(choices)){
+ const b=button(title,()=>commit({pick:k,why:$('#why').value}));b.value=k;$('#options').append(b)
+}
+$('#why').oninput=e=>commit({why:e.target.value})
+$('#picker').onchange=e=>navigate(Number(e.target.value))
+$('#prev').onclick=()=>navigate(idx-1)
+$('#next').onclick=()=>navigate(idx<23?idx+1:tasks.findIndex(t=>!votes[t.id]?.pick))
+$('#actual').onclick=()=>{actual=!actual;$('#stage').classList.toggle('actual',actual);$('#actual').setAttribute('aria-pressed',String(actual));fit()}
+$('#reset').onclick=render
+$('#export').onclick=()=>{
+ if(!tasks.every(t=>Object.hasOwn(choices,votes[t.id]?.pick)))return
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({round:data.round,votes},null,2)],{type:'application/json'}))
+ a.download='visual-38-'+data.round+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+addEventListener('resize',fit)
+navigate(0)
+</script></body></html>

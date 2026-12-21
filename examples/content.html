@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Срок изготовления образца</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0 auto;width:min(90%,620px);color:#182d33;background:#f8f6f0;font:16px/1.5 system-ui}
+  main{margin:10vh auto}
+  h1{font:normal 36px/1.1 Georgia,serif;margin:16px 0 42px}
+  nav{display:flex;gap:6px;flex-wrap:wrap}
+  button{font:inherit;padding:10px 16px;cursor:pointer;background:transparent;color:inherit;border:1px solid #738083}
+  [aria-pressed=true]{background:#183f42;color:white;border-color:#183f42}
+  p{margin:26px 0 0;padding-top:16px;border-top:1px solid #b1b8b7}
+  strong{display:block;font-size:26px}
+</style>
+<main>
+  <small>Учебный пример</small>
+  <h1>Монтажная пластина</h1>
+  <nav aria-label="Материал">
+    <button id="aluminum" aria-pressed="true">Алюминий</button>
+    <button id="brass" aria-pressed="false">Латунь</button>
+  </nav>
+  <p aria-live="polite">Срок изготовления образца<strong id="time">7 дней</strong></p>
+</main>
+<script>
+  const buttons=document.querySelectorAll('button');
+  for (const button of buttons) button.onclick=()=>{
+    for (const other of buttons) other.setAttribute('aria-pressed',String(other===button));
+    document.querySelector('#time').textContent=button.id==='brass'?'12 дней':'7 дней';
+  };
+</script>
+</html>

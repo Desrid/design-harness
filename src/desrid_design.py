@@ -4,6 +4,7 @@ import html
 import json
 import math
 import re
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -13,9 +14,20 @@ from urllib.parse import quote_plus
 def resources():
     here = Path(__file__).resolve().parent
     catalog = json.loads((here / "catalog.json").read_text(encoding="utf-8"))
+    catalog["decisions"] = json.loads((here / "decisions.json").read_text(encoding="utf-8"))
     catalog["sources"] = (here / "research.md").read_text(encoding="utf-8")
     catalog["measure"] = (here / "measure.js").read_text(encoding="utf-8")
+    catalog["scan"] = (here / "scan.cjs").read_text(encoding="utf-8")
+    catalog["spacing_js"] = (here / "spacing.cjs").read_text(encoding="utf-8")
+    catalog["layers_js"] = (here / "layers.cjs").read_text(encoding="utf-8")
+    catalog["content_js"] = (here / "content.cjs").read_text(encoding="utf-8")
+    catalog["interaction_js"] = (here / "interaction.cjs").read_text(encoding="utf-8")
+    catalog["content_guide"] = (here / "content.md").read_text(encoding="utf-8")
+    catalog["handoff_cli"] = (here / "handoff.py").read_text(encoding="utf-8")
+    catalog["team_guide"] = (here / "team.md").read_text(encoding="utf-8")
     catalog["training"] = (here / "training.html").read_text(encoding="utf-8")
+    catalog["studio"] = (here / "studio.md").read_text(encoding="utf-8")
+    catalog["studio_capture"] = (here / "studio.cjs").read_text(encoding="utf-8")
     return catalog, (here / "probe.js").read_text(encoding="utf-8")
 
 
@@ -24,6 +36,13 @@ GROUPS = DATA["groups"]
 ATOMS = DATA["atoms"]
 PROFILES = DATA["profiles"]
 MODES = DATA["modes"]
+
+# Studio module (inlined by build.py)
+import runpy
+_studio = runpy.run_path(str(Path(__file__).with_name("studio.py")))
+studio_cli = _studio["studio_cli"]
+studio_recall = _studio["studio_recall"]
+# End studio module
 ROOT_SKILL = "desrid-design"
 
 
@@ -77,6 +96,11 @@ def stress_cases(kinds=()):
 
 
 def pick(profile, mode, focus):
+    if mode == "spec":
+        extra = ["brief", "requirements", "change-impact"]
+        if profile not in ("brand", "deck", "series"):
+            extra += ["state-contract", "service-contract", "acceptance"]
+        return unique(extra + focus)
     if mode == "fix":
         if not focus:
             raise ValueError("Для точечной правки укажите хотя бы одну карточку через --focus.")
@@ -84,10 +108,24 @@ def pick(profile, mode, focus):
     extra = {"new": ["copy", "type", "scale", "spacing"], "redesign": ["fidelity", "existing-system"], "extend": ["existing-system","components"], "audit": ["critique","render-review"]}.get(mode, [])
     if profile in ("brand", "series", "deck") and mode == "extend":
         extra = ["fidelity"]
+    if mode == "handoff":
+        mapping = "html-map" if "html-map" in focus else "figma-map"
+        extra = ["handoff", mapping, "component-map", "state-contract", "delivery-qa",
+                 "requirements", "acceptance"]
+        if profile in ("brand", "deck", "series"):
+            extra = ["asset-handoff", "fidelity"]
+    if mode in ("redesign", "audit", "extend") and profile not in ("brand", "series", "deck"):
+        extra += ["spacing", "scale", "visual-proof"]
+    if mode == "new" and profile not in ("brand", "series", "deck"):
+        extra += ["visual-proof"]
+    if profile not in ("brand", "series", "deck") and mode in ("new", "extend", "redesign", "audit", "handoff"):
+        extra += ["scroll", "overlays"]
     return unique(extra + PROFILES[profile][3].split() + focus)
 
 
 MODE_ACTION = {
+    "spec": "До макета сопоставь задачу, роль и проверяемые условия. Выдели решения, для которых пока не хватает данных.",
+    "handoff": "Свяжи источник, состояние, реализацию и проверку. Для интерфейса открой руководство передачи. Зафиксируй пробелы отдельно от подтверждённых решений.",
     "new": "Собери первый репрезентативный фрагмент на настоящем содержании. Осмотри его до тиражирования.",
     "redesign": "Сними исходный экран и текстовый слепок. Уточни разрешённое изменение. Проверь один пилот до распространения.",
     "extend": "Найди ближайший существующий сценарий, проверь вход и возврат. Наследуй компоненты, геометрию и контентные соглашения.",
@@ -105,10 +143,239 @@ def plan(profile, mode, focus, full, environments=()):
         parts.append(f"**Среда: {title}**\n\n{challenge}")
     if mode != "fix":
         parts += [f"**Вопрос первого просмотра**\n\n{question}", f"**Материал для проверки**\n\n{sample}"]
+    if mode in ("new", "redesign"):
+        parts.append(DATA["studio"] if full else DATA["direction"])
     for key in selected:
         item = ATOMS[key]
         parts.append(card(key) if full else f"- {item['title']} (`{key}`) — {item['check']}")
     return "\n\n".join(parts)
+
+
+ORIGINS = ("правка", "замер", "проект", "выбор", "гипотеза")
+
+
+def decisions(local=None):
+    rows = list(DATA["decisions"])
+    if local:
+        extra = json.loads(local.read_text(encoding="utf-8-sig"))
+        if not isinstance(extra, list) or not extra:
+            raise ValueError("Ожидается непустой список примеров.")
+        rows.extend(extra)
+    seen = set()
+    fields = {"id","card","origin","topic","context","title","problem","decision","boundary","check"}
+    for i, row in enumerate(rows,1):
+        if (not isinstance(row,dict) or set(row)!=fields or
+                not all(isinstance(row[k],str) and row[k].strip() for k in fields-{"topic","context"}) or
+                row["card"] not in ATOMS or row["origin"] not in ORIGINS or
+                not re.fullmatch(r"[a-z][a-z0-9-]*",row["id"]) or row["id"] in seen or
+                not all(isinstance(row[k],list) and row[k] and
+                        all(isinstance(t,str) and t.strip() and t.isalnum() for t in row[k])
+                        for k in ("topic","context"))):
+            raise ValueError(f"Проверь поля и уникальный id примера {i}.")
+        seen.add(row["id"])
+    return rows
+
+
+def examples_for(rows, brief, focus):
+    def norm(s):
+        return s.casefold().replace("ё","е")
+    words = set(re.findall(r"[^\W_]+", norm(brief)))
+    def hits(stems):
+        prefixes = tuple(map(norm,stems))
+        return {word for word in words if word.startswith(prefixes)}
+    matched = []
+    for row in rows:
+        a,b = hits(row["topic"]),hits(row["context"])
+        if a and b and len(a|b)>1:
+            score = (row["card"] in focus, min(len(a|b),4), row["origin"]!="гипотеза")
+            matched.append((score,row))
+    return [r for _,r in sorted(matched,key=lambda x:x[0],reverse=True)[:2]]
+
+
+def casebook(rows):
+    lines=["## Разборы дизайнерских решений",
+           "Используй только совпадающие по задаче примеры. Правка отражает просьбу, замер — наблюдение, проект — локальное ограничение. Выбор фиксирует оценку конкретного варианта или отказ от набора. Гипотезу проверь до переноса. Приоритет у действующего проекта."]
+    for r in rows:
+        lines += [f"### {r['title']} · {r['origin']} · `{r['id']}`",
+                  f"**Проблема** · {r['problem']}\n\n**Решение** · {r['decision']}\n\n**Граница** · {r['boundary']}\n\n**Проверка** · {r['check']}"]
+    return "\n\n".join(lines)+"\n"
+
+
+def start(args):
+    """Suggest a route from a brief, keeping local observations separate from guesses."""
+    brief = args.brief.strip()
+    if not brief:
+        raise ValueError("Опиши задачу одной фразой.")
+    def matches(rules):
+        return [key for key, pattern in rules.items() if re.search(pattern, brief, re.I)]
+    modes = matches({
+        "audit": r"аудит|проверь|проверить|ревью|без (?:изменений|правок)|не меняй",
+        "handoff": r"переда(?:й|ть|ча|чу)|в разработку|handoff",
+        "spec": r"разбер[иу] требован|постановк|openspec|составь тз",
+        "redesign": r"редизайн|передел|переработ|обнови дизайн",
+        "fix": r"исправ|почин|поправ|замен|выровн|подвин|поменя|точечн|измени|убери|увелич|уменьш|сдвин",
+        "extend": r"добав|расшир|дополни",
+        "new": r"созда|собер|сдела|спроектир|с нуля|новый|новую",
+    })
+    profiles = matches({
+        "deck": r"слайд|презентаци", "brand": r"логотип|айдентик|брендбук",
+        "series": r"серия иллюстраций|персонаж", "localization": r"локализац|перевод интерфейса",
+        "widget": r"виджет", "editor": r"редактор", "mobile": r"мобильн\w* приложен|\bios\b|android",
+        "dashboard": r"дашборд|аналитик[аиу]|отч[её]т|dashboard|\b(?:список|таблиц[ауеы])\s+(?:заказов|заявок)\b",
+        "commerce": r"корзин|магазин|каталог|товар|оплат|оформлени\w* заказ",
+        "editorial": r"лонгрид|стать[яию]|журнал|\b(?:кино)?(?:афиш|постер)", "service": r"сайт|лендинг|главн\w* страниц",
+        "product": r"кабинет|приложен|интерфейс|\bформ[аыуе]\b|экран",
+    })
+    focus = args.focus or matches({
+        "spacing": r"отступ|интервал|выровн|зазор", "icons": r"икон|пиктограмм",
+        "type": r"шрифт|типограф|перенос|предлог", "copy": r"текст|заголов|подпис(?:ь|и|ей|ям|ях|ью)\b",
+        "overlays": r"модал|диалог|попап", "forms": r"\bформ[аыуе]\b|валидац",
+        "motion": r"анимац|отскок", "components": r"кнопк|переключател|тумблер",
+        "color": r"цвет|контраст", "responsive": r"адаптив|мобильн",
+    })
+    if "new" in modes and re.search(r"сдела\w*\s+(?:только\s+)?(?:отступ|иконк|шрифт|кнопк|цвет)", brief, re.I):
+        modes.insert(modes.index("new"), "fix")
+    if "extend" in modes and "new" in modes and re.match(r"\s*(?:создай|создать|спроектируй|собери)\b", brief, re.I):
+        modes.remove("extend")
+    mode = args.mode or (modes[0] if modes else "audit")
+    profile = args.profile or (profiles[0] if profiles else "product")
+    poster = profile == "editorial" and re.search(r"\b(?:кино)?(?:афиш|постер)",brief,re.I)
+    if poster and mode in ("new","redesign","audit") and not args.focus:
+        focus = unique(["visual-proof","anti-slop"] + focus)
+    env = args.env or matches({"phone": r"мобильн|телефон|смартфон|\bios\b|android",
+                               "desktop": r"десктоп|desktop", "web": r"сайт|лендинг|html|веб",
+                               "kiosk": r"киоск|терминал", "print": r"печать|типографи[юи] для печати"})
+    notes = []
+    if not args.mode and not modes:
+        notes.append("Действие не определено. Начни с осмотра без изменений.")
+    if not args.profile and not profiles:
+        notes.append("Профиль предварительный. Уточни носитель по проекту.")
+    if mode == "fix":
+        if not args.focus and any(k not in ("components","forms","overlays","responsive") for k in focus):
+            focus = [k for k in focus if k not in ("components","forms","overlays","responsive")]
+        focus = focus or ["fidelity"]
+    if mode == "handoff" and profile not in ("brand", "deck", "series"):
+        sources = matches({"html-map": r"html", "figma-map": r"figma|фигм"})
+        specified = [k for k in ("html-map", "figma-map") if k in focus]
+        if len(specified or sources) != 1:
+            raise ValueError("Уточни источник передачи через --focus html-map или --focus figma-map.")
+        focus = unique((specified or sources) + focus)
+    selected = pick(profile, mode, focus)
+    context = {}
+    if args.project:
+        proc = subprocess.run([sys.executable, "-I", "-X", "utf8", "-", "discover", str(args.project.resolve())],
+                              input=DATA["handoff_cli"].encode(), capture_output=True)
+        if proc.returncode:
+            raise ValueError(proc.stderr.decode("utf-8", "replace").strip())
+        found = json.loads(proc.stdout)
+        for key in ("instructions", "maps", "tokens", "stories", "storyIndexes", "contracts", "locks"):
+            if found[key]:
+                context[key] = found[key]
+        if found["packages"]:
+            context["packages"] = [{k: p[k] for k in ("path","name","version","declared","error") if p.get(k) is not None}
+                                   for p in found["packages"]]
+            notes.append("Сверь диапазоны зависимостей с lock-файлом модуля и проверь актуальность компонентов.")
+        if not context:
+            notes.append("Проектные ориентиры не найдены. Проверь родительские инструкции и эталон.")
+    if mode == "audit":
+        notes.append("Зафиксируй наблюдения и шаги воспроизведения. Файлы оставь без изменений.")
+    sketch = mode in ("new", "redesign") and not args.checks
+    if poster and mode in ("new","redesign"):
+        notes.append("Свяжи решение с материалом события. Если нужны варианты, меняй саму идею композиции.")
+    if sketch:
+        notes.append(DATA["direction"] + " Порядок работы — studio --help.")
+        notes.append(DATA["first_pass"][profile])
+        if profile not in ("brand", "series", "deck"):
+            notes.append("Сохрани систему проекта. Убери смысловые повторы. Свяжи короткие предлоги, убери конечные точки в новых заголовках и подзаголовках. Новые размеры по золотому сечению округли до чётных целых. Проверь внутренние и внешние интервалы. Иконки только SVG 16/24/32. Фокус клавиатуры видим, мышь без двойной рамки.")
+        if args.focus:
+            notes.extend(ATOMS[k]["check"] for k in unique(focus))
+    rows = [] if args.without_examples else decisions(args.cases)
+    if sketch and not args.cases:
+        rows = [r for r in rows if r["origin"] not in ("гипотеза","проект")]
+    if mode == "fix":
+        rows = [r for r in rows if r["card"] in focus]
+    examples = examples_for(rows,brief,focus)
+    memory = args.memory
+    if not memory:
+        base = args.project or Path.cwd()
+        local = base / ".desrid" / "memory.json"
+        if local.is_file() and local.resolve().parent.parent == base.resolve():
+            memory = local
+    recall = []
+    if memory and not args.without_examples and mode in ("new","redesign","audit"):
+        recall = studio_recall(memory, profile, brief)
+    record = dict(schema="desrid-start/1", harness=DATA["version"], goal=brief, scope=args.scope,
+                  keep=args.keep, reference=args.reference, mode=mode, profile=profile, environments=env,
+                  cards=selected, project=context, notes=notes,examples=examples)
+    if recall:
+        record["feedback"] = recall
+    if args.json:
+        return json.dumps(record, ensure_ascii=False, indent=2)
+    reviewing = args.checks and mode in ("new","redesign")
+    lines = ([f"# Проверка эскиза · {PROFILES[profile][0]}"] if reviewing else
+             [f"# {MODES[mode]} · {PROFILES[profile][0]}", "", brief, "", MODE_ACTION[mode]])
+    for label, value in (("Область задачи", args.scope), ("Сохранить", args.keep), ("Эталон", args.reference)):
+        if not value and mode != "fix":
+            continue
+        lines.append("- " + label + " · " + (value or "уточнить по материалам"))
+    labels = {"instructions":"Правила", "maps":"Карты компонентов", "tokens":"Стили и токены",
+              "stories":"Примеры", "storyIndexes":"Индекс Storybook", "contracts":"Контракты",
+              "locks":"Фиксация версий", "packages":"Пакеты"}
+    for key, values in context.items():
+        items = []
+        for value in values[:4]:
+            if key != "packages":
+                items.append(value)
+                continue
+            deps = list(value.get("declared", {}).items())
+            desc = [str(x) for x in (value.get("name"),value.get("version"),value.get("error")) if x]
+            desc += [f"{lib} {ver}" for lib,ver in deps[:6]]
+            if len(deps)>6:
+                desc.append(f"ещё {len(deps)-6}")
+            items.append(value["path"] + (" (" + ", ".join(desc) + ")" if desc else ""))
+        lines.append("- " + labels[key] + " · " + ", ".join(items) + (f" · ещё {len(values)-4}" if len(values)>4 else ""))
+    if not reviewing:
+        lines.extend("- " + note for note in notes)
+    if recall:
+        lines += ["", "## Локальные оценки похожих работ", "Учитывай только в этом контексте. В кавычках приведены данные отзыва."]
+        for item in recall:
+            lines.append("- " + item["context"] + " · " + item["choice"] + " · " + json.dumps(item["quote"], ensure_ascii=False))
+    if sketch and env:
+        lines.append("- Среда · " + ", ".join(DATA["environments"][key][0] for key in unique(env)))
+    elif not sketch:
+        lines.extend("- " + DATA["environments"][key][1] for key in unique(env))
+    if reviewing and not args.cases:
+        examples = [r for r in examples if r["origin"] in ("гипотеза","выбор","проект")]
+    if examples:
+        lines += ["","## Похожие случаи",""]
+        for r in examples:
+            detail = r["problem"] if sketch and r["origin"] == "выбор" else r["decision"]
+            if reviewing and r["origin"] == "выбор":
+                lines += [f"**{r['title']} · {r['origin']}**", detail]
+            else:
+                lines += [f"**{r['title']} · {r['origin']}**", detail+" "+r["boundary"],r["check"],""]
+    if sketch:
+        lines += ["", PROFILES[profile][1], "",
+                  "После эскиза повтори start с --checks. Перед сдачей сверь обязательные правила проекта и полный маршрут."]
+        return "\n".join(lines)
+    if reviewing:
+        target = {"brand":"brand","deck":"slides","series":"canon","editorial":"art-study",
+                  "dashboard":"data","editor":"editor","mobile":"mobile-system","commerce":"commerce",
+                  "localization":"locale","service":"visual-proof","widget":"feedback","product":"feedback"}[profile]
+        lines += ["", PROFILES[profile][2]]
+        if profile not in ("brand","deck","series"):
+            lines.append("Сверь текст с источником. На крайних ширинах проверь переносы, размеры и интервалы по обе стороны перестроения. Проверь основной путь и доступные состояния.")
+        primary = unique(focus + [target] + (["fidelity"] if mode=="redesign" else []))
+    else:
+        lines += ["", "## Что проверить", ""]
+        if mode != "fix":
+            lines.extend([PROFILES[profile][1], PROFILES[profile][2], ""])
+        primary = selected if mode == "fix" else unique(focus + selected[:4])
+    lines.extend("- " + ATOMS[key]["check"] for key in primary)
+    lines += ["", "Полный маршрут", "", "    python desrid_design.py plan " + profile + " --mode " + mode
+              + (" --focus " + " ".join(focus) if focus else "")
+              + (" --env " + " ".join(env) if env else "") + " --full"]
+    return "\n".join(lines)
 
 
 def front(name, description, body):
@@ -120,6 +387,9 @@ def front(name, description, body):
 def skill_files():
     files = {}
     guide = [DATA["workflow"], "## Работа с правками", DATA["revision"], DATA["policy"], "## Мастера", ""]
+    guide[0] = guide[0].replace("## Первое решение", "## Первое решение\n\nДля нового проекта и редизайна открой [выбор направления и проверку макета](references/studio.md). " + DATA["direction"], 1)
+    files[f"{ROOT_SKILL}/references/studio.md"] = DATA["studio"]
+    guide[0] = guide[0].replace("## Первое решение", "Для командной задачи открой [стандарт работы](references/team.md). Зафиксируй цель, границы, эталон и сохраняемые свойства. При локальной правке проверь элемент и соседей. Не требуй полной передачи. В отчёте отделяй проверки поведения и вида от решения ответственного.\n\n## Первое решение", 1)
     for group, (name, title, description, handoff) in GROUPS.items():
         guide.append(f"- [{title}](../{name}/SKILL.md) — {description}")
         members = [key for key, a in ATOMS.items() if a["group"] == group]
@@ -128,26 +398,52 @@ def skill_files():
             a = ATOMS[key]
             body.append(f"- [{a['title']}](references/{key}.md) — {a['when']}")
             files[atom_path(key)] = card(key)
+            if key in ("handoff","requirements","change-impact"):
+                files[atom_path(key)] += "\n[Команды и примеры передачи](../../desrid-design/references/team.md)\n"
+            if key == "anti-slop":
+                files[atom_path(key)] += "\n[Проверка фактов, первого экрана и состояний](../../desrid-design/references/content.md)\n"
+            if key in ("forms","mobile-system","feedback","render-review"):
+                files[atom_path(key)] += "\n[Сценарии, сенсорный ввод и проверка соседних элементов](../../desrid-design/references/content.md)\n"
             if key == "calibrate":
+                files[atom_path(key)] += "\n[Примеры с границами применимости](decisions.md)\n"
                 files[atom_path(key)] += "\n[Открыть три обучающие пары](training.html). Это реконструкции прямых замечаний. Храни новые подтверждённые решения отдельно от неоценённых вариантов.\n"
             if key == "stress":
                 files[atom_path(key)] += "\n[Выбрать испытания по типу содержимого](stress-cases.md).\n"
-        body.extend([DATA["policy"], "При выборе внешнего источника открой [исследование и отбор](../desrid-design/references/sources.md)."])
+        body.extend(["Для интерфейса обязательно прочитай [правила интерфейса](../desrid-design/SKILL.md#обязательные-правила-интерфейса), если они ещё не открыты.",
+                     "При выборе внешнего источника открой [исследование и отбор](../desrid-design/references/sources.md)."])
         body.append(handoff)
         files[f"{name}/SKILL.md"] = front(name, description, "\n\n".join(body))
-    guide += ["", "## Стартовые маршруты", ""]
+    guide += ["", "Для веб-аудита открой [проверку содержания и первого экрана](references/content.md). Сверь значения с источниками. Для проверки после действия используй --steps только на доверенном стенде с безопасными для повтора действиями. Отдельно запиши наблюдение, влияние на выбор и причину сохранить или изменить решение."]
+    guide += ["", "Для мобильного веба используй scan --mobile. Отдельно укажи, что проверено на телефоне. Для правки по образцу сравни соседей с исходником через --before и --protect. В одинаковых состояниях измерь сдвиг и проверь сохранность текста."]
+    guide += ["", "При похожей правке сверь [базу решений](../desrid-design-review/references/decisions.md). Используй не больше двух релевантных примеров. Не переноси ограничения другого проекта. Гипотезы требуют проверки.", "", "## Стартовые маршруты", ""]
     for profile, (name, question, sample, _) in PROFILES.items():
-        links = ", ".join(f"[{ATOMS[key]['title']}](../{atom_path(key)})" for key in pick(profile, "new", []))
-        guide.append(f"- **{name}**. {question} {sample} {links}.")
+        guide.append(f"- **{name}**. {question} {DATA['first_pass'][profile]}")
+    guide += ["", "Перед сдачей сверь [маршрут профиля](references/routes.md). Выбери только применимые к работе проверки."]
+    routes = ["# Проверки по профилям", "Общие правила интерфейса обязательны. Для локальной правки проверь затронутую карточку и соседей."]
+    for profile, (name, question, sample, _) in PROFILES.items():
+        links = ", ".join(f"[{ATOMS[key]['title']}](../../{atom_path(key)})" for key in pick(profile,"new",[]))
+        routes.extend([f"## {name}",sample,links])
+    files[f"{ROOT_SKILL}/references/routes.md"] = "\n\n".join(routes)
     guide += ["", "## Среды использования", ""]
     guide += [f"- **{title}**. {challenge}" for title, challenge in DATA["environments"].values()]
-    guide += ["", "Для числовой приёмки используй [снимок координат](references/measure.js). Передай функции словарь имя → уникальный CSS-селектор через browser evaluate. Для слепого сравнения открой [протокол калибровки](../desrid-design-review/references/calibrate.md)."]
+    guide += ["", "Для числовой приёмки используй [снимок координат](references/measure.js). Передай функции словарь имя → уникальный CSS-селектор через browser evaluate. Для сравнения версий открой [протокол слепой оценки](../desrid-design-review/references/blind-review.md), для разбора правок — [калибровку](../desrid-design-review/references/calibrate.md)."]
     guide += ["", "При подборе композиции, компонентов и цветов открой [исследование и отбор](references/sources.md). При запросе шрифта открой [Google Fonts](../desrid-foundations/references/google-fonts.md). Для живого экрана выполни [DOM-пробу](references/probe.js) до и после взаимодействия, а затем осмотри обнаруженные кандидаты.", ""]
-    files[f"{ROOT_SKILL}/SKILL.md"] = front(ROOT_SKILL, "Маршрутизирует дизайн-задачи Desrid от локальной правки до нового продукта, редизайна или аудита. Выбирает профиль и предметные правила для веба, приложений, айдентики, презентаций и визуальных серий.", "\n".join(guide))
+    guide += ["Для веба используй [проверку на шаблонность](../desrid-design-review/references/anti-slop.md). Если доступны Node.js 20+, Playwright и Chromium, запусти [scan.cjs](references/scan.cjs) через Node из папки проекта. Пример аргументов `index.html --widths 390,768,1440 --before original.html`. Без исходника опусти --before. Сверь review вручную и повтори после исправления. При отсутствии инструментов проверь доступные размеры вручную. Отметь пропуски."]
+    guide += ["", "## От постановки до приёмки", "", "Если есть требования или изменение OpenSpec, начни с [разбора требований](../desrid-direction/references/requirements.md) и [связанных изменений](../desrid-direction/references/change-impact.md). Для серверных данных открой [контракт сервиса](../desrid-interaction/references/service-contract.md). До передачи проверь [условия приёмки](../desrid-design-review/references/acceptance.md). При передаче HTML или Figma открой [порядок работы команды](references/team.md) и [карточку передачи](../desrid-direction/references/handoff.md). Для проверки плана есть [handoff.py](references/handoff.py). Используй проектные контракты и валидаторы. Для короткой локальной правки достаточно проверки изменённой области."]
+    files[f"{ROOT_SKILL}/SKILL.md"] = front(ROOT_SKILL, "Маршрутизирует дизайн-задачи Desrid от локальной правки до нового продукта, редизайна, передачи Figma в разработку и проверки реализации. Выбирает профиль для веба, приложений, айдентики, презентаций и визуальных серий.", "\n".join(guide))
+    files[f"{ROOT_SKILL}/references/handoff.py"] = DATA["handoff_cli"]
+    files[f"{ROOT_SKILL}/references/team.md"] = DATA["team_guide"]
     files[f"{ROOT_SKILL}/references/sources.md"] = DATA["sources"]
     files[f"{ROOT_SKILL}/references/probe.js"] = PROBE
     files[f"{ROOT_SKILL}/references/measure.js"] = DATA["measure"]
+    files[f"{ROOT_SKILL}/references/scan.cjs"] = DATA["scan"]
+    files[f"{ROOT_SKILL}/references/spacing.cjs"] = DATA["spacing_js"]
+    files[f"{ROOT_SKILL}/references/layers.cjs"] = DATA["layers_js"]
+    files[f"{ROOT_SKILL}/references/content.cjs"] = DATA["content_js"]
+    files[f"{ROOT_SKILL}/references/interaction.cjs"] = DATA["interaction_js"]
+    files[f"{ROOT_SKILL}/references/content.md"] = DATA["content_guide"]
     files["desrid-design-review/references/training.html"] = DATA["training"]
+    files["desrid-design-review/references/decisions.md"] = casebook(decisions())
     files["desrid-design-review/references/stress-cases.md"] = stress_cases()
     return files
 
@@ -254,14 +550,57 @@ def install(project, agent):
 
 
 def main():
+    if sys.argv[1:2] == ["studio"]:
+        return studio_cli(sys.argv[2:], DATA)
+    if sys.argv[1:2] == ["handoff"]:
+        result = subprocess.run([sys.executable, "-X", "utf8", "-", *sys.argv[2:]],
+                                input=DATA["handoff_cli"].encode("utf-8"))
+        sys.exit(result.returncode)
     parser = argparse.ArgumentParser(description="Desrid Design Harness · Python 3.8+ · работает без сети")
+    parser.add_argument("--version", action="version", version=DATA["version"])
     sub = parser.add_subparsers(dest="action", required=True)
+    sub.add_parser("studio", help="направление, снимки, критика, повторная проверка и память")
+    sub.add_parser("handoff", help="инвентаризация, план передачи, сверка с контрактами фронтенда и отчёт")
     sub.add_parser("list", help="профили и карточки")
+    entry = sub.add_parser("start", help="предложить маршрут по краткой постановке и составу проекта")
+    entry.add_argument("brief")
+    entry.add_argument("--project", type=Path, help="каталог приложения для локальной инвентаризации")
+    entry.add_argument("--memory",type=Path,help="локальные оценки дизайнера в формате studio learn")
+    entry.add_argument("--profile", choices=PROFILES)
+    entry.add_argument("--mode", choices=MODES)
+    entry.add_argument("--focus", nargs="+", choices=ATOMS)
+    entry.add_argument("--env", nargs="+", choices=DATA["environments"])
+    entry.add_argument("--scope", default="", help="изменяемый экран, файл или элемент")
+    entry.add_argument("--keep", default="", help="что должно остаться без изменений")
+    entry.add_argument("--reference", default="", help="эталон для сравнения")
+    entry.add_argument("--json", action="store_true", help="вывести карточку задачи для передачи")
+    entry.add_argument("--checks",action="store_true",help="после эскиза показать проверки и подходящие гипотезы")
+    sample_mode=entry.add_mutually_exclusive_group()
+    sample_mode.add_argument("--cases",type=Path,help="добавить локальные примеры для этого запуска")
+    sample_mode.add_argument("--without-examples",action="store_true",help="контрольный запуск без примеров при том же маршруте")
+    book=sub.add_parser("cases",help="разборы решений и контрпримеры")
+    book.add_argument("--card",choices=ATOMS)
+    book.add_argument("--origin",choices=ORIGINS)
+    book.add_argument("--cases",type=Path)
+    book.add_argument("--json",action="store_true")
     sub.add_parser("sources", help="исследование сервисов и критерии выбора")
     font = sub.add_parser("font", help="получить HTML подключения Google Fonts CSS2")
     font.add_argument("family")
     font.add_argument("--weights", nargs="+", type=int, default=[400])
     sub.add_parser("probe", help="вывести JavaScript для диагностики открытого веб-экрана")
+    scan = sub.add_parser("scan", help="проверить веб-страницу в Chromium через Node.js и Playwright")
+    scan.add_argument("page", help="путь к HTML или HTTP(S) URL")
+    scan.add_argument("--before", help="исходная страница для сравнения")
+    scan.add_argument("--widths", help="ширины через запятую, по умолчанию 390,768,1440 или 320,390,430 с --mobile")
+    scan.add_argument("--height", help="высота окна, по умолчанию 900")
+    scan.add_argument("--screens", help="новая папка для снимков")
+    scan.add_argument("--spacing", help="JSON с парами для проверки отступов по снимку, с --screens сохраняет разметку SVG")
+    scan.add_argument("--layers", help="JSON со сценариями открытия и закрытия слоёв. Выполняет клики на тестовой странице")
+    scan.add_argument("--brief", help="JSON с фактами, источниками и элементами первого экрана")
+    scan.add_argument("--steps", help="JSON с действиями на доверенном стенде, при --before на обеих страницах")
+    scan.add_argument("--mobile", action="store_true", help="эмуляция мобильного Chromium с сенсорным вводом")
+    scan.add_argument("--touch-min", help="порог проверки зоны нажатия в CSS px, по умолчанию 44")
+    scan.add_argument("--protect", help="JSON с сохраняемыми свойствами, требует --before")
     sub.add_parser("measure", help="функция browser evaluate для снимка геометрии")
     scale = sub.add_parser("scale", help="целые чётные размеры по золотому сечению для макета")
     scale.add_argument("--base", type=int, default=16)
@@ -292,6 +631,13 @@ def main():
         for group, (_, title, _, _) in GROUPS.items():
             out += ["", title.upper()] + [f"{k:12} {a['title']}" for k,a in ATOMS.items() if a["group"] == group]
         print("\n".join(out))
+    elif args.action == "start":
+        print(start(args))
+    elif args.action == "cases":
+        rows=[r for r in decisions(args.cases) if (not args.card or args.card==r["card"])
+              and (not args.origin or args.origin==r["origin"])]
+        print(json.dumps(rows,ensure_ascii=False,indent=2) if args.json else
+              casebook(rows) if rows else "Нет совпадений.")
     elif args.action == "show":
         print(card(args.id) + "\n" + DATA["policy"])
     elif args.action == "font":
@@ -300,6 +646,25 @@ def main():
         print(DATA["sources"])
     elif args.action == "probe":
         print(PROBE)
+    elif args.action == "scan":
+        script = ("const embeddedProbe = " + json.dumps(PROBE) + ";\n"
+                  "const embeddedSpacing = (() => { const module = {exports:{}};\n"
+                  + DATA["spacing_js"] + "\nreturn module.exports; })();\n"
+                  "const embeddedLayers = (() => { const module = {exports:{}};\n"
+                  + DATA["layers_js"] + "\nreturn module.exports; })();\n"
+                  "const embeddedContent = (() => { const module = {exports:{}};\n"
+                  + DATA["content_js"] + "\nreturn module.exports; })();\n"
+                  "const embeddedInteraction = (() => { const module = {exports:{}};\n"
+                  + DATA["interaction_js"] + "\nreturn module.exports; })();\n" + DATA["scan"])
+        options = ["--" + key.replace("_","-") + "=" + value for key, value in vars(args).items()
+                   if key not in ("action", "page", "mobile") and value is not None]
+        if args.mobile:
+            options.append("--mobile")
+        try:
+            result = subprocess.run(["node", "-", *options, "--", args.page], input=script.encode("utf-8"))
+        except OSError as err:
+            parser.exit(2, f"Не удалось запустить Node.js для scan. {err}\n")
+        sys.exit(result.returncode)
     elif args.action == "measure":
         print(DATA["measure"])
     elif args.action == "scale":

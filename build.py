@@ -7,6 +7,9 @@ ROOT = Path(__file__).resolve().parent
 src = ROOT / "src"
 runtime = runpy.run_path(str(src / "desrid_design.py"))
 code = (src / "desrid_design.py").read_text(encoding="utf-8")
+code = (code[:code.index("# Studio module (inlined")] +
+        (src / "studio.py").read_text(encoding="utf-8") + "\n" +
+        code[code.index("# End studio module"):])
 start = code.index("# The portable build")
 end = code.index("GROUPS = DATA")
 payload = pprint.pformat(runtime["DATA"], width=110, sort_dicts=False)
@@ -23,6 +26,7 @@ guide = [
     "# Desrid Design Harness · Настольное руководство",
     "Приложи этот файл к брифу и попроси применить Desrid Design Harness. Начни с близкого профиля. Для отдельной правки открой только нужную карточку. Для нового продукта доведи первый характерный фрагмент до размера показа, затем проверь его и продолжай работу.",
     data["workflow"],
+    data["studio"],
     "## Работа с правками",
     data["revision"],
     data["policy"],
@@ -30,7 +34,7 @@ guide = [
 ]
 for profile, (name, question, sample, _) in data["profiles"].items():
     cards = ", ".join(data["atoms"][key]["title"] for key in runtime["pick"](profile, "new", []))
-    guide += [f"### {name}", f"{question} {sample}", f"Карточки: {cards}."]
+    guide += [f"### {name}", f"{question} {data['first_pass'][profile]} {sample}", f"Карточки: {cards}."]
 guide.append("## Среды использования")
 guide.extend(f"**{title}**. {challenge}" for title, challenge in data["environments"].values())
 for group, (_, title, description, handoff) in data["groups"].items():
@@ -41,6 +45,9 @@ for group, (_, title, description, handoff) in data["groups"].items():
             if key == "calibrate":
                 guide.append("Три обезличенные реконструкции явных правок для обучения: (1) центр переключателя зависел от высоты абзаца — после правки привязан к оси маркеров; (2) надзаголовок и пояснение дублировали «Фильтры» — после удаления видны та же метка и выбор; (3) двойной контур при наведении — после правки меняется заливка, фокус при Tab остаётся видимым. Новые предпочтения добавляй только с указанием конкретного выбора и области применения.")
     guide.append(handoff)
+guide.append(runtime["casebook"](runtime["decisions"]()))
+guide.append(data["team_guide"].replace("# Работа дизайнера", "## Работа дизайнера", 1))
+guide.append(data["content_guide"].replace("# Проверка содержания", "## Проверка содержания", 1))
 guide.append(data["sources"].replace("# Исследование", "## Исследование", 1))
 guide.append(runtime["stress_cases"]())
 (ROOT / "Desrid-Design-Guide.md").write_bytes(("\n\n".join(guide) + "\n").encode("utf-8"))

@@ -1,0 +1,49 @@
+[
+  {
+    "name": "draft",
+    "fill": {"selector":"#guest","value":"Нина"},
+    "waitFor": "#guest",
+    "expect": [{"selector":"#guest","focused":true,"valueFrom":"draft"}]
+  },
+  {
+    "name": "conflict",
+    "click": "#submit",
+    "waitFor": "#conflict:not([hidden])",
+    "expect": [
+      {"selector":"#guest","valueFrom":"draft"},
+      {"selector":"#submit","focused":true,"text":"Записаться на 16:00"},
+      {"selector":"#total","text":"Записей нет"}
+    ]
+  },
+  {
+    "name": "short-window",
+    "resize": {"width":667,"height":375},
+    "waitFor": "#submit",
+    "expect": [
+      {"selector":"#guest","valueFrom":"draft"},
+      {"selector":"#submit","inViewport":true,"disabled":false}
+    ]
+  },
+  {
+    "name": "retry",
+    "click": "#submit",
+    "waitFor": "#receipt",
+    "expect": [
+      {"selector":"#receipt","text":"Просмотр в 16:00"},
+      {"selector":"#undo","focused":true},
+      {"selector":"#total","text":"Одна запись"},
+      {"selector":"#submit","visible":false,"disabled":true}
+    ]
+  },
+  {
+    "name": "undo",
+    "press": "Enter",
+    "waitFor": "#submit",
+    "expect": [
+      {"selector":"#guest","valueFrom":"draft"},
+      {"selector":"#submit","focused":true,"disabled":false},
+      {"selector":"#receipt","visible":false},
+      {"selector":"#total","text":"Записей нет"}
+    ]
+  }
+]

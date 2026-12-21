@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src 'self' about:; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявки на монтаж · сравнение интерфейсов</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f3f5;color:#18242e;font:16px/1.5 "Segoe UI",sans-serif}
+main{max-width:1492px;margin:auto;padding:20px 24px}
+header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font-size:22px;line-height:1.2;margin:0 auto 0 0;letter-spacing:-.4px}
+button{font:inherit;font-weight:600;background:white;color:inherit;min-width:44px;padding:8px 14px;border:1px solid #c9cfd6;border-radius:8px;cursor:pointer}
+button:hover{background:#e2ebf5}button:focus-visible{outline:2px solid #2853c1;outline-offset:3px}
+button[aria-pressed=true]{color:white;background:#143d70;border-color:#143d70}
+p{margin:14px 0 20px;max-width:82ch}
+section{overflow:auto;background:white;border:1px solid #cbd1d7;border-radius:10px}
+iframe{display:block;border:0;width:1280px;height:600px;margin:auto}
+footer{font-size:14px;color:#516477;margin-top:12px}
+footer span{margin-right:auto}footer button{font-weight:500}
+@media(max-width:820px){h1{width:100%;margin-bottom:10px}main{padding:16px}}
+</style>
+<main>
+<header><h1>Заявки на монтаж</h1>
+<nav aria-label="Варианты"><button>A</button><button>B</button><button>C</button></nav>
+</header>
+<p>Найдите просроченную заявку, отфильтруйте список по статусу и откройте детали. Вернитесь к списку и проверьте, остался ли выбранный фильтр.</p>
+<section><iframe title="Рабочий экран" sandbox="allow-scripts allow-forms"></iframe></section>
+<footer><span aria-live="polite"></span><button id="size">1440 × 900</button><button id="reset">Начать заново</button></footer>
+</main>
+<script>
+const html=SCREENS_DATA,frame=document.querySelector('iframe'),buttons=[...document.querySelectorAll('nav button')],size=document.querySelector('#size')
+let index=0,large=false
+function show(n){
+ index=n
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)))
+ frame.srcdoc=html[n]
+ statusLine()
+}
+function statusLine(){
+ const name='Вариант '+buttons[index].textContent
+ frame.title=name
+ document.querySelector('footer span').textContent=name+' · '+(large?'1440 × 900':'1280 × 600')+' px'
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i))
+size.onclick=()=>{
+ large=!large
+ frame.style.width=large?'1440px':'1280px'
+ frame.style.height=large?'900px':'600px'
+ size.textContent=large?'1280 × 600':'1440 × 900'
+ statusLine()
+}
+document.querySelector('#reset').onclick=()=>show(index)
+show(0)
+</script></html>

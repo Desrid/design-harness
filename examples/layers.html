@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка прокрутки</title>
+<style>
+*{box-sizing:border-box}
+html{scrollbar-gutter:stable}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;color:#242420;background:#faf9f5;font:16px/1.5 system-ui,sans-serif}
+header{position:sticky;top:0;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ccc;background:#faf9f5}
+main{width:80%;max-width:760px;margin:auto;padding-block:42px}
+section{min-height:110vh}
+button{border:none;background:#242420;color:white;padding:10px 16px;font:inherit;cursor:pointer}
+dialog{border:none;padding:26px;max-width:min(90%,420px);overscroll-behavior:contain}
+dialog::backdrop{background:#24242055}
+</style>
+<header><b>Проверка прокрутки</b><button id="open">Меню</button></header>
+<main><section><h1>Положение страницы</h1><p>Прокрутите страницу и откройте меню. Заголовок и правая кнопка должны оставаться на своих местах.</p></section><p>Конец страницы</p></main>
+<dialog aria-label="Меню"><form method="dialog"><button id="close">Закрыть</button></form></dialog>
+<script>
+const panel=document.querySelector('dialog')
+document.querySelector('#open').onclick=()=>{panel.showModal()}
+</script></html>
