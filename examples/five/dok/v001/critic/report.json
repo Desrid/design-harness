@@ -1,0 +1,2709 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 64,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 73.6
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.4
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 6.8
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.5
+          },
+          {
+            "hex": "#2b4657",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 68.1
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.4
+          },
+          {
+            "hex": "#d9af3b",
+            "percent": 5.9
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 5.6
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#why",
+            "text": "Документы на проверке"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Документы на проверке"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "Отменить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": true
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 64,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 72.1
+          },
+          {
+            "hex": "#213442",
+            "percent": 8.7
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 6.3
+          },
+          {
+            "hex": "#1f323f",
+            "percent": 2.5
+          },
+          {
+            "hex": "#edf4fa",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#guide",
+            "text": "Выберите свободное место"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выберите свободное место для DKU 004812 из B06"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 18,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB03\nDKU 004812",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Отменить перенос из B06",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 67.2
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.4
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 6.3
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 5.7
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#result",
+            "text": "Перенос выполнен"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенос выполнен · B06 → B03"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 67.8
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.4
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 6.8
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 5.8
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#result",
+            "text": "Перенос отменён"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенос отменён"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 163,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 75.8
+          },
+          {
+            "hex": "#325267",
+            "percent": 10.3
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 4.5
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.1
+          },
+          {
+            "hex": "#2a4455",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 163,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 74.5
+          },
+          {
+            "hex": "#325267",
+            "percent": 10.3
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.1
+          },
+          {
+            "hex": "#d9af3b",
+            "percent": 3.7
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#why",
+            "text": "Документы на проверке"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Документы на проверке"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "Отменить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": true
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 163,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 75.4
+          },
+          {
+            "hex": "#213442",
+            "percent": 10.5
+          },
+          {
+            "hex": "#1f323f",
+            "percent": 4.1
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 3.8
+          },
+          {
+            "hex": "#1c2d39",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#guide",
+            "text": "Выберите свободное место"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выберите свободное место для DKU 004812 из B06"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB03\nDKU 004812",
+          "height": 163,
+          "disabled": false
+        },
+        {
+          "label": "Отменить перенос из B06",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 74.3
+          },
+          {
+            "hex": "#325267",
+            "percent": 10.3
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.1
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 3.8
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#result",
+            "text": "Перенос выполнен"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенос выполнен · B06 → B03"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 163,
+          "disabled": false
+        },
+        {
+          "label": "Переместить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 74.4
+          },
+          {
+            "hex": "#325267",
+            "percent": 10.3
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 4.5
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.1
+          },
+          {
+            "hex": "#eef4fa",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#result",
+            "text": "Перенос отменён"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенос отменён"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 32,
+      "box": {
+        "x": 15.59375,
+        "y": 205.171875,
+        "width": 358.8125,
+        "height": 291.3125
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 35,
+      "box": {
+        "x": 57.59375,
+        "y": 250.875,
+        "width": 936.015625,
+        "height": 481.5625
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true
+}

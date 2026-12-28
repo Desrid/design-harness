@@ -1,0 +1,6069 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x720",
+      "image": "A-1280x720.png",
+      "imageHash": "a60ecca83dd5a597e57f17a876150a39d804ca2ddff42e23f290003a6dad4b2b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#141519",
+            "percent": 32.5
+          },
+          {
+            "hex": "#212328",
+            "percent": 32.3
+          },
+          {
+            "hex": "#3c4049",
+            "percent": 8.8
+          },
+          {
+            "hex": "#313439",
+            "percent": 8.1
+          },
+          {
+            "hex": "#392d2c",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 37.9,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Oswald, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.84,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 23.7523
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          5
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 140, 83)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 140, 83)",
+          "ink": "rgb(25, 22, 18)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            3,
+            11,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(20, 21, 25) / rgb(249, 248, 246) / rgb(255, 140, 83)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x720",
+      "image": "B-1280x720.png",
+      "imageHash": "642f3cd606181b5cc788b1bbcfda560263a18afcbb9fc9279cce7a7b47f2c46b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbf8ee",
+            "percent": 53.3
+          },
+          {
+            "hex": "#e7e1d3",
+            "percent": 26
+          },
+          {
+            "hex": "#a83a1c",
+            "percent": 6.6
+          },
+          {
+            "hex": "#f3e3d7",
+            "percent": 6.5
+          },
+          {
+            "hex": "#f0ece2",
+            "percent": 2.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25.5,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Literata, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.44,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 19.5885
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          4,
+          9
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(172, 52, 24)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(172, 52, 24)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            3,
+            4,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(231, 225, 211) / rgb(51, 45, 36) / rgb(172, 52, 24)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/4:1/1:neutral/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "04",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "05",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "06",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "07",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "08",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "09",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "11",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "12",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "13",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "14",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "15",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "16",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 312,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x720",
+      "image": "C-1280x720.png",
+      "imageHash": "8a7cd89a388aaae451c64adaa7de2cc7b70cb1ce6b54efd0440748d676edbaac",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#170f2b",
+            "percent": 49
+          },
+          {
+            "hex": "#281d42",
+            "percent": 22.3
+          },
+          {
+            "hex": "#362951",
+            "percent": 13.1
+          },
+          {
+            "hex": "#352a4c",
+            "percent": 2.7
+          },
+          {
+            "hex": "#3b3543",
+            "percent": 2.6
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51.8,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.56,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 20.0486
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          8,
+          10
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(210, 250, 72)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(210, 250, 72)",
+          "ink": "rgb(39, 26, 56)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            4,
+            3,
+            8,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Unbounded / Golos Text",
+      "palette": "rgb(23, 15, 43) / rgb(249, 245, 255) / rgb(210, 250, 72)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/1:9/5:neutral/3:2",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "22px",
+      "letterSpacing": "-0.66px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 20,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "0e006c2397b4bb8d06dc146752e70eeee873daa10e1749e35435ce3c214ac980",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#141519",
+            "percent": 30
+          },
+          {
+            "hex": "#212328",
+            "percent": 26.3
+          },
+          {
+            "hex": "#3c4049",
+            "percent": 13.1
+          },
+          {
+            "hex": "#303339",
+            "percent": 11.8
+          },
+          {
+            "hex": "#392d2c",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 48.8,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.84,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 35.0257
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          12,
+          6
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 140, 83)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 140, 83)",
+          "ink": "rgb(25, 22, 18)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            2,
+            12,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(20, 21, 25) / rgb(249, 248, 246) / rgb(255, 140, 83)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 65,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "ffca03e17cfd921158ea8cc09b34ce3407cc51d033640e3caa89af0707a307d8",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbf8ee",
+            "percent": 54.4
+          },
+          {
+            "hex": "#e7e1d3",
+            "percent": 26.1
+          },
+          {
+            "hex": "#f3e3d7",
+            "percent": 7.1
+          },
+          {
+            "hex": "#a83b1c",
+            "percent": 6.1
+          },
+          {
+            "hex": "#f0ece2",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 27.7,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.44,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 18.5938
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          9
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(172, 52, 24)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(172, 52, 24)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            2,
+            4,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(231, 225, 211) / rgb(51, 45, 36) / rgb(172, 52, 24)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/4:1/1:neutral/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "04",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "05",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "06",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "07",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "08",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "09",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "11",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "12",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "13",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "14",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "15",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "16",
+          "height": 124,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 492,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "a12e1fc00f6bdef397427425dd3eeefcdb1f3dafda08730d3ebfc51b40d2e014",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#170f2b",
+            "percent": 52.3
+          },
+          {
+            "hex": "#281d42",
+            "percent": 20.2
+          },
+          {
+            "hex": "#362951",
+            "percent": 13.7
+          },
+          {
+            "hex": "#3b3543",
+            "percent": 2.5
+          },
+          {
+            "hex": "#352b4b",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 56.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.56,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 20.5151
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          8,
+          10
+        ],
+        [
+          5,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(210, 250, 72)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(210, 250, 72)",
+          "ink": "rgb(39, 26, 56)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            3,
+            2,
+            8,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Unbounded / Golos Text",
+      "palette": "rgb(23, 15, 43) / rgb(249, 245, 255) / rgb(210, 250, 72)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/1:9/5:neutral/3:2",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "22px",
+      "letterSpacing": "-0.66px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 20,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1920x1080",
+      "image": "A-1920x1080.png",
+      "imageHash": "e8cd22c1e50a5a11f27491c30e461c762427e8190551b05df1d9586199461f2d",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#141519",
+            "percent": 25.3
+          },
+          {
+            "hex": "#212328",
+            "percent": 22.9
+          },
+          {
+            "hex": "#3c4049",
+            "percent": 17.1
+          },
+          {
+            "hex": "#303339",
+            "percent": 15.2
+          },
+          {
+            "hex": "#5cd8be",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 57.2,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Oswald, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.84,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 45.1549
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          12,
+          7
+        ],
+        [
+          5,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 140, 83)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 140, 83)",
+          "ink": "rgb(25, 22, 18)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            2,
+            12,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(20, 21, 25) / rgb(249, 248, 246) / rgb(255, 140, 83)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1920x1080",
+      "image": "B-1920x1080.png",
+      "imageHash": "c8cc2558ede7d45967d9bde0c3e1b36144cbdd055bd5b924dfde395f959bb59e",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbf8ee",
+            "percent": 58.8
+          },
+          {
+            "hex": "#e7e1d3",
+            "percent": 22.1
+          },
+          {
+            "hex": "#f3e3d7",
+            "percent": 7.6
+          },
+          {
+            "hex": "#a83b1c",
+            "percent": 6.9
+          },
+          {
+            "hex": "#f0ece2",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 29.5,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Literata, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.44,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 21.1392
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          10
+        ],
+        [
+          5,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(172, 52, 24)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(172, 52, 24)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            0,
+            2,
+            4,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(231, 225, 211) / rgb(51, 45, 36) / rgb(172, 52, 24)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/4:1/1:neutral/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "04",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "05",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "06",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "07",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "08",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "09",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "11",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "12",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "13",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "14",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "15",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "16",
+          "height": 164,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 672,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 32,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1920x1080",
+      "image": "C-1920x1080.png",
+      "imageHash": "71ec3c2cee5d630aedce19631b65d69bf799af05b59d23b07a52a9ac2a04bd26",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#170f2b",
+            "percent": 49
+          },
+          {
+            "hex": "#362951",
+            "percent": 19.8
+          },
+          {
+            "hex": "#281d42",
+            "percent": 17.1
+          },
+          {
+            "hex": "#71e2f5",
+            "percent": 2.6
+          },
+          {
+            "hex": "#3b3543",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 64.7,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.56,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 29.0066
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          9,
+          10
+        ],
+        [
+          5,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(210, 250, 72)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(210, 250, 72)",
+          "ink": "rgb(39, 26, 56)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "steps",
+          "box": [
+            3,
+            2,
+            9,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Unbounded / Golos Text",
+      "palette": "rgb(23, 15, 43) / rgb(249, 245, 255) / rgb(210, 250, 72)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/1:9/5:neutral/3:2",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Сессия 04",
+      "fontSize": "22px",
+      "letterSpacing": "-0.66px",
+      "controls": [
+        {
+          "label": "Играть",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Замедлить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Ускорить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить JSON",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Очистить дорожку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Малый, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хэт, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Том, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 1",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 2",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 3",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 4",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 5",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 6",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 7",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 8",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 9",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 10",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 11",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 12",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 13",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 14",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 15",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер, шаг 16",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "Бочка",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Бочка",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Малый",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Малый",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хэт",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хэт",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Том",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Том",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Хлопок",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Хлопок",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Шейкер",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Отключить",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Соло",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Громкость Шейкер",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "Панорама Шейкер",
+          "height": 20,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

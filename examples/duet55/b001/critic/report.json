@@ -1,0 +1,1753 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x800",
+      "image": "A-1280x800.png",
+      "imageHash": "8c8896f496afd3014fdfa71b62f7afee0a75d5da311eaae2ed75a43915a11038",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 117
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#151619",
+            "percent": 49
+          },
+          {
+            "hex": "#202326",
+            "percent": 33.9
+          },
+          {
+            "hex": "#2b2c34",
+            "percent": 3
+          },
+          {
+            "hex": "#323933",
+            "percent": 2.4
+          },
+          {
+            "hex": "#323340",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 5.5,
+          "action": 1.9
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 2.5695
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          5,
+          1
+        ],
+        [
+          3,
+          8,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.196078 0.228863 0.190431)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 30,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.196078 0.228863 0.190431)",
+          "ink": "rgb(182, 237, 126)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            2,
+            4,
+            5,
+            1
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            7,
+            4,
+            5,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(23, 24, 27) / rgb(246, 245, 242) / color(srgb 0.196078 0.228863 0.190431)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        }
+      ],
+      "zones": "left-0/left-0/left-2",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "30px",
+      "letterSpacing": "-1.02px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x800",
+      "image": "B-1280x800.png",
+      "imageHash": "ecc5d911cd76359359188a661ec143f22f91e24f34a93834e82f0f7909264f57",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 114
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f7f1",
+            "percent": 70.4
+          },
+          {
+            "hex": "#eae9e2",
+            "percent": 16.2
+          },
+          {
+            "hex": "#f4e6de",
+            "percent": 1.5
+          },
+          {
+            "hex": "#deded6",
+            "percent": 1.3
+          },
+          {
+            "hex": "#18564e",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 8.5,
+          "action": 1.5
+        },
+        "titleLines": 3,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 3.5812
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          3,
+          2
+        ],
+        [
+          5,
+          8,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.882353 0.923137 0.902588)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.882353 0.923137 0.902588)",
+          "ink": "rgb(5, 99, 92)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            5,
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            8,
+            2,
+            3,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(248, 246, 240) / rgb(36, 39, 35) / color(srgb 0.882353 0.923137 0.902588)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-0/center-2",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "28px",
+      "letterSpacing": "-1.4px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x800",
+      "image": "C-1280x800.png",
+      "imageHash": "39be34baca85064fcc86ce32d231c0b215722d2344fb775862e6b1d38a4b3902",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 117
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#131920",
+            "percent": 39
+          },
+          {
+            "hex": "#1c2631",
+            "percent": 31.1
+          },
+          {
+            "hex": "#18212b",
+            "percent": 15
+          },
+          {
+            "hex": "#242c35",
+            "percent": 3.1
+          },
+          {
+            "hex": "#263746",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 2.7,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 1.1973
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.147922 0.228549 0.289098)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 22,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.147922 0.228549 0.289098)",
+          "ink": "rgb(109, 207, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            2,
+            4,
+            2,
+            1
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            2,
+            7,
+            2,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(19, 25, 32) / rgb(246, 245, 242) / color(srgb 0.147922 0.228549 0.289098)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        }
+      ],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/1:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "22px",
+      "letterSpacing": "-0.77px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "fd0b9334981e49575c728371acbe45a7c86cf25dc038f4b140202973775f6e3a",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 117
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#151619",
+            "percent": 51
+          },
+          {
+            "hex": "#202326",
+            "percent": 33.7
+          },
+          {
+            "hex": "#2b2c34",
+            "percent": 2.9
+          },
+          {
+            "hex": "#323933",
+            "percent": 2.1
+          },
+          {
+            "hex": "#323340",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 5.8,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 2.6475
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          4,
+          1
+        ],
+        [
+          3,
+          8,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.196078 0.228863 0.190431)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 30,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.196078 0.228863 0.190431)",
+          "ink": "rgb(182, 237, 126)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            3,
+            4,
+            4,
+            1
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            7,
+            4,
+            4,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(23, 24, 27) / rgb(246, 245, 242) / color(srgb 0.196078 0.228863 0.190431)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "gradient",
+          "count": 2
+        }
+      ],
+      "zones": "left-0/right-1/center-2",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "30px",
+      "letterSpacing": "-1.02px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "004ded4b11a368ca7db742a7867d37329bdd1d31f2abaf95bf29528ac5608715",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 115
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f7f1",
+            "percent": 73.5
+          },
+          {
+            "hex": "#eae9e2",
+            "percent": 15.4
+          },
+          {
+            "hex": "#f4e6de",
+            "percent": 1.3
+          },
+          {
+            "hex": "#deded5",
+            "percent": 1.1
+          },
+          {
+            "hex": "#18564e",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 7.5,
+          "action": 1.4
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 3.1446
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          3,
+          2
+        ],
+        [
+          5,
+          7,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.882353 0.923137 0.902588)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 32,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.882353 0.923137 0.902588)",
+          "ink": "rgb(5, 99, 92)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            5,
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            8,
+            2,
+            3,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(248, 246, 240) / rgb(36, 39, 35) / color(srgb 0.882353 0.923137 0.902588)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-0/center-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "32px",
+      "letterSpacing": "-1.6px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "748a2398ec350be4519c349c4871cfe906ea68a4793550b92c740e5862f4261f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 117
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#131920",
+            "percent": 41.6
+          },
+          {
+            "hex": "#1c2631",
+            "percent": 30.9
+          },
+          {
+            "hex": "#18212b",
+            "percent": 13.7
+          },
+          {
+            "hex": "#242c35",
+            "percent": 2.9
+          },
+          {
+            "hex": "#253646",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 3.3,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 1.4577
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          10,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "color(srgb 0.147922 0.228549 0.289098)"
+      ],
+      "artCount": 2,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "color(srgb 0.147922 0.228549 0.289098)",
+          "ink": "rgb(109, 207, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            2,
+            4,
+            2,
+            1
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "role": "Волна модели",
+          "box": [
+            2,
+            7,
+            2,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(19, 25, 32) / rgb(246, 245, 242) / color(srgb 0.147922 0.228549 0.289098)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        }
+      ],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/1:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Как назвать сервис для прогулок?",
+      "fontSize": "24px",
+      "letterSpacing": "-0.84px",
+      "controls": [
+        {
+          "label": "Новый чат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Модели\n3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Параметры",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Найти чат",
+          "height": 23,
+          "disabled": false
+        },
+        {
+          "label": "Название для сервиса",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Пустой поиск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Первый запуск",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Письмо о тесте",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Деморежим\nПодключить сервер",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Показать или скрыть историю",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Диалог",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнение",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить диалог в Markdown",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить чат",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Настроить генерацию",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Изменить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Qwen3 8B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Gemma 3 12B",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Копировать ответ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повторить запрос",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Примеры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отправить запрос",
+          "height": 42,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

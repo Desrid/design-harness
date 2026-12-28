@@ -220,7 +220,7 @@ def verify():
     guide = (ROOT / "Desrid-Design-Guide.md").read_text(encoding="utf-8")
     assert all(("### " + item["title"]) in guide for item in portable["ATOMS"].values())
     bundled = str(portable["skill_files"]()).casefold()
-    for private_name in ("team-local/gitlab", "team-local/frontend", "evaluation/private/pilot-l2"):
+    for private_name in ("ФЦК", "MAGECATS", "Ланы", "Кордон AI", "NeuroXpert", "WP-marketing", "Сигнале", "MD Reader", "Автодор"):
         assert not re.search(r"(?<!\w)" + re.escape(private_name.casefold()) + r"(?!\w)", bundled), private_name
     runpy.run_path(str(ROOT / "tests" / "handoff.py"))["verify"]()
     runpy.run_path(str(ROOT / "tests" / "trace.py"))["verify"]()
@@ -228,6 +228,10 @@ def verify():
     runpy.run_path(str(ROOT / "tests" / "visual38.py"))["verify"]()
     runpy.run_path(str(ROOT / "tests" / "score40.py"))["verify"]()
     runpy.run_path(str(ROOT / "tests" / "studio.py"))["verify"]()
+    runpy.run_path(str(ROOT / "tests" / "directions.py"))["verify"]()
+    runpy.run_path(str(ROOT / "tests" / "benchmark.py"))["verify"]()
+    runpy.run_path(str(ROOT / "tests" / "benchmark.py"))["verify"](modern=True)
+    runpy.run_path(str(ROOT / "tests" / "acceptance.py"))["verify"]()
     print("OK: routes, policies, catalog privacy, CSS2, portable build, links, both installers and recovery.")
 
 

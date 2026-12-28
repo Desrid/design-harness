@@ -1,0 +1,1535 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "f01abc8c20c1d90f6c4ecf8ebbf1ec9213cd845a45e6fbf089cf32bda6a8679e",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1c2421",
+            "percent": 54.7
+          },
+          {
+            "hex": "#111714",
+            "percent": 31.8
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.9
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.8
+          },
+          {
+            "hex": "#d5a5ef",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 3,
+          "art": 51.4,
+          "action": 1.8
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 51.4744
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          7
+        ],
+        [
+          2,
+          4,
+          1,
+          3
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(242, 245, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            0,
+            3,
+            11,
+            7
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(17, 23, 20) / rgb(242, 245, 238) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        }
+      ],
+      "zones": "center-0/-/left-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "bf43a1c5feb8168e9232efceaa1ac67f5a8e93c8e9ae6ae2d12d308c546cbf85",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 60.9
+          },
+          {
+            "hex": "#ecf0f3",
+            "percent": 26.5
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.9
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.8
+          },
+          {
+            "hex": "#d5a5ef",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 3,
+          "art": 51.4,
+          "action": 1.8
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 51.4962
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          7
+        ],
+        [
+          2,
+          4,
+          1,
+          3
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(22, 36, 55)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            0,
+            3,
+            11,
+            7
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Golos Text / IBM Plex Sans",
+      "palette": "rgb(236, 240, 243) / rgb(22, 36, 55) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        }
+      ],
+      "zones": "center-0/-/left-1",
+      "tones": "-/5:neutral/1:7/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "b6430db74f27de8b9baf93fe8eed020cf73a12368afac2cd9de59b8ec0d61ee9",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fff6e9",
+            "percent": 54.1
+          },
+          {
+            "hex": "#f4e4cb",
+            "percent": 32.7
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.9
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.8
+          },
+          {
+            "hex": "#d5a5ef",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 3,
+          "art": 50.2,
+          "action": 1.8
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 50.3081
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          7
+        ],
+        [
+          2,
+          5,
+          1,
+          3
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(56, 43, 36)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            0,
+            3,
+            11,
+            7
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(244, 228, 203) / rgb(56, 43, 36) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-0/-/left-1",
+      "tones": "-/4:1/1:1/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 236,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "b2d214151e46249167213c0a9647f08c5489a6e0c041204f243a2a531426d2ae",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111714",
+            "percent": 45.5
+          },
+          {
+            "hex": "#1c2421",
+            "percent": 45.4
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.2
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.2
+          },
+          {
+            "hex": "#38433d",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 3.9,
+          "art": 40.4,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 40.4694
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          1
+        ],
+        [
+          0,
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          5,
+          1,
+          4
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(242, 245, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            0,
+            3,
+            8,
+            8
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(17, 23, 20) / rgb(242, 245, 238) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        }
+      ],
+      "zones": "center-0/-/left-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Применить план",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "741ed30a3043307c31f6eefd1aef0a5a2e675928df8a82899584ce2249f59343",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 56.3
+          },
+          {
+            "hex": "#ecf0f3",
+            "percent": 34.6
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.2
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.2
+          },
+          {
+            "hex": "#ced7e1",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 3.9,
+          "art": 40.4,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 40.4846
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          1
+        ],
+        [
+          0,
+          4,
+          8,
+          8
+        ],
+        [
+          2,
+          5,
+          1,
+          4
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(22, 36, 55)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            0,
+            4,
+            8,
+            8
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Golos Text / IBM Plex Sans",
+      "palette": "rgb(236, 240, 243) / rgb(22, 36, 55) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        }
+      ],
+      "zones": "center-0/-/left-1",
+      "tones": "-/5:neutral/1:7/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Применить план",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "6c583ab6f04937dc64671237f199243d0db982a41278b046cc1ce02531ab2720",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f4e4cb",
+            "percent": 46.6
+          },
+          {
+            "hex": "#fff6e9",
+            "percent": 44.3
+          },
+          {
+            "hex": "#aa9b8b",
+            "percent": 1.3
+          },
+          {
+            "hex": "#6b7cd9",
+            "percent": 1.2
+          },
+          {
+            "hex": "#73afac",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 4.8,
+          "art": 38,
+          "action": 1.5
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 37.8877
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          1
+        ],
+        [
+          4,
+          2,
+          7,
+          8
+        ],
+        [
+          5,
+          5,
+          1,
+          4
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 44,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(56, 43, 36)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График мощности",
+          "box": [
+            4,
+            2,
+            7,
+            8
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(244, 228, 203) / rgb(56, 43, 36) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Контур\nЦех 02 · Керамика\n18 ноября"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-0/-/center-1",
+      "tones": "-/4:1/1:1/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Нагрузка за смену",
+      "fontSize": "44px",
+      "letterSpacing": "-1.76px",
+      "controls": [
+        {
+          "label": "6\n08\n5",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "11\n09\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "15\n10\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n11\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "30\n12\n9",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "9\n13\n6",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "12\n14\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "13\n15\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "10\n16\n7",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n17\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "5\n18\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "3\n19\n4",
+          "height": 292,
+          "disabled": false
+        },
+        {
+          "label": "08:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "09:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Применить план",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "swatches",
+        "treatment",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "swatches",
+        "treatment",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "swatches",
+        "treatment",
+        "geometry"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "swatches",
+        "treatment",
+        "geometry"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "BC",
+      "matches": [
+        "swatches",
+        "treatment"
+      ]
+    }
+  ],
+  "errors": []
+}

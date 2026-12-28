@@ -1,0 +1,31 @@
+{
+  "id": "e5cac80bb0d531f3cfe1",
+  "files": {
+    "direction.json": "d7bc6fa7720eaa57987952c910561eddbeabddf5958be6b2ecec8b323300e50b",
+    "sketches.json": "eb27888383eabc628e05146b5859593cde93add454392b89814b427e41631bf0",
+    "critic/A-1440x900-plain.png": "dfae6f64903a43f453de71351a75dbd617911104f9602c6389d40cc43ca134ea",
+    "critic/A-1440x900-type.png": "9c531290cd2309f004e2b633f1966c703155a127c29dc93a2f4d8137630f7f52",
+    "critic/A-1440x900.png": "628e00d580fe8a13e38e32a676e53a610ca4ae69d22de4edd46498cd0f0d2ea3",
+    "critic/A-390x844-plain.png": "cd33ddd9a9eebc41326e5ad10b8754f1ede4d86c59c3bde10b37c93f662bb5c3",
+    "critic/A-390x844-type.png": "fe5b1ea596007a1e010714fbc70a56e8ded8eaf124e0a27fdf525d790d1897a9",
+    "critic/A-390x844.png": "af618ab354a42d2c00546431f5e4fb8617927ea949bf5b894a3459e4fe4cc845",
+    "critic/A.html": "727f331796d0a06362eadcb7c3671c7ed08037acb05a3165b739c3a1ff7b1d0b",
+    "critic/B-1440x900-plain.png": "84768a18c9707c9431598d39f0e5c5822b5d5d8b6768be42a446c7f85f97e01d",
+    "critic/B-1440x900-type.png": "5c2639be24aba554efba5992ca0116c5ccac18df2924aa907da35e7ea8b4b53c",
+    "critic/B-1440x900.png": "409c655bff0c3781cecd4fde4ee7c0c7e2eaf211195b37d3dc39df47e9e8fcc8",
+    "critic/B-390x844-plain.png": "67b59391a7eff0099d28d349a85527c625a1b1ec4856d738b951de9a2f947d79",
+    "critic/B-390x844-type.png": "1f502ffb46e3c51b82f2cbb1b87b2381efe8ba23e12519a75759a8f1f9a98b43",
+    "critic/B-390x844.png": "1d6efc0aff7056ebc450fcc68c39e682c18fb290d8ba2408e0f67841bb1285b1",
+    "critic/B.html": "03c873b7cbab1c90aa5a286bbf75ccff0fd059a895d5fd226204d48f2cf959f1",
+    "critic/board.html": "86a79821e426df007bb3b98ece6384a4e0138e055019a3eda2e23010be74914a",
+    "critic/brief.json": "7536a615c2d140b0ed3eeae7bae78cf87facf7fef8e8eac42701578d9a25d73c",
+    "critic/C-1440x900-plain.png": "06587fc504d8053f8b70dfe6fdac9a27936fff69ccd6236bc060ff0ea2f19541",
+    "critic/C-1440x900-type.png": "eae19a6ed7914984b4cbc272e4fc43f269b3bdd4c7183a0f1ee0a89187dd21dd",
+    "critic/C-1440x900.png": "41c1d36c22fbb41605b314027eff15131e1f0aee855d5e7e976ad17675232612",
+    "critic/C-390x844-plain.png": "6b8861f75c5067e8d4d3ce43da0bb593da65fd80f3e484dd273552de481ea75a",
+    "critic/C-390x844-type.png": "924931277b4dfb474b73ef71cf7528216805fdad046015f0587d60cb3a09e236",
+    "critic/C-390x844.png": "0b901f8c33f7569f87aee4e365f7f93ae179a4f81dcb22dbc771222166547e21",
+    "critic/C.html": "3ea7b5dce40f488341fce04edbaf96dfef640ba7bb832716908350091b5685b4",
+    "critic/report.json": "c69161cf42f4fbf556ea67745f473a9ea38cdea54a7d5c3a9af2925ee378ebe5"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "442cc1d9bc68125be09a",
+  "files": {
+    "direction.json": "fd710128b6ef895b6ffc3cf24e9cbe7c60834a8720a220728ba6d8cc657bab00",
+    "sketches.json": "79afa08f475aac49467d4874451270cacddf4c4e6b3f0b6b97774e970bf1eadd",
+    "critic/A-1280x800-plain.png": "e49b15e0c6d60dde65181813e00c81ea0d85081099db829155118c5dc416e387",
+    "critic/A-1280x800-type.png": "90ba97dac5bc122f3539f5d27d009600cc1fd6671d895b5ade1c884f63367838",
+    "critic/A-1280x800.png": "98c5529de6eaeba59088cea6becc53a0916fe9f374b520643528d22f563620a1",
+    "critic/A-390x844-plain.png": "15a3662589e9622965200fe4219903f8310cfc83dc1e6a842b5daa0cfca40863",
+    "critic/A-390x844-type.png": "779fa00ae0faf21ccf24f26b92182e9e1dec0fadc72977a45ad41d8eef9a36f3",
+    "critic/A-390x844.png": "f08c80f863f81acd157893c19f16e50cfdc567427d3c725057e93f10de3db6f0",
+    "critic/B-1280x800-plain.png": "0a1cf3a540b21336bcca9929e583ba2d10aab1dbf766d466f1f33d8366a5e828",
+    "critic/B-1280x800-type.png": "6af232bc51fa34fb64ec9ab087fb66e22e8359cda15d993cbbb0b4d02b258478",
+    "critic/B-1280x800.png": "b41cab0c4b83273510e2eb16c4e6db3273fcad369341cdb3e92a41ce1ef0260b",
+    "critic/B-390x844-plain.png": "e65fffd03745056f56293ae51c4e470eb20f28800f2e2918365bdec60cf755c1",
+    "critic/B-390x844-type.png": "26eeb8057a1c2c3bba9df5e80ef6c645b345635f3c5d6d792e490ee67b485874",
+    "critic/B-390x844.png": "ee0f7e891a935fd133101af8b143134713d1712ecb10b6cb75c4774647b789df",
+    "critic/board.html": "f000434be77552c0beceaa07349890129a5419dc74d329fb4d5764b92a9266ca",
+    "critic/brief.json": "b7f08f0e04f9a30e16ab5662da45c21b9eaf49820cc78f90de7a1f638bd5b941",
+    "critic/C-1280x800-plain.png": "5f93d081cfdff5ed34c64ea7fd3d1be6b7afb3555a29cd313ec76fa331aca70f",
+    "critic/C-1280x800-type.png": "801087e3cecb560fe776c1205c1d528a4102e3cbd862015bd3a13f7504d4675e",
+    "critic/C-1280x800.png": "b3264b4470a3448e563d96ffc4ce9658967f66bb61ee512c399d226ada7b0cdd",
+    "critic/C-390x844-plain.png": "9dc15f9467b72972500b5c528d68680ab3df90138bc24005cdfda01b8f9edd8f",
+    "critic/C-390x844-type.png": "bfe40d19634137d626616925ee69cad45b9b8489b584571a00872426c0bdcb6e",
+    "critic/C-390x844.png": "d62c2506f239b59343c907b6cc100f8528318eb1c150277706c141fed9576c40",
+    "critic/report.json": "e9d3ebe5b485f1ac49ce04b07225c7cd13cdd694ee7aa590b00d475b1779675b"
+  }
+}

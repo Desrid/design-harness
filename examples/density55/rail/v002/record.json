@@ -1,0 +1,26 @@
+{
+  "id": "2652c723983d526fae2c",
+  "hashes": {
+    "direction.json": "1ee4ec1beb12b1750f5447481c210ec49684c3b4e8ee812b62182a2e9449b763",
+    "critic/1440x900-0.png": "e8d75e277f987ef4597885846530a2e934080de4c7588a536acdced659e64b87",
+    "critic/1440x900-1.png": "e57ee30f351e012b84a6302433aeebfb0edee7a8709c03abd8d995abbcf59592",
+    "critic/1440x900-2.png": "8f717ec95629efe3b36ee491acc46a2663cbbc6f312393bd63933867405deab5",
+    "critic/1440x900-3.png": "6cbe90ecf2c3ad03cc02c6e37d7456769e14295079442a53bc7bd8b00ec19250",
+    "critic/1440x900-4.png": "1f01883396cba708ec9029bbc4d151124d3c3cf3de322c0f93d82481fd5dfa3a",
+    "critic/1440x900-5.png": "5980d9986d130d2f72b7564ed6d0648854364551f96cf6d2177173e1ac437637",
+    "critic/1440x900-outside.png": "97ac048ee831cc3f04c3ee568adca483e77d9e586549acf79143ad97d38c0857",
+    "critic/1440x900-spacing.spacing.svg": "94aa34345447fcb4c75bee8282d83cff549f66b4d7a0e12f2f3b9cd1552379fc",
+    "critic/390x844-0.png": "433721b570b0945f0941045c1096ffedf494ca0c1ba364b271b247a1fe195d62",
+    "critic/390x844-1.png": "ebf3afaeeced5a64cdff28ffe176209f89d162fff3396b9fe3ab6e3d30c1b790",
+    "critic/390x844-2.png": "b1c2571ad4da1bb122662d689174756fbad75c674eb05529bd179751de7bccd1",
+    "critic/390x844-3.png": "4ef40652ebc43c319fd3b6d6fd2d652440c5bb78ad3a1711bdf922340517ecf4",
+    "critic/390x844-4.png": "42fca923e4554155ad8aee6128abaa2fbe1622cf87caa168d6314e29cd8949d2",
+    "critic/390x844-5.png": "fa4cee9ac9c7f85bf6a98cd391ba8f976dcbf48943952505b3e18bb7af96f265",
+    "critic/390x844-outside.png": "e61eebb8ff078a486348aa71a7bea789002f48a18794819d07404cb8fb1fb891",
+    "critic/390x844-spacing.spacing.svg": "cc8fad33bd317fc8b8669ac5258c037c4dfc9aac82dfd61e895a05f1907e9797",
+    "critic/brief.json": "6c0b636956a9a81aee0809d8ff4d656bd48a9a683159a7167ef17feba3bec538",
+    "critic/report.json": "fbb0050a6a082d00b2aa0ba15374042982ca2b5768b17f588d308585dadc950f"
+  },
+  "source": "8285d1c6eb557977b8ef8b9677f9d0c005ed04f30391ca73525a2f2972f83c17",
+  "change": "Повторная проверка общей сборки после уточнения отображения и действий."
+}

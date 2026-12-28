@@ -1,0 +1,3414 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "1f9d9f10b08729312d292f9a6b86215afb7419310c4c0a3e8cb1e5b41a7f57e0",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#092e29",
+            "percent": 54.3
+          },
+          {
+            "hex": "#19443e",
+            "percent": 19
+          },
+          {
+            "hex": "#43645d",
+            "percent": 5.5
+          },
+          {
+            "hex": "#95dfc8",
+            "percent": 3.6
+          },
+          {
+            "hex": "#fcbb77",
+            "percent": 3.4
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 37.7,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 19.036
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          11,
+          5
+        ],
+        [
+          1,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(252, 187, 119)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(252, 187, 119)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            0,
+            2,
+            11,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(9, 46, 41) / rgb(255, 245, 218) / rgb(252, 187, 119)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/left-0",
+      "tones": "-/1:6/5:1/4:1",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "14 июня 19:00",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "15 июня 18:00",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "0499439514428db356f2316804c9de2aff176e768b4ada212f25fd6e21ea3d35",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f4efe5",
+            "percent": 56.5
+          },
+          {
+            "hex": "#fffdf9",
+            "percent": 19.3
+          },
+          {
+            "hex": "#d7d1c9",
+            "percent": 4.6
+          },
+          {
+            "hex": "#d28c7e",
+            "percent": 3.1
+          },
+          {
+            "hex": "#b3cab7",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 37.7,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.58,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 16.3015
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          6,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          11,
+          5
+        ],
+        [
+          1,
+          2,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 146, 114)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 146, 114)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            0,
+            1,
+            11,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(244, 239, 229) / rgb(49, 35, 34) / rgb(255, 146, 114)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-1/center-0/left-0",
+      "tones": "-/5:neutral/1:neutral/4:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "14 июня 19:00",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "15 июня 18:00",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "300950619b49b9c14f14336b00ed323aa9d401a3c13f6d58dc2e33e52f32e7a5",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#14142f",
+            "percent": 54
+          },
+          {
+            "hex": "#26264d",
+            "percent": 19
+          },
+          {
+            "hex": "#414163",
+            "percent": 5.8
+          },
+          {
+            "hex": "#c3b9ff",
+            "percent": 3.7
+          },
+          {
+            "hex": "#fcb7d4",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 37.7,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.15,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 19.4279
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          1,
+          6,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(252, 183, 212)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 12
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(252, 183, 212)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            0,
+            6,
+            11,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(20, 20, 47) / rgb(255, 245, 218) / rgb(252, 183, 212)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-1/left-1",
+      "tones": "-/1:8/5:1/4:11",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "14 июня 19:00",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "15 июня 18:00",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 28,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "bf324cd4deda5815010236b27f19dc77bfcec64673fae301ae1f583f7003361f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#092e29",
+            "percent": 75.3
+          },
+          {
+            "hex": "#19443e",
+            "percent": 7.2
+          },
+          {
+            "hex": "#43645d",
+            "percent": 4.2
+          },
+          {
+            "hex": "#95dfc8",
+            "percent": 3
+          },
+          {
+            "hex": "#fcbb77",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 2.9,
+          "art": 32.1,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 14.0414
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          2,
+          4,
+          1
+        ],
+        [
+          5,
+          2,
+          6,
+          8
+        ],
+        [
+          6,
+          3,
+          0,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(252, 187, 119)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 82,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(252, 187, 119)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            5,
+            2,
+            6,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(9, 46, 41) / rgb(255, 245, 218) / rgb(252, 187, 119)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/center-0",
+      "tones": "-/1:6/5:1/4:1",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "82px",
+      "letterSpacing": "-4.92px",
+      "controls": [
+        {
+          "label": "14 июня\n19:00",
+          "height": 74,
+          "disabled": true
+        },
+        {
+          "label": "15 июня\n18:00",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "963eab5a6abfc6de703947f2d888916352aacc5f00050306b6e5eb04ffd5c375",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f4efe5",
+            "percent": 78.1
+          },
+          {
+            "hex": "#fffdf9",
+            "percent": 6.9
+          },
+          {
+            "hex": "#d7d1c9",
+            "percent": 3.4
+          },
+          {
+            "hex": "#b3cab7",
+            "percent": 2.4
+          },
+          {
+            "hex": "#ff9272",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 34.3,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.58,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 11.8924
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          8,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 146, 114)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 68,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 146, 114)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            1,
+            2,
+            6,
+            8
+          ]
+        }
+      ],
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(244, 239, 229) / rgb(49, 35, 34) / rgb(255, 146, 114)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "right-0/left-0/left-0",
+      "tones": "-/5:neutral/1:neutral/4:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "14 июня\n19:00",
+          "height": 74,
+          "disabled": true
+        },
+        {
+          "label": "15 июня\n18:00",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "409c7b907ebd1b580c743a27e85b426522a7e6bba53c3ff4e748093627680ec0",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#14142f",
+            "percent": 76
+          },
+          {
+            "hex": "#26264d",
+            "percent": 6.6
+          },
+          {
+            "hex": "#414163",
+            "percent": 4.5
+          },
+          {
+            "hex": "#c3b9ff",
+            "percent": 3.1
+          },
+          {
+            "hex": "#fcb7d4",
+            "percent": 3
+          }
+        ],
+        "areas": {
+          "title": 0.7,
+          "art": 34.3,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.15,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 14.5364
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          0,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(252, 183, 212)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 60,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(252, 183, 212)",
+          "ink": "rgb(19, 33, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Амфитеатр на 80 мест",
+          "box": [
+            1,
+            3,
+            6,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(20, 20, 47) / rgb(255, 245, 218) / rgb(252, 183, 212)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/1:8/5:1/4:11",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Чайка",
+      "fontSize": "60px",
+      "letterSpacing": "-3.6px",
+      "controls": [
+        {
+          "label": "14 июня\n19:00",
+          "height": 74,
+          "disabled": true
+        },
+        {
+          "label": "15 июня\n18:00",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "3",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "4",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "6",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "7",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "8",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "9",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Очистить",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Забронировать",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

@@ -1,0 +1,1176 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "af618ab354a42d2c00546431f5e4fb8617927ea949bf5b894a3459e4fe4cc845",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#121111",
+            "percent": 67.7
+          },
+          {
+            "hex": "#031418",
+            "percent": 7.8
+          },
+          {
+            "hex": "#fef6e6",
+            "percent": 4.2
+          },
+          {
+            "hex": "#201f20",
+            "percent": 1.6
+          },
+          {
+            "hex": "#051b23",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 27,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 15.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.8564
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 31, 32)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 17,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 31, 32)",
+          "ink": "rgb(250, 246, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(18, 17, 17) / rgb(250, 246, 238) / rgb(32, 31, 32)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "17px",
+      "letterSpacing": "-0.51px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "1d6efc0aff7056ebc450fcc68c39e682c18fb290d8ba2408e0f67841bb1285b1",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f3ea",
+            "percent": 71.8
+          },
+          {
+            "hex": "#031418",
+            "percent": 7.9
+          },
+          {
+            "hex": "#051b24",
+            "percent": 1
+          },
+          {
+            "hex": "#211421",
+            "percent": 0.7
+          },
+          {
+            "hex": "#062329",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 27,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 24.1576
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 13,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(32, 20, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Golos Text",
+      "palette": "rgb(248, 243, 234) / rgb(32, 20, 33) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "13px",
+      "letterSpacing": "-0.39px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "0b901f8c33f7569f87aee4e365f7f93ae179a4f81dcb22dbc771222166547e21",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#121111",
+            "percent": 68
+          },
+          {
+            "hex": "#031418",
+            "percent": 7.8
+          },
+          {
+            "hex": "#fef6e5",
+            "percent": 4
+          },
+          {
+            "hex": "#201f20",
+            "percent": 1.6
+          },
+          {
+            "hex": "#051b23",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 27,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 15.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.8664
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 31, 32)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 31, 32)",
+          "ink": "rgb(250, 246, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(18, 17, 17) / rgb(250, 246, 238) / rgb(32, 31, 32)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "16px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 88,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "628e00d580fe8a13e38e32a676e53a610ca4ae69d22de4edd46498cd0f0d2ea3",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#121111",
+            "percent": 61.7
+          },
+          {
+            "hex": "#031518",
+            "percent": 7.7
+          },
+          {
+            "hex": "#fff6e5",
+            "percent": 7.6
+          },
+          {
+            "hex": "#041a24",
+            "percent": 1.8
+          },
+          {
+            "hex": "#201f20",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 35,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 15.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 34.119
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          4
+        ],
+        [
+          10,
+          7,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 31, 32)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 31, 32)",
+          "ink": "rgb(250, 246, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            0,
+            1,
+            12,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(18, 17, 17) / rgb(250, 246, 238) / rgb(32, 31, 32)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "22px",
+      "letterSpacing": "-0.66px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 81,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 81,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 81,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 81,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "409c655bff0c3781cecd4fde4ee7c0c7e2eaf211195b37d3dc39df47e9e8fcc8",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f3ea",
+            "percent": 83.6
+          },
+          {
+            "hex": "#041618",
+            "percent": 3.1
+          },
+          {
+            "hex": "#201421",
+            "percent": 0.9
+          },
+          {
+            "hex": "#051b24",
+            "percent": 0.9
+          },
+          {
+            "hex": "#072429",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 15.6,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 13.761
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          2
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 18,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(32, 20, 33)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            0,
+            1,
+            12,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Golos Text",
+      "palette": "rgb(248, 243, 234) / rgb(32, 20, 33) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.54px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "41c1d36c22fbb41605b314027eff15131e1f0aee855d5e7e976ad17675232612",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#121111",
+            "percent": 68.2
+          },
+          {
+            "hex": "#021317",
+            "percent": 9.7
+          },
+          {
+            "hex": "#fef6e6",
+            "percent": 1.8
+          },
+          {
+            "hex": "#201f20",
+            "percent": 1.3
+          },
+          {
+            "hex": "#041a24",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 28.8,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 15.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 28.3242
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          11
+        ],
+        [
+          10,
+          3,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 31, 32)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 31, 32)",
+          "ink": "rgb(250, 246, 238)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Вечер",
+          "box": [
+            1,
+            1,
+            4,
+            11
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(18, 17, 17) / rgb(250, 246, 238) / rgb(32, 31, 32)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/0:neutral/5:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "22px",
+      "letterSpacing": "-0.66px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    }
+  ],
+  "errors": []
+}

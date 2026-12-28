@@ -1,0 +1,26 @@
+{
+  "id": "d702e958dfe621bbf952",
+  "hashes": {
+    "direction.json": "03245fd1390368ef36c443e1aef8775a3da9fb1fc6d4790952a00bd9e1a51a57",
+    "critic/1440x900-0.png": "2aff791e05d2245b3d1ff7588db31c98ef41478110875deb1a24c1da2e215273",
+    "critic/1440x900-1-motion.png": "7d593c499c24afd534e25534db2898e3543b11715158ed0296363bb8d1aa1726",
+    "critic/1440x900-1.png": "17f684c4db2cca0c05638c58289d395b58f1a5f7394a2d9f569a439f94268d4b",
+    "critic/1440x900-2.png": "880467089eb13a03907f6ea5c86a961ce778e32159cf3267db0a8cdc761d5246",
+    "critic/1440x900-3.png": "14e5a75a1420a5a809773f952669e5ca7d83e1b425a2d607265408e3d0878e7b",
+    "critic/1440x900-4.png": "ddaab2e9a15e825e52b94ed501487fdb5b9471640cdd825655151efe50fe999d",
+    "critic/1440x900-outside.png": "096ca861b525ed59c0fd532f0f6de0b9474e2ede56c112039e8bd72b3265bfc5",
+    "critic/1440x900-spacing.spacing.svg": "57f0ce7cb3d034a17983252f3f2dd8b542eebdbe24929b3d7a1d8d116712380b",
+    "critic/390x844-0.png": "b7cc7152a5eb427de3b72d593db78c42aece056875b8cf049771e9452d392e95",
+    "critic/390x844-1-motion.png": "9731622d33b74893efe45beed1d8c9055bef7604aa1720ce41ebb537e2fd7c43",
+    "critic/390x844-1.png": "5f10bbf24a4895cd48c278b9991206776df878b775b84fc0c21df06395fd9528",
+    "critic/390x844-2.png": "f7fa39f3d39482163705b1d961d93e7af19a6bfeb3c371fefb169b96da5d3824",
+    "critic/390x844-3.png": "99f20f71c259f46037e3770c6dfaac134c8709fd9bf3982e6c46093c3834051c",
+    "critic/390x844-4.png": "326e10ff4b76aaa9e41bad46fff293ecd7ce14243e0d68ea3f8d8d1b536dffc9",
+    "critic/390x844-outside.png": "c966fd06633b0033b5f0d7cf4003f89f8f36ce291b9a28c836051c48c2e7f496",
+    "critic/390x844-spacing.spacing.svg": "2be2c5129de26ad8317ece21fce884d1be1f149a46970b1da5fa313270c195ae",
+    "critic/brief.json": "ea67ab835c0585e41ba928837a5d83ab2648e1674f6b972cd99fca74070772ac",
+    "critic/report.json": "05f77d812b589b606144fd8ba3c9c0581b8cf710fe5997716b0c89d61bc060ba"
+  },
+  "source": "e09122027dcf02953121649e77652ac365fb1e8d31f873426b3f565671b719cd",
+  "change": "Повторная проверка общей сборки. Обновлены набор и переносы, фокус корзины, отмена часа, высота рассказа и группировка элементов."
+}

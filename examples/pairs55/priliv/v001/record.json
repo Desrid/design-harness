@@ -1,0 +1,26 @@
+{
+  "id": "feca892d930a12195337",
+  "hashes": {
+    "direction.json": "03245fd1390368ef36c443e1aef8775a3da9fb1fc6d4790952a00bd9e1a51a57",
+    "critic/1440x900-0.png": "da84857c59e1c4db6a879129f63d2123bc29ec0d074db30db967f9d65a8e8eb6",
+    "critic/1440x900-1-motion.png": "4a9874f25f20fdff4e9858a030d41b4d3e2e2aafb44d6805fd33772fb02544eb",
+    "critic/1440x900-1.png": "81dee18804d2cc2a90cf12e57e3be0099249ca1feaee513812f03245c028feb9",
+    "critic/1440x900-2.png": "8ef78062f5878b26600be2f40d770d857ae58a9b0b3db2a4b058aa3b41b2ef93",
+    "critic/1440x900-3.png": "cf499f742db9c6e2b86d6714b5b70fc1e731cb0b1d365739c22c582ed59a1a60",
+    "critic/1440x900-4.png": "774c273f078933f0eb08ed1b9085afb2d1a751ddc74881f8ea49b33aa84c6265",
+    "critic/1440x900-outside.png": "096ca861b525ed59c0fd532f0f6de0b9474e2ede56c112039e8bd72b3265bfc5",
+    "critic/1440x900-spacing.spacing.svg": "aa0c4a10ff9cff418af8a811ba521ec581bf6e22c2e3a87c6809d44c4c4c49f5",
+    "critic/390x844-0.png": "c79fd5b3f08cc5bac354d3f3809ff6b58c471000737862056b855b3b38b2e9af",
+    "critic/390x844-1-motion.png": "d1ea89f1497602ae3410fbcd597adabed1b07c4dff1d08cee6f1526e633987d6",
+    "critic/390x844-1.png": "61daeb09f7ad6b417bd66996d5d39241e9806f030811d7c29819328fc2a8de29",
+    "critic/390x844-2.png": "5fc0509bc5fe1c04274a4ed268a41f3e79c80b21ec12790692a4ae57b6a3471c",
+    "critic/390x844-3.png": "9f2a6b79cb40866c77bbad63a249283430ef9271cd4171759d0539e7657ba128",
+    "critic/390x844-4.png": "1928952394dcc35fba4979425da3c7ca40d5a17c8dad6a19a213789e0eedcbfc",
+    "critic/390x844-outside.png": "cc9546b2f9cf5776f9a5d7f12efa8b5762601e40009be3877277e8f563b70bda",
+    "critic/390x844-spacing.spacing.svg": "326a4c58ffd57a3665ccd731c975191d6ec88fddd8bf74f82194fbc6652adec0",
+    "critic/brief.json": "1c5ab7d67f023eda6c4c6e94099a0c43f3e8a892c83ea5eeac91fc2d3293174b",
+    "critic/report.json": "ac2c5ac1914e9d576abb91f03525e5fc148b7d476218d7be39a12a09618fdd2a"
+  },
+  "source": "2d50c0d1a16fa71de24d956754c6e0d5d479527a855c454f2adc2eb19574a98c",
+  "change": ""
+}

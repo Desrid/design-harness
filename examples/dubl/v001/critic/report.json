@@ -1,0 +1,2472 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nСиний",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 40.6
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 15.9
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 8.5
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 6.2
+          },
+          {
+            "hex": "#1d1d1a",
+            "percent": 3.7
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 25.5,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 130,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Оттиск",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nСиний",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Синий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Алый",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Розовый",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Зелёный",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Жёлтый",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Чёрный",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcfcfa",
+            "percent": 44.4
+          },
+          {
+            "hex": "#e2e2db",
+            "percent": 9.9
+          },
+          {
+            "hex": "#f7f3e3",
+            "percent": 8.4
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 6.3
+          },
+          {
+            "hex": "#1d1d1a",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 25.5,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#color1",
+            "disabled": true
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "disabled": true
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 130,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Оттиск",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 44.4
+          },
+          {
+            "hex": "#f5f3e6",
+            "percent": 10.9
+          },
+          {
+            "hex": "#e2e2db",
+            "percent": 10
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 6.4
+          },
+          {
+            "hex": "#048764",
+            "percent": 5.2
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 25.5,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#ink0",
+            "text": "Зелёный"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Слой 1\nЗелёный"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 130,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Оттиск",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 46.8
+          },
+          {
+            "hex": "#e2e2db",
+            "percent": 10
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 8.4
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 6.4
+          },
+          {
+            "hex": "#048764",
+            "percent": 5.2
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 25.5,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#price",
+            "text": "3 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "3 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 231,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 57.9
+          },
+          {
+            "hex": "#e2e2db",
+            "percent": 7.1
+          },
+          {
+            "hex": "#dbdbd4",
+            "percent": 5.7
+          },
+          {
+            "hex": "#048764",
+            "percent": 5
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 3.9
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 17.6,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#price",
+            "text": "5 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "5 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 231,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Скачать превью\nPNG",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Скачать задание\nTXT",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 30.4
+          },
+          {
+            "hex": "#797976",
+            "percent": 25.5
+          },
+          {
+            "hex": "#1b1c19",
+            "percent": 13.4
+          },
+          {
+            "hex": "#6c6c68",
+            "percent": 11.2
+          },
+          {
+            "hex": "#77756d",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 17.6,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#summary",
+            "text": "100 шт."
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Высота / А4 · 210 × 297 мм · 100 шт. / Зелёный + Алый / 5 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 231,
+      "title": "Печать в две краски",
+      "fontSize": "30px",
+      "letterSpacing": "-1.65px",
+      "controls": [
+        {
+          "label": "Слой 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 103,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Расчёт стоимости",
+          "height": 30,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 57.9
+          },
+          {
+            "hex": "#e2e2db",
+            "percent": 7.1
+          },
+          {
+            "hex": "#dbdbd4",
+            "percent": 5.7
+          },
+          {
+            "hex": "#048764",
+            "percent": 5
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 3.9
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 17.6,
+          "action": 2.7
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#modal",
+            "hidden": true
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "hidden": true
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nСиний",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 33
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.8
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 10.7
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.6
+          },
+          {
+            "hex": "#193de2",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nСиний",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Синий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Алый",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Розовый",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Зелёный",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Жёлтый",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Чёрный",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf9",
+            "percent": 31.5
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.8
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 10.9
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.5
+          },
+          {
+            "hex": "#193de2",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#color1",
+            "disabled": true
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "disabled": true
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 32.3
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.9
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 11.4
+          },
+          {
+            "hex": "#058865",
+            "percent": 5.2
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#ink0",
+            "text": "Зелёный"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Слой 1\nЗелёный"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 32.9
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.9
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 10.7
+          },
+          {
+            "hex": "#058865",
+            "percent": 5.2
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#price",
+            "text": "3 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "3 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 32.9
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.9
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 10.7
+          },
+          {
+            "hex": "#058865",
+            "percent": 5.2
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#price",
+            "text": "5 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "5 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Скачать превью\nPNG",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Скачать задание\nTXT",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#797876",
+            "percent": 34.1
+          },
+          {
+            "hex": "#6d6d69",
+            "percent": 24.7
+          },
+          {
+            "hex": "#77746c",
+            "percent": 11.4
+          },
+          {
+            "hex": "#fbfbf8",
+            "percent": 8.9
+          },
+          {
+            "hex": "#1b1b18",
+            "percent": 6.1
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#summary",
+            "text": "100 шт."
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Высота / А4 · 210 × 297 мм · 100 шт. / Зелёный + Алый / 5 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgba(0, 0, 0, 0) / rgb(29, 29, 26) / rgb(29, 29, 26)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/-/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Печать в две краски",
+      "fontSize": "38.88px",
+      "letterSpacing": "-2.1384px",
+      "controls": [
+        {
+          "label": "Как это работает",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Загрузить макет",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить плакат",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оттиск",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2",
+          "height": 101,
+          "disabled": false
+        },
+        {
+          "label": "Поменять",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Слой 1\nЗелёный",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "Слой 2\nАлый",
+          "height": 140,
+          "disabled": false
+        },
+        {
+          "label": "А3",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "А4",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "25",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "50",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "100",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "200",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Подготовка 1 200 ₽\nРасчёт стоимости",
+          "height": 39,
+          "disabled": false
+        },
+        {
+          "label": "Получить файлы",
+          "height": 56,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fbfbf8",
+            "percent": 32.9
+          },
+          {
+            "hex": "#e2e2dc",
+            "percent": 25.9
+          },
+          {
+            "hex": "#f7f3e4",
+            "percent": 10.7
+          },
+          {
+            "hex": "#058865",
+            "percent": 5.2
+          },
+          {
+            "hex": "#dbdbd5",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 30.5,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Подготовка файлов",
+            "ratio": 16.9,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#modal",
+            "hidden": true
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "hidden": true
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "p": []
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 22,
+      "box": {
+        "x": 98.19625091552734,
+        "y": 132.046875,
+        "width": 225.12500762939453,
+        "height": 318.34375
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 29,
+      "box": {
+        "x": 232.25,
+        "y": 100.03125,
+        "width": 514.6875,
+        "height": 727.828125
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true
+}

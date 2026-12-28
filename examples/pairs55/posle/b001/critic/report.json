@@ -1,0 +1,1211 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "f13dfb61e9266a26de24757680bf005e7e54bba23a6c336ea9f5c8ec337307be",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 73.1
+          },
+          {
+            "hex": "#ffe257",
+            "percent": 2
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1.8
+          },
+          {
+            "hex": "#03191c",
+            "percent": 1.7
+          },
+          {
+            "hex": "#ffe467",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 22.7,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.5927
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 18,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "8470b8037f7d5739b8220a60b1f7a204fef442471e247f2284000b0c8c0dfa29",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 88.4
+          },
+          {
+            "hex": "#ffa990",
+            "percent": 2.1
+          },
+          {
+            "hex": "#02191e",
+            "percent": 0.8
+          },
+          {
+            "hex": "#021b23",
+            "percent": 0.7
+          },
+          {
+            "hex": "#403f40",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.7,
+          "art": 11.1,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 2.8397
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          1
+        ],
+        [
+          10,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 18,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            12,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "dcae3d73905b044f8045a7a62f2adabdff96b9074b370cd1256fec9236d7e2a9",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#130d20",
+            "percent": 78.4
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1.8
+          },
+          {
+            "hex": "#ff94b9",
+            "percent": 1.7
+          },
+          {
+            "hex": "#03191c",
+            "percent": 1
+          },
+          {
+            "hex": "#fefaec",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 17.3,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.2582
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          2
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 18,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            12,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(19, 13, 32) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Последний рейс",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Через дорогу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · До рассвета",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план · Соль на стекле",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "bd6617297032480ff87be7e2124b25090ce595a61b274598e4d83280627260f4",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 59.5
+          },
+          {
+            "hex": "#02191e",
+            "percent": 4.6
+          },
+          {
+            "hex": "#021b23",
+            "percent": 4.2
+          },
+          {
+            "hex": "#ffdf51",
+            "percent": 1.5
+          },
+          {
+            "hex": "#ffe154",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 38.2,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 38.1511
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          11
+        ],
+        [
+          10,
+          3,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            5,
+            11
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "5166cf64656fcaf9a7b4a8f972a255fccc5f3887ba4edee6f4ea7402cb8c8ddb",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 87.2
+          },
+          {
+            "hex": "#ffa990",
+            "percent": 2.6
+          },
+          {
+            "hex": "#03191d",
+            "percent": 1.1
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1
+          },
+          {
+            "hex": "#403f40",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 20.6,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 2.9843
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          2
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            12,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "1e4d09fb9c954b61f91ed5d55e7eafb3341503d6bb77bc4c91368faf9cef03fc",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#130d20",
+            "percent": 68.9
+          },
+          {
+            "hex": "#ff94b9",
+            "percent": 6
+          },
+          {
+            "hex": "#ffa7c6",
+            "percent": 1.9
+          },
+          {
+            "hex": "#041d24",
+            "percent": 1.6
+          },
+          {
+            "hex": "#041a1b",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 28.5,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 28.4353
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          10,
+          6,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 250, 237)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Ночная афиша",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(19, 13, 32) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс\nЗал 1   ·   26 мин",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу\nЗал 2   ·   18 мин",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета\nЗал 1   ·   32 мин",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле\nЗал 2   ·   21 мин",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    }
+  ],
+  "errors": []
+}

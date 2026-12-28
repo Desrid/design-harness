@@ -1,0 +1,2262 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x720",
+      "image": "A-1280x720.png",
+      "imageHash": "e0419da8fc23a3a4d21d3373f63830f9a30aa72b51a01ae65dddc017f09f7f8e",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#10171e",
+            "percent": 83.1
+          },
+          {
+            "hex": "#1c242b",
+            "percent": 3.9
+          },
+          {
+            "hex": "#183132",
+            "percent": 3.5
+          },
+          {
+            "hex": "#2e242b",
+            "percent": 2.1
+          },
+          {
+            "hex": "#49d5ad",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 28.3,
+          "action": 1.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.97,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 3.5935
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          7,
+          6
+        ],
+        [
+          9,
+          7,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(73, 213, 173)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(73, 213, 173)",
+          "ink": "rgb(9, 23, 19)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            0,
+            3,
+            7,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(6, 10, 14) / rgb(225, 235, 242) / rgb(73, 213, 173)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 26,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x720",
+      "image": "B-1280x720.png",
+      "imageHash": "325cec83e2e9c61fdb7187c1c85974572725b53be6ee78e61256eb500595582b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefa",
+            "percent": 81.3
+          },
+          {
+            "hex": "#eae7df",
+            "percent": 6.6
+          },
+          {
+            "hex": "#f2f1ee",
+            "percent": 3.7
+          },
+          {
+            "hex": "#323a9b",
+            "percent": 1.2
+          },
+          {
+            "hex": "#dfece6",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 30.1,
+          "action": 1.1
+        },
+        "titleLines": 1,
+        "type": "Literata, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.48,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 3.7048
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          9,
+          5
+        ],
+        [
+          0,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(50, 58, 155)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(50, 58, 155)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            3,
+            3,
+            9,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / IBM Plex Sans",
+      "palette": "rgb(234, 231, 223) / rgb(36, 41, 48) / rgb(50, 58, 155)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-1/left-1",
+      "tones": "-/4:neutral/1:neutral/2:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "34px",
+      "letterSpacing": "-1.02px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x720",
+      "image": "C-1280x720.png",
+      "imageHash": "3aae8760ac222719bdb2c7b027bb6af167b6249770480cd828873744beb217da",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#201e2c",
+            "percent": 74.3
+          },
+          {
+            "hex": "#100e18",
+            "percent": 9.7
+          },
+          {
+            "hex": "#2c2a38",
+            "percent": 4.4
+          },
+          {
+            "hex": "#343545",
+            "percent": 4.1
+          },
+          {
+            "hex": "#3c2e36",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 22.6,
+          "action": 0.7
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 8.25,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 2.9855
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          7,
+          5
+        ],
+        [
+          10,
+          10,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(197, 165, 255)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(197, 165, 255)",
+          "ink": "rgb(32, 24, 49)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            2,
+            3,
+            7,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / IBM Plex Sans",
+      "palette": "rgb(16, 14, 24) / rgb(250, 247, 255) / rgb(197, 165, 255)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/0:neutral/5:neutral/4:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "7720af9c38cdb439cb6ff218a73667983362e19425ac0ba09abf2120c639c13f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#10171e",
+            "percent": 84.2
+          },
+          {
+            "hex": "#183132",
+            "percent": 3.4
+          },
+          {
+            "hex": "#1c242b",
+            "percent": 3.1
+          },
+          {
+            "hex": "#2f242b",
+            "percent": 2.2
+          },
+          {
+            "hex": "#49d5ad",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 36.7,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.97,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 4.1589
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          7,
+          7
+        ],
+        [
+          10,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(73, 213, 173)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(73, 213, 173)",
+          "ink": "rgb(9, 23, 19)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            0,
+            3,
+            7,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(6, 10, 14) / rgb(225, 235, 242) / rgb(73, 213, 173)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 38,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "a2400f46873d88d0dc56316d012f6594a013c41d3174766d4702b6e5a2aeeee1",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefa",
+            "percent": 84.2
+          },
+          {
+            "hex": "#eae7df",
+            "percent": 5.2
+          },
+          {
+            "hex": "#f2f1ee",
+            "percent": 2.7
+          },
+          {
+            "hex": "#78b4a5",
+            "percent": 1.3
+          },
+          {
+            "hex": "#e8e7e8",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 40.3,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Literata, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.48,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 4.5314
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          9,
+          6
+        ],
+        [
+          0,
+          5,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(50, 58, 155)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(50, 58, 155)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            3,
+            3,
+            9,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / IBM Plex Sans",
+      "palette": "rgb(234, 231, 223) / rgb(36, 41, 48) / rgb(50, 58, 155)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-1/left-1",
+      "tones": "-/4:neutral/1:neutral/2:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "34px",
+      "letterSpacing": "-1.02px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "a38476a7ed59768f7989b401838b10a95b8bef3608c7840ed602ceb73aed1360",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#201e2c",
+            "percent": 76
+          },
+          {
+            "hex": "#100e18",
+            "percent": 8.4
+          },
+          {
+            "hex": "#343545",
+            "percent": 4.4
+          },
+          {
+            "hex": "#2d2b38",
+            "percent": 3.2
+          },
+          {
+            "hex": "#3c2e37",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 32.2,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 8.25,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 3.7263
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          8,
+          6
+        ],
+        [
+          10,
+          11,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(197, 165, 255)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(197, 165, 255)",
+          "ink": "rgb(32, 24, 49)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            2,
+            2,
+            8,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / IBM Plex Sans",
+      "palette": "rgb(16, 14, 24) / rgb(250, 247, 255) / rgb(197, 165, 255)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/0:neutral/5:neutral/4:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 106,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1920x1080",
+      "image": "A-1920x1080.png",
+      "imageHash": "c1687205cdbf15de7fabd4926f08d9e16e3968db6acd3610c36dec480f45866d",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#10171e",
+            "percent": 86.4
+          },
+          {
+            "hex": "#183132",
+            "percent": 2.9
+          },
+          {
+            "hex": "#1c242b",
+            "percent": 2.1
+          },
+          {
+            "hex": "#2f242b",
+            "percent": 1.8
+          },
+          {
+            "hex": "#2f7f6c",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 47.4,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.97,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 4.8254
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          8,
+          8
+        ],
+        [
+          10,
+          5,
+          2,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(73, 213, 173)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(73, 213, 173)",
+          "ink": "rgb(9, 23, 19)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            0,
+            2,
+            8,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(6, 10, 14) / rgb(225, 235, 242) / rgb(73, 213, 173)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1920x1080",
+      "image": "B-1920x1080.png",
+      "imageHash": "96c5ce28bf427ad467b1ab4fd1b2569d375e46a2a1360211ed690e37c55552ae",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefa",
+            "percent": 86.8
+          },
+          {
+            "hex": "#eae7df",
+            "percent": 4.3
+          },
+          {
+            "hex": "#78b4a5",
+            "percent": 1.7
+          },
+          {
+            "hex": "#f2f1ee",
+            "percent": 1.5
+          },
+          {
+            "hex": "#de9490",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 49.9,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Literata, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.48,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 5.1157
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          10,
+          7
+        ],
+        [
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(50, 58, 155)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(50, 58, 155)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            2,
+            2,
+            10,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / IBM Plex Sans",
+      "palette": "rgb(234, 231, 223) / rgb(36, 41, 48) / rgb(50, 58, 155)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/center-1/left-1",
+      "tones": "-/4:neutral/1:neutral/2:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "34px",
+      "letterSpacing": "-1.02px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 20,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1920x1080",
+      "image": "C-1920x1080.png",
+      "imageHash": "b89e2c8d825e079f62ec20b74a77807384e748ad91ac35bf6ea00aa1a59d905b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#201e2c",
+            "percent": 78.9
+          },
+          {
+            "hex": "#100e18",
+            "percent": 7
+          },
+          {
+            "hex": "#343545",
+            "percent": 3.6
+          },
+          {
+            "hex": "#2c2a38",
+            "percent": 3.3
+          },
+          {
+            "hex": "#3d2e36",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 42.8,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Unbounded, \"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 8.25,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 4.4862
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          9,
+          7
+        ],
+        [
+          11,
+          11,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(197, 165, 255)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(197, 165, 255)",
+          "ink": "rgb(32, 24, 49)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "candles",
+          "box": [
+            2,
+            2,
+            9,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / IBM Plex Sans",
+      "palette": "rgb(16, 14, 24) / rgb(250, 247, 255) / rgb(197, 165, 255)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/0:neutral/5:neutral/4:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Орбита",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Поток",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "ORBT\n326 ₽\n+3,49%",
+          "height": 142,
+          "disabled": false
+        },
+        {
+          "label": "VCTR\n158 ₽\n−3,07%",
+          "height": 142,
+          "disabled": false
+        },
+        {
+          "label": "ZENT\n682 ₽\n+1,34%",
+          "height": 142,
+          "disabled": false
+        },
+        {
+          "label": "YNTR\n233 ₽\n−3,72%",
+          "height": 142,
+          "disabled": false
+        },
+        {
+          "label": "VSHD\n459 ₽\n+1,55%",
+          "height": 142,
+          "disabled": false
+        },
+        {
+          "label": "1 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "15 мин",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1 ч",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "333\n127",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "332\n419",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "331\n347",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "330\n81",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "329\n401",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "328\n375",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "327\n34",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "325\n379",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "324\n398",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "323\n73",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "322\n352",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "321\n416",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "320\n120",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "319\n321",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "324",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "10",
+          "height": 47,
+          "disabled": false
+        },
+        {
+          "label": "Разместить заявку",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

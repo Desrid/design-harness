@@ -1,0 +1,32 @@
+{
+  "id": "7010af8639d2f75d8fda",
+  "hashes": {
+    "direction.json": "6bbb6422aa6326377cf9ccb5999c4b9a105676593109d485c77637f397a0b1bd",
+    "critic/1440x900-0.png": "3c7bd8e6e0b933e4b4803300166b1efa2a21f505ef1bd4d381ed46968ec3803b",
+    "critic/1440x900-1.png": "2fe569015476e1470d7b1918894f94ede1e2082b7245c4c8988dfbf4fc4e0745",
+    "critic/1440x900-2.png": "2afa4c1f08dc5c0f86be8019dde9e05dac3b13b7a80ed6ba695da90497834522",
+    "critic/1440x900-3.png": "8a17d5f600496a38f24886daac2fbe27e52bb9a26ef42aa7840c50f5e416e2de",
+    "critic/1440x900-4.png": "2afa4c1f08dc5c0f86be8019dde9e05dac3b13b7a80ed6ba695da90497834522",
+    "critic/1440x900-5.png": "1decf200f027df8280100c0b02a5f7c9d333d59b77b87f2aa0c083bb686a6134",
+    "critic/1440x900-6.png": "5c4d59f8d7ad8eecdd1eb98a76104d4fde045b7dbd8937b4ebe67aa8c484fc09",
+    "critic/1440x900-7.png": "a0662a936d1e80fd8bf8e955ef8e035ca5510799f24b3fe10c7f39d3e13a84f7",
+    "critic/1440x900-8.png": "9bb8f3b1efd6703b85afb4e67e0132dfb0a728d10e9c09983c0e1269bf4ebc43",
+    "critic/1440x900-outside.png": "4f7111c6e0f4bf4eaef57678a4dd7154cf9d8468b85fe882f1304eae40f9df27",
+    "critic/1440x900-spacing.spacing.svg": "e9515cf9cb6416781383fc1d18d4fa64c33513bb0931b4c57377d2e17349a5d0",
+    "critic/390x844-0.png": "6bc7674e0d9f09a99518977265bf5cf362639483e6aa0fca4fe6dc970dbe9f74",
+    "critic/390x844-1.png": "3033900a2d7907ea6e39ff8648f161a16ee66abb2d50ae95d0570a9ddc385562",
+    "critic/390x844-2.png": "35dc46da46b892e3a7a51af0773b10758d9fd2fc786d601aba7ef8485391db1d",
+    "critic/390x844-3.png": "0857cd7684353d3d301f522b2a09d4d52dc04ed85b1cbc7e7d232b24916f44d5",
+    "critic/390x844-4.png": "793656bf5d2b0f22286e1594bbf8e386337e2cd51411ef7de82923339db247c8",
+    "critic/390x844-5.png": "499e84e318fa7645c15687750c6d581629ffdbe4e20bda29abcb11316b51d315",
+    "critic/390x844-6.png": "c83c8f63137ef1083731e5fc8f903ad4cfa19458f3527b1aa9aeb2f64acd2c39",
+    "critic/390x844-7.png": "e22dc8baaba233f0190b3caa03eefaf0d34d9f37ad0d7fb0b4c9257531569c36",
+    "critic/390x844-8.png": "449d278af899a98ea22a53d6162802c4969b7bf9484cf8a5a02c29fc1969e0d7",
+    "critic/390x844-outside.png": "c012a6d30767af3d73a98535528b06279fae0fc364a88474ce5d1bf444da8d9e",
+    "critic/390x844-spacing.spacing.svg": "491a96ad8a9258a52ece12ff2a4de347abf1503a54276a61d487151b807e2824",
+    "critic/brief.json": "71d8eb2146a3189983275d055c2bde146cc692228a57c9cae5d372649730cd26",
+    "critic/report.json": "96056c1a76d28225fc9fa00aeb28d8079ef10c9b8c8119a10acbe225bd420f12"
+  },
+  "source": "e09122027dcf02953121649e77652ac365fb1e8d31f873426b3f565671b719cd",
+  "change": "Повторная проверка общей сборки. Обновлены набор и переносы, фокус корзины, отмена часа, высота рассказа и группировка элементов."
+}

@@ -1,0 +1,1527 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "3db601b00a8bdab47327a8ff76c88ea9c3700828b1d9178b1e849c2722df2988",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 44.1
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 27.8
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 15.1
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#d5dde5",
+            "percent": 1.7
+          }
+        ],
+        "areas": {
+          "title": 3.2,
+          "art": 42.3,
+          "action": 14.5
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 42.233
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          2,
+          11,
+          6
+        ],
+        [
+          0,
+          8,
+          11,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            0,
+            2,
+            11,
+            6
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-0/-/center-2",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 138,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "b978e76dbb7f3629f951b9dfbb793d5552bc9607ac68fbe08002f97208428687",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#202931",
+            "percent": 42.3
+          },
+          {
+            "hex": "#11161a",
+            "percent": 28.6
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 15.1
+          },
+          {
+            "hex": "#554628",
+            "percent": 6.8
+          },
+          {
+            "hex": "#424953",
+            "percent": 1.7
+          }
+        ],
+        "areas": {
+          "title": 3.9,
+          "art": 40.8,
+          "action": 14.5
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 40.7799
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          1
+        ],
+        [
+          0,
+          6,
+          11,
+          6
+        ],
+        [
+          0,
+          3,
+          11,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            0,
+            6,
+            11,
+            6
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(17, 22, 26) / rgb(255, 245, 218) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-0/-/center-0",
+      "tones": "-/0:neutral/5:1/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "34px",
+      "letterSpacing": "-1.36px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 138,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "557728285db6402d1f8311e232cfca0e02359f767f172d271f8cedafb0315768",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f4f3e7",
+            "percent": 54.3
+          },
+          {
+            "hex": "#fffdf5",
+            "percent": 28.3
+          },
+          {
+            "hex": "#a9dfbf",
+            "percent": 6.8
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 4.3
+          },
+          {
+            "hex": "#d2d7c5",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 42.3,
+          "action": 3
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 42.3584
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          6,
+          11,
+          6
+        ],
+        [
+          0,
+          12,
+          11,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            0,
+            6,
+            11,
+            6
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Unbounded / IBM Plex Sans",
+      "palette": "rgb(255, 253, 245) / rgb(23, 59, 51) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-0/-/center-2",
+      "tones": "-/5:neutral/1:6/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "22px",
+      "letterSpacing": "-0.88px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 138,
+          "disabled": false
+        },
+        {
+          "label": "По путям",
+          "height": 24,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "212\nВыборг\n09:00 – 09:46\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "174\nПсков\n09:18 – 10:00\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "103\nКурск\n09:22 – 09:52\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "854\nТула\n09:23 – 09:55\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "325\nМуром\n09:30 – 10:00\nПуть 3",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "49cfe02b7f0f7c4ee8e0bd94591a57bad06c3f219b6493d1e212a2535940c904",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 53.3
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 31.6
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.3
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 5.2
+          },
+          {
+            "hex": "#d5dde5",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.7,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 31.7166
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          8,
+          6
+        ],
+        [
+          8,
+          2,
+          3,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            0,
+            2,
+            8,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "По путям",
+          "height": 24,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "212\nВыборг\n09:00 – 09:46\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "174\nПсков\n09:18 – 10:00\nПуть 2",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "898aff1f59ce71ebafb3586dd6f678677f1b633a9e7274f99e20e48c806fa57b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 59
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#202931",
+            "percent": 50.5
+          },
+          {
+            "hex": "#11161a",
+            "percent": 29.8
+          },
+          {
+            "hex": "#554628",
+            "percent": 9.5
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 6.8
+          },
+          {
+            "hex": "#424953",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 45,
+          "action": 5
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 45.0061
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          5,
+          11,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 46,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            0,
+            5,
+            11,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(17, 22, 26) / rgb(255, 245, 218) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:1/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "46px",
+      "letterSpacing": "-1.84px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "По путям",
+          "height": 24,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "1006ded34956ca3fc968bfd6ecb7b5ca91b5c1bfad64b3a56b44ab6ebbdda4ea",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 59
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f4f3e7",
+            "percent": 49.8
+          },
+          {
+            "hex": "#fffdf5",
+            "percent": 30.8
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 10.1
+          },
+          {
+            "hex": "#a9dfbf",
+            "percent": 5.4
+          },
+          {
+            "hex": "#d2d7c5",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 28.1,
+          "action": 9.2
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 28.1085
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          5,
+          8,
+          7,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(178, 46, 18)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 32,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(178, 46, 18)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "График стоянок",
+          "box": [
+            5,
+            2,
+            7,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Unbounded / IBM Plex Sans",
+      "palette": "rgb(255, 253, 245) / rgb(23, 59, 51) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-2",
+      "tones": "-/5:neutral/1:6/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "32px",
+      "letterSpacing": "-1.28px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "По путям",
+          "height": 24,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "212\nВыборг\n09:00 – 09:46\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "174\nПсков\n09:18 – 10:00\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "103\nКурск\n09:22 – 09:52\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "854\nТула\n09:23 – 09:55\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "325\nМуром\n09:30 – 10:00\nПуть 3",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "swatches",
+        "geometry"
+      ]
+    }
+  ],
+  "errors": []
+}

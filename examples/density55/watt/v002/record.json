@@ -1,0 +1,28 @@
+{
+  "id": "933dd6601a878f1ac878",
+  "hashes": {
+    "direction.json": "aa5436ac6641820aade72420c49837e50b2ce0bcda10ffe415e9c29470912c09",
+    "critic/1440x900-0.png": "305f083d3601ca9cb6e34385f51a2188931ccb59bcef5f15cd8306d2eee8c878",
+    "critic/1440x900-1.png": "61c3e79e8eebb0305a32980cbe50a2f9587bc57cc2e869091235de8ba57f3d88",
+    "critic/1440x900-2.png": "db6f01c95375d1d69e9e54617d7c7f8b1ac3927ad588e31224196c7b97dc6382",
+    "critic/1440x900-3.png": "1197de1727283ac7414cbbb2c5e4bfd3e545d660f732364de24134c5ba77ce97",
+    "critic/1440x900-4.png": "26f84262208c6bc95108a8287a92c3812a82b232b5a2c759f39e3ab119f16917",
+    "critic/1440x900-5.png": "5b8903a7383918ee89706891fd8cdbbe1852a28d74a48bbded916033a2df2402",
+    "critic/1440x900-6.png": "eb78e512ffaf2dba37db6f49a79d4b99d4abbfc13264902baa7b1fc94379fbc9",
+    "critic/1440x900-outside.png": "cdf3bedb0465fa452f09f1a1aead02780252ccb48323d3a7bffc4d4f978fdb4b",
+    "critic/1440x900-spacing.spacing.svg": "1621b6887e4e03b345fb80c823535ac04c8de2b0422bfad976bf60aec942428c",
+    "critic/390x844-0.png": "0ae1295a648ae66dbbbcb96b93665f0b78e503246201768e8b042ea3fd350f18",
+    "critic/390x844-1.png": "047075601f7b18c65bd92d17195cb4e20cecadf85149b96227c70b9dcf7ee145",
+    "critic/390x844-2.png": "28e284ce86ee88cf191e6c2938b9ae9aadcc7315619ce9c467ccc0507288101b",
+    "critic/390x844-3.png": "b6fa961f8c33fa7b7301e611eed02ed09fb7d304412b3e4f4437abfa8d78dd88",
+    "critic/390x844-4.png": "9b7db7c3b4af0a8f0a57eadd951ddf885b0e2ffd737c06f22d9dc5cc31277ed3",
+    "critic/390x844-5.png": "adbc5070532b6292f505e470ae8be53bc5cfb878a3ff3d0995443ef3a45b99ef",
+    "critic/390x844-6.png": "d5253a2838eadad35c24b63baf768fb5d1c71d097404456cd15eaaf0bceec034",
+    "critic/390x844-outside.png": "e1b4781c41d51b51710f433f0231b998dbef8ffc7e1cd3f39149ca0ffebf31a2",
+    "critic/390x844-spacing.spacing.svg": "9f35c53a648d205180f2149100b8e909e448e9ce27b3a628e4c4b26c96ac9fef",
+    "critic/brief.json": "7912465e1487b3ca6f1f2eaf932207d75f5d056fe23ef6e96cf0baead4125197",
+    "critic/report.json": "dc260ebcda3270d92a74a526f0ac178948dea8eef72ee892e72fae6a1b93292a"
+  },
+  "source": "8285d1c6eb557977b8ef8b9677f9d0c005ed04f30391ca73525a2f2972f83c17",
+  "change": "Повторная проверка общей сборки после уточнения отображения и действий."
+}

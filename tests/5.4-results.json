@@ -1,0 +1,1784 @@
+{
+  "priliv": {
+    "source": "550ad5763e6ca976f5f960411e811e4e50487cb57b60ca63e8cbe289d9fd9b91",
+    "status": "blocked",
+    "blockers": [
+      {
+        "size": "390x844",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 16,
+            "height": 18
+          }
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      },
+      {
+        "size": "1440x900",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 18,
+            "height": 18
+          }
+        ]
+      },
+      {
+        "size": "1440x900",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      }
+    ],
+    "views": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "priliv",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 15,
+                "line": [
+                  102,
+                  624,
+                  102,
+                  639
+                ]
+              },
+              "outer": {
+                "boxPx": 22,
+                "inkPx": 24,
+                "line": [
+                  188,
+                  742,
+                  188,
+                  766
+                ]
+              },
+              "deltaPx": 9
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 21,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 47,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 21,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 48,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "priliv",
+              "axis": "y",
+              "inner": {
+                "boxPx": 10,
+                "inkPx": 9,
+                "line": [
+                  1166,
+                  603,
+                  1166,
+                  612
+                ]
+              },
+              "outer": {
+                "boxPx": 45,
+                "inkPx": 49,
+                "line": [
+                  1166,
+                  743,
+                  1166,
+                  792
+                ]
+              },
+              "deltaPx": 40
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 53,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ]
+  },
+  "smena": {
+    "source": "550ad5763e6ca976f5f960411e811e4e50487cb57b60ca63e8cbe289d9fd9b91",
+    "status": "blocked",
+    "blockers": [
+      {
+        "size": "390x844",
+        "rule": "controls",
+        "code": "system-select",
+        "data": [
+          "#method"
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 16,
+            "height": 18
+          }
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "controls",
+        "code": "double-ring",
+        "data": "#method"
+      },
+      {
+        "size": "390x844",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      },
+      {
+        "size": "1440x900",
+        "rule": "controls",
+        "code": "system-select",
+        "data": [
+          "#method"
+        ]
+      },
+      {
+        "size": "1440x900",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 18,
+            "height": 18
+          }
+        ]
+      },
+      {
+        "size": "1440x900",
+        "rule": "controls",
+        "code": "double-ring",
+        "data": "#method"
+      },
+      {
+        "size": "1440x900",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      }
+    ],
+    "views": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "smena",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 12,
+                "line": [
+                  116,
+                  567,
+                  116,
+                  579
+                ]
+              },
+              "outer": {
+                "boxPx": 16,
+                "inkPx": 19,
+                "line": [
+                  116,
+                  595,
+                  116,
+                  614
+                ]
+              },
+              "deltaPx": 7
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 11.8125
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 11.8125
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 53,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "smena",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 14,
+                "line": [
+                  1035,
+                  469,
+                  1035,
+                  483
+                ]
+              },
+              "outer": {
+                "boxPx": 24,
+                "inkPx": 29,
+                "line": [
+                  1042,
+                  509,
+                  1042,
+                  538
+                ]
+              },
+              "deltaPx": 15
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 8.546875,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 8.546875,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ]
+  },
+  "dok": {
+    "source": "550ad5763e6ca976f5f960411e811e4e50487cb57b60ca63e8cbe289d9fd9b91",
+    "status": "blocked",
+    "blockers": [
+      {
+        "size": "390x844",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 16,
+            "height": 18
+          }
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "spacing",
+        "code": "weak-grouping",
+        "data": "strip"
+      },
+      {
+        "size": "1440x900",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 18,
+            "height": 18
+          }
+        ]
+      }
+    ],
+    "views": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "strip",
+              "axis": "x",
+              "inner": {
+                "boxPx": 45.5,
+                "inkPx": 47,
+                "line": [
+                  126,
+                  630,
+                  173,
+                  630
+                ]
+              },
+              "outer": {
+                "boxPx": 45.48,
+                "inkPx": 47,
+                "line": [
+                  226,
+                  628,
+                  273,
+                  628
+                ]
+              },
+              "deltaPx": 0,
+              "issue": "weak-grouping"
+            }
+          ],
+          "visibility": []
+        },
+        "layers": null
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": null
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "dok",
+              "axis": "y",
+              "inner": {
+                "boxPx": 0,
+                "inkPx": 18,
+                "line": [
+                  1127,
+                  339,
+                  1127,
+                  357
+                ]
+              },
+              "outer": {
+                "boxPx": 0,
+                "inkPx": 20,
+                "line": [
+                  1123,
+                  402,
+                  1123,
+                  422
+                ]
+              },
+              "deltaPx": 2
+            }
+          ],
+          "visibility": []
+        },
+        "layers": null
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": null
+      }
+    ]
+  },
+  "setka": {
+    "source": "550ad5763e6ca976f5f960411e811e4e50487cb57b60ca63e8cbe289d9fd9b91",
+    "status": "blocked",
+    "blockers": [
+      {
+        "size": "390x844",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#court0",
+            "width": 26,
+            "height": 26
+          }
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      },
+      {
+        "size": "1440x900",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#court0",
+            "width": 26,
+            "height": 26
+          }
+        ]
+      },
+      {
+        "size": "1440x900",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      }
+    ],
+    "views": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "setka",
+              "axis": "y",
+              "inner": {
+                "boxPx": 10,
+                "inkPx": 13,
+                "line": [
+                  195,
+                  478,
+                  195,
+                  491
+                ]
+              },
+              "outer": {
+                "boxPx": 15,
+                "inkPx": 20,
+                "line": [
+                  195,
+                  589,
+                  195,
+                  609
+                ]
+              },
+              "deltaPx": 7
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 9.859375
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 9.859375
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 23,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 49,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "setka",
+              "axis": "y",
+              "inner": {
+                "boxPx": 16,
+                "inkPx": 18,
+                "line": [
+                  1101,
+                  485,
+                  1101,
+                  503
+                ]
+              },
+              "outer": {
+                "boxPx": 38,
+                "inkPx": 43,
+                "line": [
+                  1101,
+                  623,
+                  1101,
+                  666
+                ]
+              },
+              "deltaPx": 25
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 2.703125,
+                    "width": 8.25,
+                    "height": 5.421875
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 2.703125,
+                    "width": 8.25,
+                    "height": 5.421875
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ]
+  },
+  "posle": {
+    "source": "550ad5763e6ca976f5f960411e811e4e50487cb57b60ca63e8cbe289d9fd9b91",
+    "status": "blocked",
+    "blockers": [
+      {
+        "size": "390x844",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 16,
+            "height": 18
+          },
+          {
+            "control": "#mine",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put0",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put1",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put2",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put3",
+            "width": 18,
+            "height": 24
+          }
+        ]
+      },
+      {
+        "size": "390x844",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      },
+      {
+        "size": "1440x900",
+        "rule": "icons",
+        "code": "icon-size",
+        "data": [
+          {
+            "control": "#index",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#fwd",
+            "width": 18,
+            "height": 18
+          },
+          {
+            "control": "#put0",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put1",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put2",
+            "width": 18,
+            "height": 24
+          },
+          {
+            "control": "#put3",
+            "width": 18,
+            "height": 24
+          }
+        ]
+      },
+      {
+        "size": "1440x900",
+        "rule": "stability",
+        "code": "layer-shift",
+        "data": {
+          "name": "dialog",
+          "mode": "classic",
+          "delta": 15
+        }
+      }
+    ],
+    "views": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "posle",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 17,
+                "line": [
+                  143,
+                  448,
+                  143,
+                  465
+                ]
+              },
+              "outer": {
+                "boxPx": 40.17,
+                "inkPx": 48,
+                "line": [
+                  143,
+                  476,
+                  143,
+                  524
+                ]
+              },
+              "deltaPx": 31
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "intervals": {
+          "groups": [
+            {
+              "name": "posle",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 17,
+                "line": [
+                  829,
+                  261,
+                  829,
+                  278
+                ]
+              },
+              "outer": {
+                "boxPx": 75.23,
+                "inkPx": 88,
+                "line": [
+                  829,
+                  291,
+                  829,
+                  379
+                ]
+              },
+              "deltaPx": 71
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 29,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 5.390625,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 15,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 5.390625,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 15,
+              "focusReturned": true,
+              "shifted": true,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "intervals": null,
+        "layers": {
+          "rows": [
+            {
+              "name": "dialog",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 53,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ]
+  }
+}

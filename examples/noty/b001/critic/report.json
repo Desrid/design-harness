@@ -1,0 +1,574 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x800",
+      "image": "A-1280x800.png",
+      "imageHash": "98c5529de6eaeba59088cea6becc53a0916fe9f374b520643528d22f563620a1",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "ArialMT",
+            "isCustomFont": false,
+            "glyphCount": 19
+          }
+        ]
+      },
+      "faces": [
+        "Arial",
+        "Arial"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          6,
+          3,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          6
+        ],
+        [
+          10,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(227, 68, 36)",
+        "rgb(178, 43, 21)"
+      ],
+      "artCount": 1,
+      "layout": "title-right/art-left",
+      "typePair": "Arial / Arial",
+      "palette": "rgb(244, 239, 228) / rgb(34, 28, 24) / rgb(178, 43, 21)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ноты для фортепиано"
+        },
+        {
+          "kind": "commonStack"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "right-0/left-1/right-1",
+      "tones": "-/5:neutral/1:neutral/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Рондо",
+      "fontSize": "128px",
+      "letterSpacing": "-10.88px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "Этюд",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Рондо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Полька",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x800",
+      "image": "B-1280x800.png",
+      "imageHash": "b41cab0c4b83273510e2eb16c4e6db3273fcad369341cdb3e92a41ce1ef0260b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      },
+      "faces": [
+        "Cambria",
+        "Cambria"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          2,
+          11,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          2
+        ],
+        [
+          10,
+          7,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(33, 44, 104)",
+        "rgb(33, 44, 104)",
+        "rgb(33, 44, 104)"
+      ],
+      "artCount": 3,
+      "layout": "title-center/art-center",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-1/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "89.6px",
+      "letterSpacing": "-5.824px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x800",
+      "image": "C-1280x800.png",
+      "imageHash": "b3264b4470a3448e563d96ffc4ce9658967f66bb61ee512c399d226ada7b0cdd",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Trebuchet MS",
+            "postScriptName": "TrebuchetMS-Bold",
+            "isCustomFont": false,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Trebuchet MS",
+            "postScriptName": "TrebuchetMS",
+            "isCustomFont": false,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Trebuchet MS",
+        "Trebuchet MS"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          5,
+          8,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          3,
+          5
+        ],
+        [
+          5,
+          9,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(192, 246, 157)"
+      ],
+      "artCount": 1,
+      "layout": "title-center/art-center",
+      "typePair": "Trebuchet MS / Trebuchet MS",
+      "palette": "rgb(20, 40, 36) / rgb(239, 249, 223) / rgb(192, 246, 157)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-2/center-1/center-2",
+      "tones": "-/1:6/5:3/4:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Рондо",
+      "fontSize": "76.8px",
+      "letterSpacing": "-4.224px",
+      "controls": [
+        {
+          "label": "Этюд",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Рондо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Полька",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 53,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "f08c80f863f81acd157893c19f16e50cfdc567427d3c725057e93f10de3db6f0",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "ArialMT",
+            "isCustomFont": false,
+            "glyphCount": 19
+          }
+        ]
+      },
+      "faces": [
+        "Arial",
+        "Arial"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          6,
+          11,
+          1
+        ],
+        [
+          2,
+          1,
+          8,
+          4
+        ],
+        [
+          8,
+          8,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(227, 68, 36)",
+        "rgb(178, 43, 21)"
+      ],
+      "artCount": 1,
+      "layout": "title-center/art-center",
+      "typePair": "Arial / Arial",
+      "palette": "rgb(244, 239, 228) / rgb(34, 28, 24) / rgb(178, 43, 21)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ноты для фортепиано"
+        },
+        {
+          "kind": "commonStack"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/5:neutral/1:neutral/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Рондо",
+      "fontSize": "72px",
+      "letterSpacing": "-6.12px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Этюд",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Рондо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Полька",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "ee0f7e891a935fd133101af8b143134713d1712ecb10b6cb75c4774647b789df",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      },
+      "faces": [
+        "Cambria",
+        "Cambria"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          11,
+          1
+        ],
+        [
+          6,
+          3,
+          5,
+          1
+        ],
+        [
+          8,
+          6,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(33, 44, 104)",
+        "rgb(33, 44, 104)",
+        "rgb(33, 44, 104)"
+      ],
+      "artCount": 3,
+      "layout": "title-center/art-right",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/right-0/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "44px",
+      "letterSpacing": "-2.86px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "d62c2506f239b59343c907b6cc100f8528318eb1c150277706c141fed9576c40",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Trebuchet MS",
+            "postScriptName": "TrebuchetMS-Bold",
+            "isCustomFont": false,
+            "glyphCount": 5
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Trebuchet MS",
+            "postScriptName": "TrebuchetMS",
+            "isCustomFont": false,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Trebuchet MS",
+        "Trebuchet MS"
+      ],
+      "samplePresent": true,
+      "boxes": [
+        [
+          4,
+          7,
+          4,
+          1
+        ],
+        [
+          2,
+          2,
+          9,
+          4
+        ],
+        [
+          3,
+          8,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(192, 246, 157)"
+      ],
+      "artCount": 1,
+      "layout": "title-center/art-center",
+      "typePair": "Trebuchet MS / Trebuchet MS",
+      "palette": "rgb(20, 40, 36) / rgb(239, 249, 223) / rgb(192, 246, 157)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-1/center-1/left-2",
+      "tones": "-/1:6/5:3/4:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Рондо",
+      "fontSize": "54px",
+      "letterSpacing": "-2.97px",
+      "controls": [
+        {
+          "label": "Этюд",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Рондо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Полька",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 51,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

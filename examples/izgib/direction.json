@@ -1,0 +1,69 @@
+{
+  "schema": "desrid-direction/2",
+  "mode": "system",
+  "author": "Desrid Studio",
+  "brief": "Изгиб. Непрерывная смена формы графики в обе стороны.",
+  "profile": "brand",
+  "audience": "Зрители онлайн-выставки",
+  "goal": "Преобразовать волну в узел и обратно",
+  "emotion": "Натяжение и освобождение",
+  "material": "Семейство упругих линий",
+  "typography": "Системный гротеск с кириллицей",
+  "sample": "Изгиб",
+  "palette": "Сине-фиолетовая нить на светлой бумаге",
+  "graphics": "Лента с глубиной в местах пересечения",
+  "preserve": "Серия 03, логотип, светлый фон, две формы и управление с клавиатуры",
+  "subject": "canvas",
+  "sources": [
+    {
+      "source": "Izgib-5.1.html",
+      "observation": "Одна сцена с двумя состояниями",
+      "apply": "Сохранять точки при смене формы",
+      "limit": "Упрощённое движение при системном ограничении"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Лента",
+      "focus": "Непрерывность нити",
+      "flow": "Сцена, переключатель, изменение силуэта",
+      "risk": "Пересечение скрывает часть линий"
+    }
+  ],
+  "selected": "Лента",
+  "reason": "Общая геометрия сохраняет силуэт на развороте",
+  "sizes": [
+    "390x844",
+    "1280x800"
+  ],
+  "steps": [
+    {
+      "selector": "[data-test=act]",
+      "expect": "Узел",
+      "checks": [
+        {
+          "selector": "[data-test=act]",
+          "pressed": true
+        }
+      ],
+      "motion": {
+        "target": "canvas",
+        "ms": 880
+      }
+    },
+    {
+      "selector": "[data-test=next]",
+      "expect": "Волна",
+      "checks": [
+        {
+          "selector": "[data-test=next]",
+          "pressed": true
+        }
+      ],
+      "motion": {
+        "target": "canvas",
+        "ms": 880
+      }
+    }
+  ]
+}

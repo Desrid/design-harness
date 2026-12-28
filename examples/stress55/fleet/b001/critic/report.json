@@ -1,0 +1,1976 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x720",
+      "image": "A-1280x720.png",
+      "imageHash": "a28d6bf914661596968f8d8029286cdb6804c94de5f216bf887029bf59bc4747",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefd",
+            "percent": 48.8
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 15.9
+          },
+          {
+            "hex": "#dad7cf",
+            "percent": 15.3
+          },
+          {
+            "hex": "#c3d9b8",
+            "percent": 4
+          },
+          {
+            "hex": "#a9d8ee",
+            "percent": 3.8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 54.1,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Onest, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.4,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 51.4358
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          9
+        ],
+        [
+          10,
+          11,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(21, 90, 195)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(21, 90, 195)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            3,
+            1,
+            9,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(237, 240, 241) / rgb(31, 44, 61) / rgb(21, 90, 195)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-1/right-2",
+      "tones": "-/5:neutral/1:7/2:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x720",
+      "image": "B-1280x720.png",
+      "imageHash": "4d0c6b39b558f7ac215dbc2eaeefe7790a67795787b9b274a169c640e3f9724c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111a23",
+            "percent": 20.2
+          },
+          {
+            "hex": "#283543",
+            "percent": 20.2
+          },
+          {
+            "hex": "#1b2633",
+            "percent": 19.7
+          },
+          {
+            "hex": "#303e4d",
+            "percent": 14.8
+          },
+          {
+            "hex": "#3d4b58",
+            "percent": 7.8
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 57.2,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.26,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 53.626
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          9,
+          9
+        ],
+        [
+          7,
+          11,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(101, 232, 201)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 30,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(101, 232, 201)",
+          "ink": "rgb(16, 39, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            9,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(27, 38, 51) / rgb(237, 243, 255) / rgb(101, 232, 201)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/1:7/5:neutral/3:6",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "30px",
+      "letterSpacing": "-0.9px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x720",
+      "image": "C-1280x720.png",
+      "imageHash": "e359cd07b52bfeafaceaeeae2642e123109e70ea4a70335dafbccf43cee9bc93",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef9",
+            "percent": 40.3
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 15.8
+          },
+          {
+            "hex": "#dad7ce",
+            "percent": 15.5
+          },
+          {
+            "hex": "#f4efe6",
+            "percent": 7.3
+          },
+          {
+            "hex": "#a9d8ee",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 55.3,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 51.1144
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          7
+        ],
+        [
+          10,
+          8,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(22, 99, 70)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(22, 99, 70)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            12,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(244, 239, 230) / rgb(53, 47, 37) / rgb(22, 99, 70)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "86533bf1368bf8e8f6e231f35c68cb1938ff66afd9129ab8d5a59fe606df5507",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefd",
+            "percent": 43.8
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 18.6
+          },
+          {
+            "hex": "#dad7cf",
+            "percent": 17.7
+          },
+          {
+            "hex": "#c3d9b8",
+            "percent": 4.6
+          },
+          {
+            "hex": "#a9d8ee",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 60.5,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Onest, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.4,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 58.238
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          9
+        ],
+        [
+          10,
+          11,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(21, 90, 195)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(21, 90, 195)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            3,
+            1,
+            9,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(237, 240, 241) / rgb(31, 44, 61) / rgb(21, 90, 195)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-1/right-2",
+      "tones": "-/5:neutral/1:7/2:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "2ea081d5cc03891d0240ce1540a02d059fc43710ba4770e0e0f77a91c4ad24c8",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#283542",
+            "percent": 23.4
+          },
+          {
+            "hex": "#1b2633",
+            "percent": 18.1
+          },
+          {
+            "hex": "#303e4d",
+            "percent": 17.6
+          },
+          {
+            "hex": "#111a23",
+            "percent": 16.6
+          },
+          {
+            "hex": "#3d4b58",
+            "percent": 8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 63.2,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.26,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 60.3813
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          10
+        ],
+        [
+          8,
+          11,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(101, 232, 201)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 30,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(101, 232, 201)",
+          "ink": "rgb(16, 39, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            10,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(27, 38, 51) / rgb(237, 243, 255) / rgb(101, 232, 201)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/1:7/5:neutral/3:6",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "30px",
+      "letterSpacing": "-0.9px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "bb56f00f9f955745cfa2decf74b6b9314593d9c2f89e33ebaade4fca2135a659",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef9",
+            "percent": 34.6
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 19.6
+          },
+          {
+            "hex": "#dad7cf",
+            "percent": 18.7
+          },
+          {
+            "hex": "#f4efe6",
+            "percent": 5.9
+          },
+          {
+            "hex": "#c3d9b8",
+            "percent": 5
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 64.2,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 60.4567
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          8
+        ],
+        [
+          10,
+          9,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(22, 99, 70)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(22, 99, 70)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            12,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(244, 239, 230) / rgb(53, 47, 37) / rgb(22, 99, 70)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1920x1080",
+      "image": "A-1920x1080.png",
+      "imageHash": "ea3d7691011721c15e2d16c99773fdec0497b3fb36ca8c77c68cd2affb3dd7a4",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffefd",
+            "percent": 38.1
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 21.7
+          },
+          {
+            "hex": "#dad7cf",
+            "percent": 20.4
+          },
+          {
+            "hex": "#c3d9b8",
+            "percent": 5.4
+          },
+          {
+            "hex": "#a9d8ee",
+            "percent": 5.2
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 67.9,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.4,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 65.9195
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          10,
+          10
+        ],
+        [
+          11,
+          11,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(21, 90, 195)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(21, 90, 195)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            2,
+            1,
+            10,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(237, 240, 241) / rgb(31, 44, 61) / rgb(21, 90, 195)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/5:neutral/1:7/2:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1920x1080",
+      "image": "B-1920x1080.png",
+      "imageHash": "173239c8bd8e1cafbebd3037b89dbd481e78b2a74bfc7a57aac733e881da4bbd",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#283542",
+            "percent": 26.7
+          },
+          {
+            "hex": "#303e4d",
+            "percent": 20.3
+          },
+          {
+            "hex": "#111a23",
+            "percent": 14.7
+          },
+          {
+            "hex": "#1b2633",
+            "percent": 14.2
+          },
+          {
+            "hex": "#3c4a57",
+            "percent": 8.3
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 70.2,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.26,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 67.9664
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          10
+        ],
+        [
+          9,
+          11,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(101, 232, 201)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 30,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(101, 232, 201)",
+          "ink": "rgb(16, 39, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            10,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(27, 38, 51) / rgb(237, 243, 255) / rgb(101, 232, 201)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/1:7/5:neutral/3:6",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "30px",
+      "letterSpacing": "-0.9px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1920x1080",
+      "image": "C-1920x1080.png",
+      "imageHash": "de76e8f9b355211af48ffe51c5dd34103c0fb5f7921fdf457b562d55c16adbc2",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffdf9",
+            "percent": 30.7
+          },
+          {
+            "hex": "#e9e6de",
+            "percent": 22.4
+          },
+          {
+            "hex": "#dad7cf",
+            "percent": 21
+          },
+          {
+            "hex": "#a9d8ee",
+            "percent": 5.6
+          },
+          {
+            "hex": "#c3d9b8",
+            "percent": 5.6
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 70.2,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 66.4501
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          8
+        ],
+        [
+          11,
+          10,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(22, 99, 70)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(22, 99, 70)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "map",
+          "box": [
+            0,
+            1,
+            12,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(244, 239, 230) / rgb(53, 47, 37) / rgb(22, 99, 70)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Смена 12",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Остановить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "1×",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Отменить объезд",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "К-08",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "А-12",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "М-41",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "В-06",
+          "height": 34,
+          "disabled": false
+        },
+        {
+          "label": "Все · 5",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Опоздания · 1",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "В-17\n14:42\nСадовая, 42\nМ. Корнеев",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "К-08\n14:34\nРечная, 14\nЛ. Степина",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "А-12\n14:43\nЛесная, 68\nР. Серов",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "М-41\n14:29\nПортовая, 5\nП. Егорова",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "В-06\n14:51\nРынок, 12\nЯ. Волков",
+          "height": 116,
+          "disabled": false
+        },
+        {
+          "label": "Проверить объезд",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

@@ -15,7 +15,7 @@ function inspect(){
  const body=getComputedStyle(document.body)
  const h=heading?.getBoundingClientRect()
  const ink=heading?getComputedStyle(heading):body
- const media=all('canvas,svg,img,video').map(e=>e.getBoundingClientRect())
+ const media=all('canvas,svg,img,video,picture,[role=img]').map(e=>e.getBoundingClientRect())
   .sort((a,b)=>b.width*b.height-a.width*a.height)[0]
  const at=r=>r.left+r.width/2<innerWidth*.4?'left':r.left+r.width/2>innerWidth*.6?'right':'center'
  const layout=h?'title-'+at(h)+(media&&media.width>innerWidth*.16?'/art-'+at(media):''):''
@@ -46,7 +46,17 @@ function inspect(){
  const warm=colors.map(c=>c.match(/^rgb\((\d+), (\d+), (\d+)\)$/)).filter(Boolean).map(m=>m.slice(1).map(Number))
  if(warm.some(([r,g,b])=>r>=220&&g>=200&&r-b>=9&&r-b<60&&r>=g&&g>=b)&&
     warm.some(([r,g,b])=>r>=130&&r<230&&r-g>55&&g>=b&&b<105))signals.push({kind:'earthPalette'})
- return {layout,typePair,palette,treatment:treatment.join('+'),signals,
+ const zone=r=>r?at(r)+'-'+Math.min(2,Math.max(0,Math.floor((r.top+r.height/2)*3/innerHeight))):'-'
+ const zones=h?[zone(h),zone(media&&media.width>innerWidth*.16?media:null),zone(first?.getBoundingClientRect())].join('/'):''
+ const tone=c=>{
+   const m=c.match(/^rgb\((\d+), (\d+), (\d+)\)$/)
+   if(!m)return '-'
+   const [r,g,b]=m.slice(1).map(Number),hi=Math.max(r,g,b),lo=Math.min(r,g,b),d=hi-lo
+   const hue=hi===r?(g-b)/d:hi===g?(b-r)/d+2:(r-g)/d+4
+   return Math.round((lo+hi)/102)+':'+(d<20?'neutral':Math.round(hue*2+12)%12)
+ }
+ const tones=[bg(document.querySelector('main')||document.body),body.backgroundColor,ink.color,first?bg(first):''].map(tone).join('/')
+ return {layout,typePair,palette,treatment:treatment.join('+'),signals,zones,tones,
    overflow:document.documentElement.scrollWidth-innerWidth,scrollY,
    title:heading?.innerText||'',fontSize:ink.fontSize,letterSpacing:ink.letterSpacing,
    controls:controls.map(e=>({label:e.innerText||e.getAttribute('aria-label')||e.value||'',
@@ -64,8 +74,18 @@ async function fonts(session){
 }
 ;(async()=>{
  const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined})
- const report={states:[],errors:[],offline:true}
+ if(request.preflight){
+   try{fs.writeFileSync(path.join(request.output,'report.json'),JSON.stringify(await gateRun(b,request),null,2))}
+   finally{await b.close()}
+   return
+ }
+ if(request.board){
+  try{await renderBoard(b,request)}finally{await b.close()}
+  return
+ }
+ const report={states:[],errors:[],surroundings:[],motion:[],offline:true}
  try{
+  if(request.gate)report.acceptance=await gateRun(b,request)
   for(const size of request.sizes){
    const [width,height]=size.split('x').map(Number)
    const context=await b.newContext({viewport:{width,height},offline:true,locale:'ru-RU',reducedMotion:'reduce'})
@@ -78,7 +98,7 @@ async function fonts(session){
     const session=await context.newCDPSession(p)
     await session.send('DOM.enable')
     await session.send('CSS.enable')
-    await p.goto(pathToFileURL(request.page).href)
+    await openDelivery(p,request)
     let before
     for(const [step,action] of [null,...request.steps].entries()){
      if(action){
@@ -97,9 +117,47 @@ async function fonts(session){
      before=shot
      const state=await p.evaluate(inspect)
      if(state.overflow>0||state.broken)issue('Проверь ширину и изображения '+image)
-     report.states.push({size,step,image,...state,fonts:await fonts(session)})
+     const checks=[]
+     for(const check of action?.checks||[]){
+      const el=p.locator(check.selector)
+      const count=await el.count()
+      const ok=count===1&&await el.isVisible()
+      const actual={hidden:!ok}
+      if(ok)Object.assign(actual,await el.evaluate(e=>({
+       text:e.innerText??e.textContent,value:e.value,focused:document.activeElement===e,
+       pressed:e.hasAttribute('aria-pressed')?e.getAttribute('aria-pressed')==='true':null,
+       disabled:e.matches(':disabled')||e.getAttribute('aria-disabled')==='true'
+      })))
+      const normalize=x=>typeof x==='string'?x.trim().replace(/\s+/g,' '):x
+      const pass=count<=1&&(ok||check.hidden===true)&&Object.keys(check).every(k=>
+       k==='selector'||(k==='text'?normalize(actual.text).includes(normalize(check.text)):actual[k]===check[k]))
+      if(!pass)issue('Шаг '+step+' — проверь '+check.selector)
+      checks.push({check,count,pass,actual:Object.fromEntries(Object.keys(check).filter(k=>k!=='selector').map(k=>[k,actual[k]]))})
+     }
+     if(request.concept)state.visual=await measureScreen(p,shot)
+     if(request.gate){
+       state.inventory=await inventory(p)
+       checkInventory(state.inventory,(rule,code,data)=>{
+         if(!report.acceptance.blockers.some(x=>x.size===size&&x.rule===rule&&x.code===code))
+           report.acceptance.blockers.push({size,image,rule,code,data})
+       },request.gate)
+     }
+     report.states.push({size,step,image,...state,checks,fonts:await fonts(session)})
+     if(!step&&request.subject){
+      const subject=p.locator(request.subject)
+      const box=await subject.count()===1&&await subject.boundingBox()
+      if(!box||!await subject.isVisible()||box.y>=height||box.x>=width||box.y+box.height<=0||box.x+box.width<=0)
+       issue('Главный блок отсутствует в первом кадре или селектор неоднозначен')
+      else{
+       const image=size+'-outside.png'
+       await p.screenshot({path:path.join(request.output,image),mask:[subject],maskColor:'#989c9b',animations:'disabled'})
+       const area=(Math.min(width,box.x+box.width)-Math.max(0,box.x))*(Math.min(height,box.y+box.height)-Math.max(0,box.y))
+       report.surroundings.push({size,image,coverage:Math.round(100*area/width/height),box})
+      }
+     }
     }
    }finally{await context.close()}
+   if(request.steps.some(s=>s.motion))await traceMotion(b,request,size,report)
   }
   fs.writeFileSync(path.join(request.output,'report.json'),JSON.stringify(report,null,2))
  }finally{await b.close()}

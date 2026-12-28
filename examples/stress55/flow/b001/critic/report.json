@@ -1,0 +1,1971 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x720",
+      "image": "A-1280x720.png",
+      "imageHash": "e96dc00a037aced20b419b63bbbf843abe7f1736032b3ce92a96830619d2ab9c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fafbfb",
+            "percent": 93.8
+          },
+          {
+            "hex": "#eef2f3",
+            "percent": 0.9
+          },
+          {
+            "hex": "#e5e7e8",
+            "percent": 0.6
+          },
+          {
+            "hex": "#d6d9db",
+            "percent": 0.6
+          },
+          {
+            "hex": "#14624b",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 45.6,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.3,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.7663
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          9,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(20, 98, 75)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(20, 98, 75)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            1,
+            9,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(244, 246, 247) / rgb(31, 41, 50) / rgb(20, 98, 75)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x720",
+      "image": "B-1280x720.png",
+      "imageHash": "a28379b616c96af2098cb79bf6a298eb21ee22fddf656d9e4c734ffbd49011ff",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101926",
+            "percent": 52.1
+          },
+          {
+            "hex": "#172334",
+            "percent": 37.3
+          },
+          {
+            "hex": "#243040",
+            "percent": 5.1
+          },
+          {
+            "hex": "#91dbfd",
+            "percent": 0.5
+          },
+          {
+            "hex": "#333e4e",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 63.5,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.7,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.7024
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          10
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(145, 219, 253)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(145, 219, 253)",
+          "ink": "rgb(16, 33, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            3,
+            1,
+            9,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "IBM Plex Sans / Onest",
+      "palette": "rgb(16, 25, 38) / rgb(239, 245, 255) / rgb(145, 219, 253)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/right-1/right-0",
+      "tones": "-/1:7/5:neutral/4:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x720",
+      "image": "C-1280x720.png",
+      "imageHash": "b3d066348de6526e4124ff7838c5e54c3f7b7bfbe754ed588cfb0bc0cb22db73",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#efeae1",
+            "percent": 50.5
+          },
+          {
+            "hex": "#fffdfa",
+            "percent": 37
+          },
+          {
+            "hex": "#f3f0ed",
+            "percent": 5.2
+          },
+          {
+            "hex": "#eae6de",
+            "percent": 2.7
+          },
+          {
+            "hex": "#5d4696",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 57.9,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.55,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.7391
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          9,
+          10
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(93, 70, 150)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(93, 70, 150)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            2,
+            9,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(239, 234, 225) / rgb(51, 43, 36) / rgb(93, 70, 150)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/5:neutral/1:neutral/2:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "404f00a02b5944aae0117181bb0586ee880a6b7f38a140fe357759bf1b670304",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9fafb",
+            "percent": 94.5
+          },
+          {
+            "hex": "#d7dbdd",
+            "percent": 1.1
+          },
+          {
+            "hex": "#eef2f3",
+            "percent": 0.7
+          },
+          {
+            "hex": "#ebedf5",
+            "percent": 0.5
+          },
+          {
+            "hex": "#e5e7e8",
+            "percent": 0.4
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 53.4,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.3,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.5954
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          9,
+          8
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(20, 98, 75)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(20, 98, 75)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            1,
+            9,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(244, 246, 247) / rgb(31, 41, 50) / rgb(20, 98, 75)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "22325799aaa7116060fb08a47b012978abe3584355f1c0d6dacd196f65e4e528",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101926",
+            "percent": 59.1
+          },
+          {
+            "hex": "#172334",
+            "percent": 33.3
+          },
+          {
+            "hex": "#243040",
+            "percent": 3.6
+          },
+          {
+            "hex": "#91dbfd",
+            "percent": 0.4
+          },
+          {
+            "hex": "#222c3a",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 68.4,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.7,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.5473
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          10,
+          10
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(145, 219, 253)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(145, 219, 253)",
+          "ink": "rgb(16, 33, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            2,
+            1,
+            10,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "IBM Plex Sans / Onest",
+      "palette": "rgb(16, 25, 38) / rgb(239, 245, 255) / rgb(145, 219, 253)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/right-1/right-0",
+      "tones": "-/1:7/5:neutral/4:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "3c0f8313b7dd64d07915b2296a1cb2681ad3e122a206fdeba32dadb91abed269",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#efeae1",
+            "percent": 57.5
+          },
+          {
+            "hex": "#fffdfa",
+            "percent": 33.2
+          },
+          {
+            "hex": "#f3f0ed",
+            "percent": 3.7
+          },
+          {
+            "hex": "#eae6de",
+            "percent": 2.1
+          },
+          {
+            "hex": "#5d4696",
+            "percent": 0.4
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 63.2,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.55,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.5831
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          9,
+          10
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(93, 70, 150)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(93, 70, 150)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            1,
+            9,
+            10
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(239, 234, 225) / rgb(51, 43, 36) / rgb(93, 70, 150)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/5:neutral/1:neutral/2:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1920x1080",
+      "image": "A-1920x1080.png",
+      "imageHash": "2789218283915b931e943140fbbfbbd6c630c156a793add1e240077e32178d75",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f9fa",
+            "percent": 96.1
+          },
+          {
+            "hex": "#d7dadc",
+            "percent": 0.9
+          },
+          {
+            "hex": "#eef1f3",
+            "percent": 0.5
+          },
+          {
+            "hex": "#e4e5e6",
+            "percent": 0.4
+          },
+          {
+            "hex": "#ebeef5",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 61.6,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.3,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.4578
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          9
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(20, 98, 75)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(20, 98, 75)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            1,
+            10,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(244, 246, 247) / rgb(31, 41, 50) / rgb(20, 98, 75)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/5:neutral/1:neutral/1:5",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1920x1080",
+      "image": "B-1920x1080.png",
+      "imageHash": "8387e0d24cef8be5f3775f6e4be0078e63a0906ed04b98a8bcd00edc6231ebf2",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111926",
+            "percent": 69.2
+          },
+          {
+            "hex": "#172334",
+            "percent": 26
+          },
+          {
+            "hex": "#243040",
+            "percent": 2.2
+          },
+          {
+            "hex": "#91dbfd",
+            "percent": 0.2
+          },
+          {
+            "hex": "#e9edf7",
+            "percent": 0.2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 74.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.7,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.428
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          10,
+          11
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(145, 219, 253)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(145, 219, 253)",
+          "ink": "rgb(16, 33, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            2,
+            1,
+            10,
+            11
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "IBM Plex Sans / Onest",
+      "palette": "rgb(16, 25, 38) / rgb(239, 245, 255) / rgb(145, 219, 253)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/1:7/5:neutral/4:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1920x1080",
+      "image": "C-1920x1080.png",
+      "imageHash": "dd477a58bb9f9a1c3ed074bb2715f5386d2155fb90be2a1531df3174f48337ca",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 26
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#efeae1",
+            "percent": 67.1
+          },
+          {
+            "hex": "#fffdfa",
+            "percent": 26.9
+          },
+          {
+            "hex": "#f3f0ed",
+            "percent": 2.3
+          },
+          {
+            "hex": "#eae6de",
+            "percent": 1.5
+          },
+          {
+            "hex": "#5d4696",
+            "percent": 0.2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 70.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.55,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 0.4271
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          11
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(93, 70, 150)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(93, 70, 150)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "CANVAS",
+          "role": "Связи узлов",
+          "box": [
+            0,
+            1,
+            10,
+            11
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(239, 234, 225) / rgb(51, 43, 36) / rgb(93, 70, 150)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/5:neutral/1:neutral/2:9",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Входящие заявки",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить действие",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Проверить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Форма сайта\nPOST /lead",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Очистка\nПробелы",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Есть почта?\nУсловие",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Сделка CRM\nОшибка поля",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Команда\nОжидание",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уточнить\nЗапрос почты",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Архив\nБез адреса",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Уменьшить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "100 %",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Увеличить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "contact.mail",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "contact.email",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a38a830a508fb5b9bc8f",
+  "hashes": {
+    "direction.json": "47b67bee478363be8803a47e569021ef9d5abd5c7bf80acb8e0f26ff867d178f",
+    "critic/1440x900-0.png": "cf1291fbf676a2fcc9831ce3674c372076b08320ccdbb6bef162729b101eb454",
+    "critic/1440x900-1.png": "7a2817c087c22e04d8b89232de3628faf6f3238800c2bb451f9bfa568d4619c0",
+    "critic/1440x900-2.png": "5e4f3d78c1aeb01b48237066f6b0d7de3e4d53eb14f82cad797e6b6337a885bb",
+    "critic/1440x900-3.png": "cb934354e17964db211dfa7788d1bbde00ecd082a82aae4ae704c3590b255387",
+    "critic/1440x900-4.png": "b5e33790ed60454b696609026592941a04ba26f409b5fb88033be69d2c9fb01e",
+    "critic/1440x900-5.png": "305fcc05af2239442293a673801fa48ce7b49151ca5ecc178a6322d4d72f04be",
+    "critic/1440x900-outside.png": "d7a2dd63b8829bbe3fc927af203913a2a931ab9e427cc61831f5acd1aac2a2f6",
+    "critic/1440x900-spacing.spacing.svg": "efac09ad12e0588343bb838824f46ca82b2c01266aaa7aeecbb7f384fe2727f6",
+    "critic/390x844-0.png": "52b43d2ddc1aafa00904a748c0f6b90f81d994b2c4b41becb760cc0a976cf303",
+    "critic/390x844-1.png": "9b96051524329edf913418e7c1e3ba8dab6fd414ee76fc148f6aedfeb16c3f39",
+    "critic/390x844-2.png": "587c06ecd1d50f1ff503d78c64366e00d3758eaa01cfac924378865a5e1eda1b",
+    "critic/390x844-3.png": "dd65ae396336e4516c2712cf89d039c0a6417c816d4e921e0165515dd9e5336b",
+    "critic/390x844-4.png": "18b7734030a270b2cbaa50aacc2e1ddad941ba0c84a7898a57960b8505d1f9e1",
+    "critic/390x844-5.png": "0db6bb99e761e98e388cfac38e88e00dcd0ad0263df41c373262fab26613d699",
+    "critic/390x844-outside.png": "09e2174e235980ca56b75f92940424549e439fcba131ff33184200a3c4b3c40f",
+    "critic/390x844-spacing.spacing.svg": "f760742534dea3e9fa105fa4f96e3ee9198ddab19303540827f03778529078c4",
+    "critic/brief.json": "b83ce8f458d51e367a44c8fb5c8f54ea5aa12187fc40dac35154e9ec5f46065b",
+    "critic/report.json": "da691ca54fd0f52438f2b7847e9fe9d338e3947adb8e02dccefe4f98edd5dc9d"
+  },
+  "source": "e09122027dcf02953121649e77652ac365fb1e8d31f873426b3f565671b719cd",
+  "change": "Повторная проверка общей сборки. Обновлены набор и переносы, фокус корзины, отмена часа, высота рассказа и группировка элементов."
+}

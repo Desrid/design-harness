@@ -1,0 +1,1504 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "22f335140766bcad17ece94faf0269cae3b3d41ceba98b0604b80a2e96274ec4",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111216",
+            "percent": 35.6
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.8
+          },
+          {
+            "hex": "#271917",
+            "percent": 3.5
+          },
+          {
+            "hex": "#2a2a2d",
+            "percent": 2.1
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 4.9,
+          "art": 43.1,
+          "action": 2
+        },
+        "titleLines": 1,
+        "type": "Literata, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 26.3228
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          4,
+          11,
+          1
+        ],
+        [
+          0,
+          1,
+          12,
+          5
+        ],
+        [
+          0,
+          5,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(189, 255, 87)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 39,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(189, 255, 87)",
+          "ink": "rgb(19, 32, 5)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            0,
+            1,
+            12,
+            5
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 239, 207) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "center-1/center-0/left-1",
+      "tones": "-/0:neutral/5:1/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "39px",
+      "letterSpacing": "-1.56px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 147,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "883a10ae0ad43ad4bcdcee78113b4d6f0827b6ffd2a4249fc67ccfb042560d32",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-Black",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0e151f",
+            "percent": 18.5
+          },
+          {
+            "hex": "#131316",
+            "percent": 11.9
+          },
+          {
+            "hex": "#101f2f",
+            "percent": 10.8
+          },
+          {
+            "hex": "#193149",
+            "percent": 5.8
+          },
+          {
+            "hex": "#271817",
+            "percent": 3.4
+          }
+        ],
+        "areas": {
+          "title": 4.4,
+          "art": 43.1,
+          "action": 2
+        },
+        "titleLines": 1,
+        "type": "Unbounded, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.95,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.8105
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          5,
+          11,
+          1
+        ],
+        [
+          0,
+          2,
+          12,
+          5
+        ],
+        [
+          0,
+          6,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(139, 206, 255)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 35.1,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(139, 206, 255)",
+          "ink": "rgb(7, 19, 38)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            0,
+            2,
+            12,
+            5
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(14, 21, 31) / rgb(255, 255, 255) / rgb(139, 206, 255)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "center-1/center-1/left-1",
+      "tones": "-/0:neutral/5:neutral/4:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "35.1px",
+      "letterSpacing": "-2.106px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "К друзьям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 147,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "9cf0c4930d08e68dd694097a2624974bb053fda7c2d8ed3a410fc5f8e5b19b4a",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1c1820",
+            "percent": 28.1
+          },
+          {
+            "hex": "#28212d",
+            "percent": 12
+          },
+          {
+            "hex": "#131316",
+            "percent": 9.5
+          },
+          {
+            "hex": "#3c3246",
+            "percent": 4.4
+          },
+          {
+            "hex": "#261917",
+            "percent": 3
+          }
+        ],
+        "areas": {
+          "title": 4.5,
+          "art": 33.4,
+          "action": 2
+        },
+        "titleLines": 1,
+        "type": "Oswald, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 19.7363
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          3,
+          10,
+          1
+        ],
+        [
+          0,
+          2,
+          11,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 195, 141)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 38,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 195, 141)",
+          "ink": "rgb(35, 20, 37)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            0,
+            2,
+            11,
+            4
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(28, 24, 32) / rgb(255, 255, 255) / rgb(255, 195, 141)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "center-0/center-0/left-1",
+      "tones": "-/1:neutral/5:neutral/4:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "38px",
+      "letterSpacing": "0.76px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\nУстановлена",
+          "height": 149,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\nУстановлена",
+          "height": 149,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\nУстановлена",
+          "height": 149,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\nУстановлена",
+          "height": 149,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "7cd7cf7987ca0f51b0268805669fd1ffb0cf72a456ed0f9d9e8a8ba2d37bbe65",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111215",
+            "percent": 30.8
+          },
+          {
+            "hex": "#171a20",
+            "percent": 21.4
+          },
+          {
+            "hex": "#271816",
+            "percent": 3.9
+          },
+          {
+            "hex": "#0d0e11",
+            "percent": 3.3
+          },
+          {
+            "hex": "#0a0b0c",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 6.4,
+          "art": 41.1,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 27.3456
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          4,
+          9,
+          1
+        ],
+        [
+          2,
+          1,
+          10,
+          6
+        ],
+        [
+          3,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(189, 255, 87)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 66.24,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(189, 255, 87)",
+          "ink": "rgb(19, 32, 5)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            2,
+            1,
+            10,
+            6
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 239, 207) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-1/left-1",
+      "tones": "-/0:neutral/5:1/3:3",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "66.24px",
+      "letterSpacing": "-2.6496px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Red Shift",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Low Tide",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Runebound",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Night Train",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Sunfall",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Overgrowth",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Signal Void",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Iron Wake",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Terrarium",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Skyward",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Crag",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Все друзья",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Twin Summits",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "34 из 48",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "cfb666f58dbb5f7db794c4f04641e15c7b80776b01fd7ba2940a8850d57e0078",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-Black",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0e151e",
+            "percent": 14.5
+          },
+          {
+            "hex": "#151314",
+            "percent": 13.3
+          },
+          {
+            "hex": "#101f2f",
+            "percent": 7.6
+          },
+          {
+            "hex": "#193149",
+            "percent": 6
+          },
+          {
+            "hex": "#0d0e11",
+            "percent": 4.8
+          }
+        ],
+        "areas": {
+          "title": 9.9,
+          "art": 55,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.95,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 36.0783
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          3,
+          11,
+          1
+        ],
+        [
+          0,
+          2,
+          12,
+          7
+        ],
+        [
+          1,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(139, 206, 255)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 86.4,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(139, 206, 255)",
+          "ink": "rgb(7, 19, 38)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            0,
+            2,
+            12,
+            7
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(14, 21, 31) / rgb(255, 255, 255) / rgb(139, 206, 255)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "center-0/center-1/left-1",
+      "tones": "-/0:neutral/5:neutral/4:7",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "86.4px",
+      "letterSpacing": "-5.184px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "К друзьям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 229,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 229,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 229,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 229,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "648bc4e205fbfd18493329d9f62aad8e20879f78bf31109d5980f2c937a92534",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1c1820",
+            "percent": 42.7
+          },
+          {
+            "hex": "#28212d",
+            "percent": 8.1
+          },
+          {
+            "hex": "#151415",
+            "percent": 4.9
+          },
+          {
+            "hex": "#271816",
+            "percent": 1.9
+          },
+          {
+            "hex": "#080908",
+            "percent": 1.6
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 19.6,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 14.8432
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          7,
+          4,
+          5,
+          1
+        ],
+        [
+          7,
+          1,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 195, 141)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 52,
+        "body": 14,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 195, 141)",
+          "ink": "rgb(35, 20, 37)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Предмет",
+          "box": [
+            7,
+            1,
+            5,
+            6
+          ]
+        }
+      ],
+      "layout": "title-right/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(28, 24, 32) / rgb(255, 255, 255) / rgb(255, 195, 141)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "right-1/right-1/right-1",
+      "tones": "-/1:neutral/5:neutral/4:1",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "52px",
+      "letterSpacing": "1.04px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Red Shift\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Low Tide\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Runebound\nВ очереди",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Night Train\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Sunfall\nУстановлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Overgrowth\nВ очереди",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Signal Void\nНе установлена",
+          "height": 192,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все друзья",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Twin Summits",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Apex Drive",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Emberline",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "34 из 48",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "treatment",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "treatment",
+        "geometry"
+      ]
+    }
+  ],
+  "errors": []
+}

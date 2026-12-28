@@ -1,0 +1,28 @@
+{
+  "id": "59b36df19f47aa102991",
+  "hashes": {
+    "direction.json": "7f8f90837c311d3fc06803799ddd98a1e9ac9b3c21027462816b9cb6b6710e65",
+    "critic/1440x900-0.png": "eaed901ec04c54092ddbaad7b60465e93b2295952e93ceb07855aca70dc7d3cb",
+    "critic/1440x900-1.png": "83580c1edeb37c4bd2492927a2b1f25b4b01b6532d55f62192657af615253137",
+    "critic/1440x900-2.png": "d6d88d54a66adc88a1b8bd5019fc17cbfe5649b609ad2c0e3abb561dad05cc43",
+    "critic/1440x900-3.png": "60cb359a4d7988a652f9846baa61af5cf67a61341d4d9d14eabe49a03220c8e4",
+    "critic/1440x900-4.png": "50fcc01838b5759c450997f0b4c71d110e53bf36e418cbdff443e0c264eaf644",
+    "critic/1440x900-5.png": "2d1df7456e9ae0df93efe8bb8766bbd84635d4b8a7e74a9632e6a5de359ffc3d",
+    "critic/1440x900-6.png": "b67f461122002b142df59e29e49284c8427f177848b2384031153e15d488b1b7",
+    "critic/1440x900-outside.png": "5b293e75452fb2cf3004a58e42f7d96150f7136df7da154b87c55c58e941039d",
+    "critic/1440x900-spacing.spacing.svg": "708d9294e6b338e573438f5befe2e310df537fe801169b1f67efbd33082fb813",
+    "critic/390x844-0.png": "f74abd39a2da92b683947e3a48ff8c5aeddf66301dfe9c33d89fdb46909bc33e",
+    "critic/390x844-1.png": "ccd4d40db3cc4bb89ee0f0cccc49b230d36369bf7288f9a7ff2332d833bea25b",
+    "critic/390x844-2.png": "fef8fda9aa887990d93472fc3b6f87af8b3bcb9dfeea9f948dc30608e5e261c2",
+    "critic/390x844-3.png": "127dd9a87d35c5a88f0b881738c35e18ad5b3ae56b50cf80ebb095c99b07079b",
+    "critic/390x844-4.png": "84dacd51887125d000a2d6dcb582c9d6a132f34e61a7d51e75291035dda4ccd4",
+    "critic/390x844-5.png": "67b54a14b11505ed01f9a10c531d7fb9bda2364a79191a93dfa9bb2d37482c71",
+    "critic/390x844-6.png": "56e28a80c2aca8a13436abf301f3e9d97e09a380ea677881f4eca20055bd7df0",
+    "critic/390x844-outside.png": "f0fdbc8fdd8b96c2173e48f4a524bfc8836f54861c5233c2a62b422669dc527f",
+    "critic/390x844-spacing.spacing.svg": "8276f2311a95f2ef06aa868ff056985843df2ff324e86b52868233289581d867",
+    "critic/brief.json": "bf82a0068a753c3650c41a8d39af605d870daf46d7f3d0a3de2090ee9f9e467a",
+    "critic/report.json": "7e47e0f9c14f654f86757411a5364b3fbcdbb0d6fc8971471e9540b5766d2a11"
+  },
+  "source": "e09122027dcf02953121649e77652ac365fb1e8d31f873426b3f565671b719cd",
+  "change": "Повторная проверка общей сборки. Обновлены набор и переносы, фокус корзины, отмена часа, высота рассказа и группировка элементов."
+}

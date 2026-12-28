@@ -1,0 +1,3963 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(239, 233, 221)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-1",
+      "tones": "-/5:neutral/1:neutral/5:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 48,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 55.9
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 20
+          },
+          {
+            "hex": "#d93815",
+            "percent": 6.3
+          },
+          {
+            "hex": "#cec8bd",
+            "percent": 5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 10.7,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/right-0",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Записаться",
+          "height": 48,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 54.5
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 21.3
+          },
+          {
+            "hex": "#d93815",
+            "percent": 6.2
+          },
+          {
+            "hex": "#cec8bd",
+            "percent": 5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 10.7,
+          "action": 0.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#booking",
+            "text": "13 июня"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Выберите свободный час"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-0/right-0",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Записаться за 1 600 ₽",
+          "height": 48,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 54.7
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 20
+          },
+          {
+            "hex": "#d93815",
+            "percent": 12.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#d8fd72",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 10.7,
+          "action": 0.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#booking",
+            "text": "Корт 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Корт 2 · 12:00 – 13:00"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-0/right-0",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Записаться за 1 600 ₽",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Подтвердить",
+          "height": 48,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#696968",
+            "percent": 40.7
+          },
+          {
+            "hex": "#fcf7ed",
+            "percent": 32
+          },
+          {
+            "hex": "#5c1d12",
+            "percent": 11.2
+          },
+          {
+            "hex": "#d93815",
+            "percent": 4.1
+          },
+          {
+            "hex": "#0f1317",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 10.7,
+          "action": 0.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book",
+          "#close",
+          "#confirm"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#recap",
+            "text": "12:00"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Корт 2 · 12:00 – 13:00"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(217, 56, 21)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-0/right-0/center-1",
+      "tones": "-/5:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Вы записаны",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Отменить запись",
+          "height": 48,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 78.2
+          },
+          {
+            "hex": "#d93815",
+            "percent": 10.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#d8fd72",
+            "percent": 1.1
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 2.4,
+          "art": 10.7,
+          "action": 5
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cancel"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#confirmed",
+            "text": "Вы записаны"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Вы записаны"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/right-0/right-0",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Записаться",
+          "height": 48,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 54.3
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 20
+          },
+          {
+            "hex": "#d93815",
+            "percent": 7.6
+          },
+          {
+            "hex": "#cec8bd",
+            "percent": 5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 10.7,
+          "action": 0.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#notice",
+            "text": "Запись отменена"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Запись отменена"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(239, 233, 221)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-1/right-0/left-1",
+      "tones": "-/5:neutral/1:neutral/5:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 57
+          },
+          {
+            "hex": "#d93815",
+            "percent": 20.6
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 8.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-1/right-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 56.4
+          },
+          {
+            "hex": "#d93815",
+            "percent": 20.5
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 8.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#booking",
+            "text": "13 июня"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Выберите свободный час"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-1/right-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "Записаться за 1 600 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 56
+          },
+          {
+            "hex": "#d93815",
+            "percent": 22.1
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 8.4
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#booking",
+            "text": "Корт 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Корт 2 · 12:00 – 13:00"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-1/right-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "Записаться за 1 600 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Подтвердить",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#696968",
+            "percent": 53.7
+          },
+          {
+            "hex": "#5c1d13",
+            "percent": 20.3
+          },
+          {
+            "hex": "#fcf7ed",
+            "percent": 12.2
+          },
+          {
+            "hex": "#0f1317",
+            "percent": 4.5
+          },
+          {
+            "hex": "#596617",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book",
+          "#close",
+          "#confirm"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#recap",
+            "text": "12:00"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "13 июня · Корт 2 · 12:00 – 13:00"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-center/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(217, 56, 21)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-1/right-0/left-2",
+      "tones": "-/5:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Вы записаны",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Отменить запись",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 66.2
+          },
+          {
+            "hex": "#d93815",
+            "percent": 21.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.5
+          },
+          {
+            "hex": "#b6c903",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 5.3,
+          "art": 31.7,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cancel"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#confirmed",
+            "text": "Вы записаны"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Вы записаны"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-1/right-0/right-1",
+      "tones": "-/5:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 56.4
+          },
+          {
+            "hex": "#d93815",
+            "percent": 20.6
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 8.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#rules",
+          "#day0",
+          "#day1",
+          "#day2",
+          "#slot00",
+          "#slot01",
+          "#slot02",
+          "#slot03",
+          "#slot04",
+          "#slot05",
+          "#slot06",
+          "#slot07",
+          "#slot10",
+          "#slot11",
+          "#slot12",
+          "#slot13",
+          "#slot14",
+          "#slot15",
+          "#slot16",
+          "#slot17",
+          "#slot20",
+          "#slot21",
+          "#slot22",
+          "#slot23",
+          "#slot24",
+          "#slot25",
+          "#slot26",
+          "#slot27",
+          "#book"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#notice",
+            "text": "Запись отменена"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Запись отменена"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 11,
+      "box": {
+        "x": 0,
+        "y": 46,
+        "width": 375,
+        "height": 93.59375
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 32,
+      "box": {
+        "x": 0,
+        "y": 46,
+        "width": 1425,
+        "height": 288
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#day1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 28, 22) rgb(34, 28, 22) rgba(0, 0, 0, 0)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 28, 22)",
+                "3px none rgb(34, 28, 22)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(217, 56, 21)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 28, 22)",
+                "3px none rgb(34, 28, 22)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#rules",
+            "#day0",
+            "#day1",
+            "#day2",
+            "#slot00",
+            "#slot01",
+            "#slot02",
+            "#slot03",
+            "#slot04",
+            "#slot05",
+            "#slot06",
+            "#slot07",
+            "#slot10",
+            "#slot11",
+            "#slot12",
+            "#slot13",
+            "#slot14",
+            "#slot15",
+            "#slot16",
+            "#slot17",
+            "#slot20",
+            "#slot21",
+            "#slot22",
+            "#slot23",
+            "#slot24",
+            "#slot25",
+            "#slot26",
+            "#slot27",
+            "#book"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "setka",
+              "axis": "y",
+              "inner": {
+                "boxPx": 0,
+                "inkPx": 6,
+                "line": [
+                  68,
+                  279,
+                  68,
+                  285
+                ]
+              },
+              "outer": {
+                "boxPx": 10,
+                "inkPx": 28,
+                "line": [
+                  69,
+                  299,
+                  69,
+                  327
+                ]
+              },
+              "deltaPx": 22
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 25,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 52,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#rules",
+            "#day0",
+            "#day1",
+            "#day2",
+            "#slot00",
+            "#slot01",
+            "#slot02",
+            "#slot03",
+            "#slot04",
+            "#slot05",
+            "#slot06",
+            "#slot07",
+            "#slot10",
+            "#slot11",
+            "#slot12",
+            "#slot13",
+            "#slot14",
+            "#slot15",
+            "#slot16",
+            "#slot17",
+            "#slot20",
+            "#slot21",
+            "#slot22",
+            "#slot23",
+            "#slot24",
+            "#slot25",
+            "#slot26",
+            "#slot27",
+            "#book"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#day1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 28, 22) rgb(34, 28, 22) rgba(0, 0, 0, 0)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 28, 22)",
+                "3px none rgb(34, 28, 22)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(217, 56, 21)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 28, 22)",
+                "3px none rgb(34, 28, 22)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#rules",
+            "#day0",
+            "#day1",
+            "#day2",
+            "#slot00",
+            "#slot01",
+            "#slot02",
+            "#slot03",
+            "#slot04",
+            "#slot05",
+            "#slot06",
+            "#slot07",
+            "#slot10",
+            "#slot11",
+            "#slot12",
+            "#slot13",
+            "#slot14",
+            "#slot15",
+            "#slot16",
+            "#slot17",
+            "#slot20",
+            "#slot21",
+            "#slot22",
+            "#slot23",
+            "#slot24",
+            "#slot25",
+            "#slot26",
+            "#slot27",
+            "#book"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "setka",
+              "axis": "y",
+              "inner": {
+                "boxPx": 0,
+                "inkPx": 7,
+                "line": [
+                  116,
+                  529,
+                  116,
+                  536
+                ]
+              },
+              "outer": {
+                "boxPx": 23.81,
+                "inkPx": 31,
+                "line": [
+                  118,
+                  550,
+                  118,
+                  581
+                ]
+              },
+              "deltaPx": 24
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 22,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 48,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#rules",
+            "#day0",
+            "#day1",
+            "#day2",
+            "#slot00",
+            "#slot01",
+            "#slot02",
+            "#slot03",
+            "#slot04",
+            "#slot05",
+            "#slot06",
+            "#slot07",
+            "#slot10",
+            "#slot11",
+            "#slot12",
+            "#slot13",
+            "#slot14",
+            "#slot15",
+            "#slot16",
+            "#slot17",
+            "#slot20",
+            "#slot21",
+            "#slot22",
+            "#slot23",
+            "#slot24",
+            "#slot25",
+            "#slot26",
+            "#slot27",
+            "#book"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 29,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 56,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open3",
+        "#viewB"
+      ],
+      "controls": [
+        "#day1"
+      ],
+      "spacing": {
+        "background": "#fcf7ed",
+        "groups": [
+          {
+            "name": "setka",
+            "axis": "y",
+            "inner": [
+              ".court:first-child strong",
+              ".court:first-child small"
+            ],
+            "outer": [
+              ".court:first-child small",
+              "#slot00"
+            ],
+            "maxWidth": 740
+          },
+          {
+            "name": "setka",
+            "axis": "y",
+            "inner": [
+              ".court:first-child strong",
+              ".court:first-child small"
+            ],
+            "outer": [
+              ".court:first-child small",
+              ".court:nth-child(2) strong"
+            ],
+            "minWidth": 741
+          }
+        ]
+      },
+      "layers": {
+        "anchors": [
+          "h1",
+          "#day0"
+        ],
+        "cases": [
+          {
+            "name": "detail",
+            "open": "#rules",
+            "layer": "#modal",
+            "close": "#close"
+          }
+        ],
+        "settleMs": 350,
+        "tolerance": 0.5
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

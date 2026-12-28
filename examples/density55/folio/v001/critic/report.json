@@ -1,0 +1,4039 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-0/right-1",
+      "tones": "-/4:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 26.8
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 18.4
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 14.7
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 14.6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 24.5,
+          "action": 0
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-2/-/center-1",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 392,
+      "title": "Оглавление",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 57.2
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 14.3
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 10.1
+          },
+          {
+            "hex": "#24221c",
+            "percent": 7.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 0,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": [
+            {
+              "element": "button",
+              "x": 255.15625,
+              "y": 8.3125,
+              "width": 101.09375,
+              "height": 36
+            }
+          ]
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Не хватает"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не хватает места · Дворы (07–08)"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(158, 51, 26) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-1/left-0/center-2",
+      "tones": "-/4:neutral/2:0/1:neutral",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Не помещается",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 26.2
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 15.1
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 14.7
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 14.6
+          },
+          {
+            "hex": "#24221c",
+            "percent": 7.2
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 24.5,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "Дворы"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Дворы"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(158, 51, 26) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-1/left-0/center-2",
+      "tones": "-/4:neutral/2:0/1:neutral",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Не помещается",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 26.2
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.8
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 15
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 14.7
+          },
+          {
+            "hex": "#24221c",
+            "percent": 6
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 24.5,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#size",
+            "text": "Доля 40%"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Доля 40% · иллюстрация"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-2/left-0/center-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Оглавление",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.3
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.8
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 15
+          },
+          {
+            "hex": "#24221c",
+            "percent": 7.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 24.5,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#state",
+            "text": "Все полосы готовы"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Все полосы готовы"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-2/left-0/right-1",
+      "tones": "-/4:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Оглавление",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": true
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": true
+        },
+        {
+          "label": "К правке",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.1
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.8
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 10
+          },
+          {
+            "hex": "#e6e5dd",
+            "percent": 5.5
+          },
+          {
+            "hex": "#24221c",
+            "percent": 4.8
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 24.5,
+          "action": 1.1
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#edit"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Выпуск подготовлен"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выпуск подготовлен · 16 полос"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-2/left-0/center-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Оглавление",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.2
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.8
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 15.1
+          },
+          {
+            "hex": "#211f19",
+            "percent": 4.4
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 0.1,
+          "art": 24.5,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Можно редактировать"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Можно редактировать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 7,
+      "image": "390x844-7.png",
+      "layout": "title-center/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(158, 51, 26) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "center-1/left-0/center-2",
+      "tones": "-/4:neutral/2:0/1:neutral",
+      "overflow": -15,
+      "scrollY": 94,
+      "title": "Не помещается",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 26.2
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 14.7
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 14.6
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 13.8
+          },
+          {
+            "hex": "#24221c",
+            "percent": 7.2
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 24.5,
+          "action": 4.8
+        },
+        "titleLines": 1,
+        "type": "Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#state",
+            "text": "Не помещается"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не помещается"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 36.3
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 36.2
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Не хватает"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не хватает места · Дворы (07–08)"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 36.3
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "Дворы"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Дворы"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+8",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 36.3
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21.1
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 17
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#size",
+            "text": "Доля 40%"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Доля 40% · иллюстрация"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.2
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21.1
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 17.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#191713",
+            "percent": 2.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#state",
+            "text": "Все полосы готовы"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Все полосы готовы"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/4:neutral/1:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Дворы\n07–08",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": true
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": true
+        },
+        {
+          "label": "К правке",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.1
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 20.1
+          },
+          {
+            "hex": "#fefbee",
+            "percent": 17.6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#e9e6dd",
+            "percent": 3.1
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1.6
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#edit"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Выпуск подготовлен"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выпуск подготовлен · 16 полос"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 40.1
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 21.1
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 17.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#191713",
+            "percent": 2.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Можно редактировать"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Можно редактировать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 18
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 7,
+      "image": "1440x900-7.png",
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 2
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Текст крупно · 44",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 36.3
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 20.7
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#f8e9df",
+            "percent": 4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#page0",
+          "#page1",
+          "#page2",
+          "#page3",
+          "#page4",
+          "#page5",
+          "#page6",
+          "#page7",
+          "#zoom",
+          "#target",
+          "#pic40",
+          "#pic50",
+          "#pic60",
+          "#font10",
+          "#font12",
+          "#font14",
+          "#reset",
+          "#proof"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 8
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#state",
+            "text": "Не помещается"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не помещается"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 24,
+      "box": {
+        "x": 18.75,
+        "y": 149.796875,
+        "width": 337.5,
+        "height": 238.515625
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 25,
+      "box": {
+        "x": 359.65625,
+        "y": 262.515625,
+        "width": 677.1875,
+        "height": 478.5625
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#target",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(158, 51, 26)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(158, 51, 26)",
+                "3px none rgb(158, 51, 26)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(158, 51, 26)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(158, 51, 26)",
+                "3px none rgb(158, 51, 26)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#pic40",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(36, 34, 28)",
+                "rgb(222, 221, 214)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#font10",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(36, 34, 28)",
+                "rgb(222, 221, 214)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#proof",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#page1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(207, 207, 199) rgb(36, 34, 28) rgb(36, 34, 28)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(207, 207, 199) rgb(36, 34, 28) rgb(36, 34, 28)",
+                "rgb(229, 224, 212)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#page0",
+            "#page1",
+            "#page2",
+            "#page3",
+            "#page4",
+            "#page5",
+            "#page6",
+            "#page7",
+            "#zoom",
+            "#target",
+            "#pic40",
+            "#pic50",
+            "#pic60",
+            "#font10",
+            "#font12",
+            "#font14",
+            "#reset",
+            "#proof"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 8
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "folio",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 13,
+                "line": [
+                  91,
+                  485,
+                  91,
+                  498
+                ]
+              },
+              "outer": {
+                "boxPx": 12,
+                "inkPx": 27,
+                "line": [
+                  87,
+                  513,
+                  87,
+                  540
+                ]
+              },
+              "deltaPx": 14
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#page0",
+            "#page1",
+            "#page2",
+            "#page3",
+            "#page4",
+            "#page5",
+            "#page6",
+            "#page7",
+            "#zoom",
+            "#target",
+            "#pic40",
+            "#pic50",
+            "#pic60",
+            "#font10",
+            "#font12",
+            "#font14",
+            "#reset",
+            "#proof"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 8
+          }
+        },
+        "gutter": 0
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#target",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(158, 51, 26)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(158, 51, 26)",
+                "3px none rgb(158, 51, 26)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(158, 51, 26)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(158, 51, 26)",
+                "3px none rgb(158, 51, 26)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#pic40",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(36, 34, 28)",
+                "rgb(222, 221, 214)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#font10",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(36, 34, 28)",
+                "rgb(222, 221, 214)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#proof",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 247, 242)",
+                "rgb(36, 34, 28)",
+                "rgb(248, 247, 242)",
+                "3px none rgb(248, 247, 242)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#page1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(207, 207, 199) rgb(36, 34, 28) rgb(36, 34, 28)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(207, 207, 199) rgb(36, 34, 28) rgb(36, 34, 28)",
+                "rgb(229, 224, 212)",
+                "rgb(36, 34, 28)",
+                "3px none rgb(36, 34, 28)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#page0",
+            "#page1",
+            "#page2",
+            "#page3",
+            "#page4",
+            "#page5",
+            "#page6",
+            "#page7",
+            "#zoom",
+            "#target",
+            "#pic40",
+            "#pic50",
+            "#pic60",
+            "#font10",
+            "#font12",
+            "#font14",
+            "#reset",
+            "#proof"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 8
+          }
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "folio",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 13,
+                "line": [
+                  1184,
+                  168,
+                  1184,
+                  181
+                ]
+              },
+              "outer": {
+                "boxPx": 18,
+                "inkPx": 32,
+                "line": [
+                  1180,
+                  196,
+                  1180,
+                  228
+                ]
+              },
+              "deltaPx": 19
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#page0",
+            "#page1",
+            "#page2",
+            "#page3",
+            "#page4",
+            "#page5",
+            "#page6",
+            "#page7",
+            "#zoom",
+            "#target",
+            "#pic40",
+            "#pic50",
+            "#pic60",
+            "#font10",
+            "#font12",
+            "#font14",
+            "#reset",
+            "#proof"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 8
+          }
+        },
+        "gutter": 0
+      }
+    ],
+    "blockers": [
+      {
+        "size": "390x844",
+        "image": "390x844-1.png",
+        "rule": "controls",
+        "code": "covered-control",
+        "data": [
+          {
+            "element": "button",
+            "x": 255.15625,
+            "y": 8.3125,
+            "width": 101.09375,
+            "height": 36
+          }
+        ]
+      }
+    ],
+    "config": {
+      "entry": [
+        "#open1"
+      ],
+      "controls": [
+        "#target",
+        "#pic40",
+        "#font10",
+        "#proof",
+        "#page1"
+      ],
+      "spacing": {
+        "background": "#f8e9df",
+        "groups": [
+          {
+            "name": "folio",
+            "axis": "y",
+            "inner": [
+              "#state",
+              "#count"
+            ],
+            "outer": [
+              "#count",
+              "#target"
+            ]
+          }
+        ]
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

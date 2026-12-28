@@ -1,0 +1,1218 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "c4d7eb79f697369fefa21b099973cc9dd1c46738a2bd5f5432a096d427f06eed",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 45.9
+          },
+          {
+            "hex": "#dddcd5",
+            "percent": 18
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 14.7
+          },
+          {
+            "hex": "#24221c",
+            "percent": 4.2
+          },
+          {
+            "hex": "#191713",
+            "percent": 2.4
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 24.5,
+          "action": 1.1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 26.89
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          10,
+          3
+        ],
+        [
+          1,
+          12,
+          10,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 34, 28)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 34, 28)",
+          "ink": "rgb(248, 247, 242)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            1,
+            2,
+            10,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-0/center-2",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "88eca93a830ca68ed68ea081aa271f55d5272660d26b49c5b5b611b9b6ee354c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#323232",
+            "percent": 48.7
+          },
+          {
+            "hex": "#fefbef",
+            "percent": 16.5
+          },
+          {
+            "hex": "#202020",
+            "percent": 14.2
+          },
+          {
+            "hex": "#201f1d",
+            "percent": 3.4
+          },
+          {
+            "hex": "#20201f",
+            "percent": 3.1
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 24.5,
+          "action": 0
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [],
+        "artDelta": 23.7936
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          10,
+          3
+        ],
+        null
+      ],
+      "nested": 0,
+      "swatches": [],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": null
+      },
+      "colors": [],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            1,
+            4,
+            10,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(32, 32, 32) / rgb(251, 248, 239) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/1:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "827fe64fc8b8ca3b6dabcfe6e83ec7194f24fcf12e30394fefb7c60c83c15a32",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f5f7ff",
+            "percent": 48.3
+          },
+          {
+            "hex": "#c9d1e5",
+            "percent": 14.1
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 13.5
+          },
+          {
+            "hex": "#152979",
+            "percent": 7.5
+          },
+          {
+            "hex": "#191713",
+            "percent": 2.4
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 22.8,
+          "action": 4.7
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 12.08,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 23.6864
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          9,
+          10,
+          3
+        ],
+        [
+          1,
+          7,
+          10,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(21, 41, 121)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(21, 41, 121)",
+          "ink": "rgb(245, 247, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            1,
+            9,
+            10,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(201, 209, 229) / rgb(21, 41, 121) / rgb(21, 41, 121)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-2/center-1",
+      "tones": "-/4:7/1:8/1:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "f91b7c67c226da57dda06dcfcf45f1327dfaae453d48aaa3fa61423eaa93bccc",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f8f7f2",
+            "percent": 42.6
+          },
+          {
+            "hex": "#deddd6",
+            "percent": 25.2
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 15.5
+          },
+          {
+            "hex": "#191713",
+            "percent": 2.8
+          },
+          {
+            "hex": "#24221c",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 25,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.82,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 26.2752
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          6,
+          6
+        ],
+        [
+          9,
+          8,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 34, 28)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 34, 28)",
+          "ink": "rgb(248, 247, 242)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            3,
+            3,
+            6,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(222, 221, 214) / rgb(36, 34, 28) / rgb(36, 34, 28)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/4:neutral/1:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 77,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "7e81d1e5e2533f42c0a59f7f4309d968fa51ea8c42c648c64acd89be25e7e1ef",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#323232",
+            "percent": 43.2
+          },
+          {
+            "hex": "#fefbef",
+            "percent": 20.6
+          },
+          {
+            "hex": "#202020",
+            "percent": 18.4
+          },
+          {
+            "hex": "#191713",
+            "percent": 3.3
+          },
+          {
+            "hex": "#201e1c",
+            "percent": 3.2
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 29.9,
+          "action": 1.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 12.07,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 28.564
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          9,
+          10,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(251, 248, 239)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(251, 248, 239)",
+          "ink": "rgb(50, 50, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            1,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(32, 32, 32) / rgb(251, 248, 239) / rgb(251, 248, 239)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-2",
+      "tones": "-/1:neutral/5:neutral/5:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "08b55fede9eeb737f5ee105c7af12a8c78ead1abccf4336d69cf3203940c9778",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 28
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f5f7ff",
+            "percent": 42.3
+          },
+          {
+            "hex": "#c9d1e5",
+            "percent": 18.8
+          },
+          {
+            "hex": "#fffcef",
+            "percent": 18.7
+          },
+          {
+            "hex": "#191713",
+            "percent": 3.1
+          },
+          {
+            "hex": "#152979",
+            "percent": 2.4
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 30.2,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 12.08,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 31.9019
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          5,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          8,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(21, 41, 121)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(21, 41, 121)",
+          "ink": "rgb(245, 247, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Две печатные полосы",
+          "box": [
+            5,
+            2,
+            6,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(201, 209, 229) / rgb(21, 41, 121) / rgb(21, 41, 121)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 3
+        },
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/center-1/left-1",
+      "tones": "-/4:7/1:8/1:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Выпуск 07",
+      "fontSize": "24px",
+      "letterSpacing": "-0.96px",
+      "controls": [
+        {
+          "label": "Свет и тень\n01–02",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Порог\n03–04",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Балконы\n05–06",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Дворы\n07–08\n+16",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Переходы\n09–10",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Окна\n11–12",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Набережная\n13–14",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "После дождя\n15–16",
+          "height": 84,
+          "disabled": false
+        },
+        {
+          "label": "Дворы · 07–08",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "40%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "50%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "60%",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14 пт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сбросить",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Подготовить выпуск",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

@@ -1,0 +1,3604 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47.3
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          },
+          {
+            "hex": "#1f1b16",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47.2
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#a52b0f",
+            "percent": 8.5
+          },
+          {
+            "hex": "#221e18",
+            "percent": 6.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#focus",
+            "text": "Стол 12"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Стол 12"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47.4
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          },
+          {
+            "hex": "#1f1b16",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Осталось 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Осталось 2 из 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47.3
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#221e18",
+            "percent": 6.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Осталось 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Осталось 1 из 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nК выдаче",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47.2
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#221e18",
+            "percent": 6.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Заказ готов"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Заказ готов"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n7",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Ближайшая подача · 19:32\nСтол 8",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nВыдано",
+          "height": 57,
+          "disabled": true
+        },
+        {
+          "label": "Холодный\nТартар\nВыдано",
+          "height": 57,
+          "disabled": true
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nВыдано",
+          "height": 57,
+          "disabled": true
+        },
+        {
+          "label": "Вернуть №48",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 54.4
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 8.6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          },
+          {
+            "hex": "#221e18",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#undo"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Выдан"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выдан · стол 12"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nК выдаче",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 228,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nСнять",
+          "height": 57,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 47
+          },
+          {
+            "hex": "#deded9",
+            "percent": 23.3
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.3
+          },
+          {
+            "hex": "#1f1b16",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 17.5,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Снова на раздаче"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Снова на раздаче · №48"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#deded9",
+            "percent": 41.3
+          },
+          {
+            "hex": "#fffef6",
+            "percent": 40.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#e8e7e0",
+            "percent": 4.5
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 44.8
+          },
+          {
+            "hex": "#deded9",
+            "percent": 41.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#a52b0f",
+            "percent": 2.7
+          },
+          {
+            "hex": "#221e18",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#focus",
+            "text": "Стол 12"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Стол 12"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 44.9
+          },
+          {
+            "hex": "#deded9",
+            "percent": 41.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          },
+          {
+            "hex": "#1f1b16",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Осталось 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Осталось 2 из 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 44.8
+          },
+          {
+            "hex": "#deded9",
+            "percent": 41.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          },
+          {
+            "hex": "#221e18",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Осталось 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Осталось 1 из 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nК выдаче",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 44.8
+          },
+          {
+            "hex": "#deded9",
+            "percent": 41.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          },
+          {
+            "hex": "#221e18",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Заказ готов"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Заказ готов"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n7",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Ближайшая подача · 19:32\nСтол 8",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nВыдано",
+          "height": 75,
+          "disabled": true
+        },
+        {
+          "label": "Холодный\nТартар\nВыдано",
+          "height": 75,
+          "disabled": true
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nВыдано",
+          "height": 75,
+          "disabled": true
+        },
+        {
+          "label": "Вернуть №48",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#deded9",
+            "percent": 45.9
+          },
+          {
+            "hex": "#fffef6",
+            "percent": 42.4
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.7
+          },
+          {
+            "hex": "#221e18",
+            "percent": 0.8
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#undo"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Выдан"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Выдан · стол 12"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nК выдаче",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nОсталось · 3",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nОсталось · 1",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nОсталось · 2",
+          "height": 264,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nСнять",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 44.8
+          },
+          {
+            "hex": "#deded9",
+            "percent": 41.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          },
+          {
+            "hex": "#1f1b16",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 40.9,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#team-1",
+          "#team0",
+          "#team1",
+          "#team2",
+          "#ticket0",
+          "#ticket1",
+          "#ticket2",
+          "#ticket3",
+          "#ticket4",
+          "#ticket5",
+          "#ticket6",
+          "#ticket7",
+          "#urgent",
+          "#dish0",
+          "#dish1",
+          "#dish2",
+          "#serve"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#msg",
+            "text": "Снова на раздаче"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Снова на раздаче · №48"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 17,
+      "box": {
+        "x": 12,
+        "y": 679.96875,
+        "width": 351,
+        "height": 942
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 41,
+      "box": {
+        "x": 42.75,
+        "y": 220.46875,
+        "width": 967.234375,
+        "height": 548
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#urgent",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(181, 47, 16)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(181, 47, 16)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#serve",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#dish0",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(200, 198, 184) rgb(34, 30, 24) rgb(34, 30, 24)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(200, 198, 184) rgb(34, 30, 24) rgb(34, 30, 24)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#team2",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(241, 237, 224)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#ticket1",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "rgba(35, 24, 0, 0.05) 0px 6px 8px 0px",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "rgba(35, 24, 0, 0.05) 0px 6px 8px 0px",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#team-1",
+            "#team0",
+            "#team1",
+            "#team2",
+            "#ticket0",
+            "#ticket1",
+            "#ticket2",
+            "#ticket3",
+            "#ticket4",
+            "#ticket5",
+            "#ticket6",
+            "#ticket7",
+            "#urgent",
+            "#dish0",
+            "#dish1",
+            "#dish2",
+            "#serve"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "pass",
+              "axis": "y",
+              "inner": {
+                "boxPx": 7.39,
+                "inkPx": 14,
+                "line": [
+                  108,
+                  284,
+                  108,
+                  298
+                ]
+              },
+              "outer": {
+                "boxPx": 28,
+                "inkPx": 35,
+                "line": [
+                  66,
+                  315,
+                  66,
+                  350
+                ]
+              },
+              "deltaPx": 21
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#team-1",
+            "#team0",
+            "#team1",
+            "#team2",
+            "#ticket0",
+            "#ticket1",
+            "#ticket2",
+            "#ticket3",
+            "#ticket4",
+            "#ticket5",
+            "#ticket6",
+            "#ticket7",
+            "#urgent",
+            "#dish0",
+            "#dish1",
+            "#dish2",
+            "#serve"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#urgent",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(181, 47, 16)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(181, 47, 16)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#serve",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#dish0",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(200, 198, 184) rgb(34, 30, 24) rgb(34, 30, 24)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(200, 198, 184) rgb(34, 30, 24) rgb(34, 30, 24)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#team2",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(241, 237, 224)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 254, 246)",
+                "rgb(52, 46, 38)",
+                "rgb(255, 254, 246)",
+                "3px none rgb(255, 254, 246)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#ticket1",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "rgba(35, 24, 0, 0.05) 0px 6px 8px 0px",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 30, 24)",
+                "rgb(255, 254, 246)",
+                "rgb(34, 30, 24)",
+                "3px none rgb(34, 30, 24)",
+                "rgba(35, 24, 0, 0.05) 0px 6px 8px 0px",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#team-1",
+            "#team0",
+            "#team1",
+            "#team2",
+            "#ticket0",
+            "#ticket1",
+            "#ticket2",
+            "#ticket3",
+            "#ticket4",
+            "#ticket5",
+            "#ticket6",
+            "#ticket7",
+            "#urgent",
+            "#dish0",
+            "#dish1",
+            "#dish2",
+            "#serve"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "pass",
+              "axis": "y",
+              "inner": {
+                "boxPx": 7.39,
+                "inkPx": 16,
+                "line": [
+                  1136,
+                  263,
+                  1136,
+                  279
+                ]
+              },
+              "outer": {
+                "boxPx": 44,
+                "inkPx": 52,
+                "line": [
+                  1094,
+                  299,
+                  1094,
+                  351
+                ]
+              },
+              "deltaPx": 36
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#team-1",
+            "#team0",
+            "#team1",
+            "#team2",
+            "#ticket0",
+            "#ticket1",
+            "#ticket2",
+            "#ticket3",
+            "#ticket4",
+            "#ticket5",
+            "#ticket6",
+            "#ticket7",
+            "#urgent",
+            "#dish0",
+            "#dish1",
+            "#dish2",
+            "#serve"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open2"
+      ],
+      "controls": [
+        "#urgent",
+        "#serve",
+        "#dish0",
+        "#team2",
+        "#ticket1"
+      ],
+      "spacing": {
+        "background": "#b52f10",
+        "groups": [
+          {
+            "name": "pass",
+            "axis": "y",
+            "inner": [
+              "#due",
+              "#first"
+            ],
+            "outer": [
+              "#first",
+              "#focus"
+            ]
+          }
+        ]
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

@@ -1,0 +1,1296 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "ee2f9a1ff1463cb76b3253118f3dd4cdc85157f9cd99150563a0e7b844537e40",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 49
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 12.2
+          },
+          {
+            "hex": "#261b14",
+            "percent": 6.9
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 6.9
+          },
+          {
+            "hex": "#fec868",
+            "percent": 4.7
+          }
+        ],
+        "areas": {
+          "title": 2.6,
+          "art": 24.6,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 24.6081
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          4,
+          4,
+          7,
+          1
+        ],
+        [
+          0,
+          1,
+          12,
+          3
+        ],
+        [
+          0,
+          10,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Птица на пакете",
+          "box": [
+            0,
+            1,
+            12,
+            3
+          ]
+        }
+      ],
+      "layout": "title-right/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "right-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "БразилияМожиана",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Бразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Кения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "e5aff3857786bb556698ed912e5ee1a240da9100d96932454b9e7a5b22c93841",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 61.3
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 14.2
+          },
+          {
+            "hex": "#261b14",
+            "percent": 7
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 4.5
+          },
+          {
+            "hex": "#ece6db",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 2.2,
+          "art": 25.5,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 24.4258
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          5,
+          6,
+          1
+        ],
+        [
+          0,
+          1,
+          11,
+          3
+        ],
+        [
+          0,
+          9,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Пакеты",
+          "box": [
+            0,
+            1,
+            11,
+            3
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "БразилияМожиана",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 244,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 244,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 244,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "de36a4d0ec06ae1dee9dd0badc12927c6e8e1462c1787eb6db60f3617c2c2987",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 64.2
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 12.2
+          },
+          {
+            "hex": "#251b13",
+            "percent": 7.4
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 3.8
+          },
+          {
+            "hex": "#fed386",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 2.9,
+          "art": 11.2,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 8.8975
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          1,
+          9,
+          0
+        ],
+        [
+          3,
+          2,
+          6,
+          3
+        ],
+        [
+          0,
+          10,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 34,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Птица на пакете",
+          "box": [
+            3,
+            2,
+            6,
+            3
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "БразилияМожиана",
+      "fontSize": "34px",
+      "letterSpacing": "-2.04px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Бразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "Кения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 121,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "6a0d0a5082c1adf27fb911fcb0e4385f0c05af4eb1f0ecddc3578470c082a079",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 47.5
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 8.2
+          },
+          {
+            "hex": "#fec767",
+            "percent": 7
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 5.5
+          },
+          {
+            "hex": "#fecd75",
+            "percent": 5
+          }
+        ],
+        "areas": {
+          "title": 6.4,
+          "art": 39.4,
+          "action": 3.2
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 39.3674
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          6,
+          3,
+          6,
+          2
+        ],
+        [
+          0,
+          1,
+          5,
+          11
+        ],
+        [
+          6,
+          9,
+          6,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 80.64,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Птица на пакете",
+          "box": [
+            0,
+            1,
+            5,
+            11
+          ]
+        }
+      ],
+      "layout": "title-right/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "right-1/left-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Бразилия\nМожиана",
+      "fontSize": "80.64px",
+      "letterSpacing": "-4.8384px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Бразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 129,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 129,
+          "disabled": false
+        },
+        {
+          "label": "Кения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 129,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "7ebef76ec5035594a3b9887cb3eba1fcd75ae392f5a635995e0091333ea20318",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 50.3
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 19.7
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 9.1
+          },
+          {
+            "hex": "#251a13",
+            "percent": 2.6
+          },
+          {
+            "hex": "#431539",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 5.6,
+          "art": 45.3,
+          "action": 1.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 44.6258
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          8,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          10,
+          6
+        ],
+        [
+          9,
+          8,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 80.64,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Пакеты",
+          "box": [
+            1,
+            1,
+            10,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-0/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Бразилия\nМожиана",
+      "fontSize": "80.64px",
+      "letterSpacing": "-4.8384px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 469,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 469,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 469,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "7e5449e2154bce6b12933db13a6c0527be1f47dc7bcc383eb93d37d76955e755",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 58.5
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 8.6
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 5.2
+          },
+          {
+            "hex": "#fec868",
+            "percent": 4.3
+          },
+          {
+            "hex": "#251a13",
+            "percent": 4.3
+          }
+        ],
+        "areas": {
+          "title": 5.6,
+          "art": 30.1,
+          "action": 2.9
+        },
+        "titleLines": 2,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 23.6938
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          3,
+          5,
+          2
+        ],
+        [
+          6,
+          2,
+          6,
+          8
+        ],
+        [
+          0,
+          8,
+          5,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(38, 27, 20)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 74.88,
+        "body": 16,
+        "action": 19
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(38, 27, 20)",
+          "ink": "rgb(255, 250, 240)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Птица на пакете",
+          "box": [
+            6,
+            2,
+            6,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-1/left-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Бразилия\nМожиана",
+      "fontSize": "74.88px",
+      "letterSpacing": "-4.4928px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Бразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "Кения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Изгиб — полёт по траектории</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#17161c;background:#f6f5f0;font:16px Arial,sans-serif}
+main{height:100svh;min-height:520px;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header,footer,nav,h1{display:flex;align-items:center}
+header,footer{margin:0 4vw;justify-content:space-between}
+header{padding:30px 0;border-bottom:1px solid #bcbcb9}
+h1{margin:0;gap:12px;font-size:44px;line-height:1;font-weight:500;letter-spacing:-.07em}
+header p{font-size:16px;margin:0;text-align:right;line-height:1.15;letter-spacing:-.02em}
+canvas{display:block;width:100%;height:100%;min-height:0}
+footer{padding:26px 0 32px;border-top:1px solid #bcbcb9}
+footer span{font-size:22px;letter-spacing:-.045em}
+nav{gap:10px}
+button{color:#1b1b20;background:#fff;border:2px solid #403d49;font:20px Arial;letter-spacing:-.035em;padding:14px 36px;border-radius:56px;cursor:pointer}
+button:hover{border-color:#3425d8;color:#3425d8}
+button[aria-pressed=true]{color:white;background:#211e28;border-color:#211e28}
+button:focus-visible{outline:3px solid #3425d8;outline-offset:4px}
+@media(max-width:640px){
+header,footer{margin:0 20px}
+header{padding:24px 0}
+h1{font-size:34px;gap:8px}
+header p{font-size:14px}
+footer{flex-direction:column;align-items:stretch;gap:16px;padding:18px 0 26px}
+footer span{font-size:18px}
+button{flex:1;padding:14px 10px;font-size:18px}
+}
+</style>
+<main>
+<header>
+<h1><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#3825d5" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M3 19C3-7 29-1 16 16S29 39 29 13"/></svg>Изгиб</h1>
+<p>Онлайн-выставка<br>кинетического искусства</p>
+</header>
+<canvas role="img" aria-label="Волна из упругих линий"></canvas>
+<footer><span>Серия 03</span>
+<nav aria-label="Форма"><button data-test="next" aria-pressed="true">Волна</button><button data-test="act" aria-pressed="false">Узел</button></nav>
+</footer>
+</main>
+<script>
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),buttons=document.querySelectorAll('button'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const {sin,cos,PI}=Math,tau=2*PI;
+let W,H,phase=0,frame,clock=0,px=0,py=0,x=0,y=0;
+function resize(){
+const dpr=Math.min(devicePixelRatio||1,2);
+W=cv.clientWidth;H=cv.clientHeight;
+cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+ctx.setTransform(dpr,0,0,dpr,0,0);
+paint();
+}
+function tone(t){
+return 'hsl('+(231+36*t)+' 76% '+(39+17*t)+'%)';
+}
+
+// Feed the open wave into a trefoil, measured along the three-dimensional curve.
+const clamp=u=>Math.max(0,Math.min(1,u))
+const smooth=u=>(u=clamp(u),u*u*(3-2*u))
+const ramp=(a,b,u)=>smooth((u-a)/(b-a))
+const lerp=(a,b,u)=>a+(b-a)*u
+const steps=360, duration=3250
+const path=[],arc=[0]
+for(let j=0;j<=steps;j++){
+ const t=tau*j/steps
+ const p={t,a:sin(t)+2*sin(2*t),b:cos(t)-2*cos(2*t),z:-sin(3*t),
+          da:cos(t)+4*cos(2*t),db:-sin(t)+4*sin(2*t),dz:-3*cos(3*t)}
+ const q=path[j-1]
+ if(q)arc.push(arc[j-1]+Math.hypot(p.a-q.a,p.b-q.b,p.z-q.z))
+ path.push(p)
+}
+for(let j=0;j<steps;j++)arc[j]/=arc[steps]
+arc[steps]=1
+function indexAt(s){
+ let lo=0,hi=steps
+ while(hi-lo>1){let j=(lo+hi)>>1;if(arc[j]<s)lo=j;else hi=j}
+ return lo+(s-arc[lo])/(arc[hi]-arc[lo])
+}
+// Ease at the ends, keep the middle of the flight at cruising speed.
+function cruise(t,k){
+ t=clamp(t)
+ if(t<k)return (t*t*t/(k*k))*(1-t/(2*k))/(1-k)
+ if(t>1-k)return 1-cruise(1-t,k)
+ return (t-k/2)/(1-k)
+}
+let progress=0,goal=0,flight=null
+function paint(){
+ const tall=W<H,wide=tall?H:W,high=tall?W:H
+ const R=high/7.6,n=tall?22:34
+ const join=.233,enter=ramp(0,join,progress)
+ // Carry the inlet across the frame into the first loop. The head and
+ // the open wave still share their endpoint when drawing starts.
+ const drift=(.39*wide-.10*high)*(1-ramp(.025,.448,progress))
+ const feed=cruise((progress-join)/(1-join),.185)
+ const pull=cruise((feed-.34)/.66,.25)
+ const fly=ramp(0,.40,progress)*(1-ramp(.66,1,progress))
+ const tip=indexAt(feed),turn=.45+.22*sin(phase*.52)+
+     (tall?PI/2*(1-ramp(.34,1,progress)):0)+fly*.28*sin(feed*tau-.65)
+ const cs=cos(turn),sn=sin(turn)
+ const yaw=.32*fly*cos(PI*feed),pitch=-.21*fly*sin(tau*feed)
+ const cy=cos(yaw),sy=sin(yaw),cp=cos(pitch),sp=sin(pitch)
+ const zoom=1+.145*fly
+ const cx=W/2-R*fly*(.36*sin(tau*feed)+.18*sin(2*tau*feed))
+ const cY=H/2-R*fly*(.32*cos(tau*feed)-.23)
+ const knot=[]
+ for(const {a,b,z,t,da,db,dz} of path){
+  const u=cs*a-sn*b,v=sn*a+cs*b,du=cs*da-sn*db,dv=sn*da+cs*db
+  const side=u*cy+z*sy,back=z*cy-u*sy,vertical=v*cp-back*sp,depth=back*cp+v*sp
+  const dx=du*cy+dz*sy,dy=dv*cp-(dz*cy-du*sy)*sp
+  const scale=R*zoom/(1-.065*fly*depth)
+  const half=scale*(.46+.14*cos(3*t+phase))/Math.hypot(dx,dy)
+  knot.push({x:cx+scale*side+x*.6*sin(t),y:cY+scale*vertical+y*.55*cos(t),
+             nx:-dy*half,ny:dx*half,dx,dy})
+ }
+ // Frame the projected volume with a small breathing margin.
+ let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity
+ for(const p of knot){
+  minX=Math.min(minX,p.x-Math.abs(p.nx));maxX=Math.max(maxX,p.x+Math.abs(p.nx))
+  minY=Math.min(minY,p.y-Math.abs(p.ny));maxY=Math.max(maxY,p.y+Math.abs(p.ny))
+ }
+ // Soft bounds keep camera velocity continuous near the edge of the frame.
+ const softMin=(a,b,k)=>Math.min(a,b)-Math.max(0,k-Math.abs(a-b))**2/(4*k)
+ const safe=softMin(1,softMin((W-.074*high)/(maxX-minX),(H-.074*high)/(maxY-minY),.04),.048)
+ const move=(a,b,w)=>{
+  const left=.037*high-a*safe,right=w-.037*high-b*safe,mid=(left+right)/2
+  const gap=Math.max(0,(right-left)/2),k=.046*high
+  const available=gap<k?gap*gap*(2*k-gap)/(k*k):gap
+  const want=w/2*(1-safe)-mid
+  return mid+Math.sign(want)*softMin(Math.abs(want),available,Math.min(k,available)||1e-8)
+ }
+ const offsetX=move(minX,maxX,W)+(tall?0:drift),offsetY=move(minY,maxY,H)+(tall?drift:0)
+ for(const p of knot){p.x=p.x*safe+offsetX;p.y=p.y*safe+offsetY;p.nx*=safe;p.ny*=safe}
+ const root=knot[0],rootLen=Math.hypot(root.dx,root.dy)
+ const tx=root.dx/rootLen,ty=root.dy/rootLen
+ const colors=Array.from({length:n},(_,i)=>tone(i/(n-1)))
+ ctx.clearRect(0,0,W,H)
+ ctx.lineJoin=ctx.lineCap='round'
+ ctx.lineWidth=tall?1.12:1.32
+ // The tail moves along an open path. Its final part shares the tangent and
+ // cross-section of the first knot segment, so no join travels across the screen.
+ if(pull<1){
+  const samples=216
+  const inlet=[]
+  for(let j=0;j<=samples;j++){
+   const u=lerp(pull,1,j/samples),a=u*tau*1.14-.42+sin(phase*.6)*.2
+   const q=1-u,d=tall?root.y:root.x
+   const baseX=tall?W/2:0,baseY=tall?0:H/2
+   const firstX=tall?baseX:d*.34,firstY=tall?d*.34:baseY
+   const gx=baseX*q*q*q+3*firstX*q*q*u+3*(root.x-tx*d*.32)*q*u*u+root.x*u*u*u
+   const gy=baseY*q*q*q+3*firstY*q*q*u+3*(root.y-ty*d*.32)*q*u*u+root.y*u*u*u
+   const hold=1-ramp(.14,.96,u)
+   const angle=a-ramp(0,.36,progress)*1.1-feed*4.25
+   inlet.push({a:angle,reach:.24+.05*cos(angle*2+phase),sway:.14*sin(angle*1.44+.35*phase),force:sin(PI*u),w:wide*u,
+     gx,gy,hold,envelope:1-ramp(.2,.94,u)})
+  }
+  for(let i=0;i<n;i++){
+   const v=2*i/(n-1)-1,q=tall?-v:v,shift=.88*q+.18*cos(phase+q*2)
+   ctx.beginPath()
+   for(const p of inlet){
+    const h=high*(p.reach*sin(p.a+shift)+q*p.sway+.024*sin(p.a*2.7+v+phase))
+    const ox=x*p.force*(tall?1:.28),oy=y*p.force*(tall?.26:1)
+    const wx=tall?h+W/2:p.w,wy=tall?p.w:h+H/2
+    const fall=1-p.hold
+    const gx=p.gx+v*root.nx*fall+(tall?h*p.envelope*.76:0)
+    const gy=p.gy+v*root.ny*fall+(tall?0:h*p.envelope*.76)
+    ctx.lineTo(lerp(wx,gx,enter)+ox*(1-enter*fall),lerp(wy,gy,enter)+oy*(1-enter*fall))
+   }
+   ctx.strokeStyle=tall&&enter<1?tone(lerp(1-i/(n-1),i/(n-1),enter)):colors[i];ctx.stroke()
+  }
+ }
+ if(feed<=0)return
+ function edge(i,v){
+  let j=Math.floor(i),b=knot[Math.min(j+1,steps)],a=knot[j]
+  ctx.lineTo(lerp(a.x+v*a.nx,b.x+v*b.nx,i-j),lerp(a.y+v*a.ny,b.y+v*b.ny,i-j))
+ }
+ // Back arcs first. The moving edge uses a fractional segment rather than
+ // snapping to the nearest vertex. The overpassing ribbon hides the lower arc.
+ for(const section of [0,2,4,1,3,5]){
+  const lo=section*steps/6,hi=Math.min(tip,(section+1)*steps/6)
+  if(hi<=lo)continue
+  function strand(v){
+   for(let j=lo;j<hi;j++){
+    const p=knot[j];ctx.lineTo(p.x+v*p.nx,p.y+v*p.ny)
+   }
+   edge(hi,v)
+  }
+  ctx.beginPath();strand(-1);edge(hi,1)
+  for(let j=Math.ceil(hi)-1;j>=lo;j--){
+   const p=knot[j];ctx.lineTo(p.x+p.nx,p.y+p.ny)
+  }
+  ctx.closePath();ctx.fillStyle='#f6f5f0';ctx.fill()
+  for(let i=0;i<n;i++){
+   ctx.beginPath();strand(2*i/(n-1)-1)
+   ctx.strokeStyle=colors[i];ctx.stroke()
+  }
+ }
+}
+// On a reversal keep the current velocity and gently change its sign.
+function advance(t){
+ if(!flight)return
+ const dir=goal?1:-1,elapsed=Math.max(0,t-flight.time)
+ const u=clamp(elapsed/flight.blend)
+ const extra=flight.blend*u*(1-u*u*(1-u*.5))
+ const travel=dir*elapsed+(flight.from-dir)*extra
+ flight.speed=lerp(flight.from,dir,smooth(u))
+ progress=clamp(flight.start+travel/duration)
+ if(progress===goal && flight.speed*dir>0)flight=null
+}
+function animate(now){
+ const dt=Math.max(0,Math.min(50,now-clock))
+ if(flight)flight.time+=Math.max(0,now-Math.max(clock,flight.time)-dt)
+ clock=now
+ advance(now)
+ phase+=dt*.00062
+ const gain=1-Math.exp(-dt/105)
+ x+=(px-x)*gain;y+=(py-y)*gain
+ paint()
+ frame=requestAnimationFrame(animate)
+}
+function start(){
+ cancelAnimationFrame(frame)
+ clock=performance.now()
+ if(reduce.matches){progress=goal;flight=null;phase=px=py=x=y=0}
+ resize()
+ if(!reduce.matches&&!document.hidden)frame=requestAnimationFrame(animate)
+}
+cv.onpointermove=e=>{
+ if(reduce.matches)return
+ px=(e.offsetX/W-.5)*Math.min(110,W*.21)
+ py=(e.offsetY/H-.5)*Math.min(120,H*.23)
+}
+cv.onpointerleave=()=>{px=py=0}
+buttons.forEach((b,i)=>b.onclick=()=>{
+ if(goal===i)return
+ goal=i
+ buttons.forEach(t=>t.setAttribute('aria-pressed',t===b))
+ cv.setAttribute('aria-label',b.textContent+' из упругих линий')
+ if(reduce.matches){progress=goal;flight=null;paint();return}
+ const from=flight?flight.speed:(goal?1:-1)
+ flight={time:performance.now(),start:progress,from,speed:from,blend:180}
+})
+reduce.addEventListener('change',start)
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){cancelAnimationFrame(frame);return}
+ if(flight)flight.time+=performance.now()-clock
+ start()
+})
+onresize=resize;start()
+</script></html>

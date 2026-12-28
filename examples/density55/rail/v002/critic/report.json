@@ -1,0 +1,3889 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-0/-/center-2",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 39.7
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 27.4
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 14.7
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 3.2,
+          "art": 42.9,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-2/-/center-1",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 176,
+      "title": "Опоздание №812",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 47
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 16.6
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 14
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 42.9,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#detail",
+            "text": "Опоздание"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17\nОпоздание №812\n\nИз-за смены локомотива №812 займёт путь 3 до 08:50 вместо 08:30. Для №126 нужно 300 м.\n\nКуда перенести №126?\n1\n2\n3\n4\n5\n6\nПеренести №126"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 85
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-2/-/center-1",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 207,
+      "title": "Опоздание №812",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 46.9
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 16.6
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 14
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 42.9,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Путь 2 занят"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Путь 2 занят · №453 до 08:54"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 85
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-2/-/center-1",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 207,
+      "title": "Опоздание №812",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 46.9
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 16
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 14
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 42.9,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Новый путь 4"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Новый путь 4 · свободно"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 85
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(20, 104, 84)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-1/-/center-1",
+      "tones": "-/5:neutral/1:7/1:6",
+      "overflow": -15,
+      "scrollY": 207,
+      "title": "Опоздание №812",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Путь 4 · согласовано\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        },
+        {
+          "label": "Отменить перенос",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 50.4
+          },
+          {
+            "hex": "#146854",
+            "percent": 13.3
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 13.1
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 7.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 40.6,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.69,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b6",
+          "#b5",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#undo",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Перенесён на путь 4"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенесён на путь 4 · 08:38 – 09:17"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 85
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-center",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "center-2/-/center-1",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 207,
+      "title": "Опоздание №812",
+      "fontSize": "20px",
+      "letterSpacing": "-0.4px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 28,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 134,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 47
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 16.6
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 14
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.4
+          }
+        ],
+        "areas": {
+          "title": 2.3,
+          "art": 42.9,
+          "action": 14.1
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\", sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Восстановлен путь 3"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Восстановлен путь 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 85
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 48.7
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 31.2
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 5.6
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 5.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.9,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 58
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 49.7
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 27.7
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#a22a10",
+            "percent": 3.8
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.9,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#detail",
+            "text": "Опоздание"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17\nОпоздание №812\n\nИз-за смены локомотива №812 займёт путь 3 до 08:50 вместо 08:30. Для №126 нужно 300 м.\n\nКуда перенести №126?\n1\n2\n3\n4\n5\n6\nПеренести №126"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 84
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 49
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 29.7
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 4.6
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.9,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Путь 2 занят"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Путь 2 занят · №453 до 08:54"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 84
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 49
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 29.7
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 4.6
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.9,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Новый путь 4"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Новый путь 4 · свободно"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 84
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(20, 104, 84)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/1:6",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Путь 4 · согласовано\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "Отменить перенос",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "126\nРжев\n08:38 – 09:17\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "218\nКиров\n08:59 – 09:49\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "212\nВыборг\n09:00 – 09:46\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "174\nПсков\n09:18 – 10:00\nПуть 2",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 49
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 27.8
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#146854",
+            "percent": 3.9
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 30.6,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.69,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b6",
+          "#b5",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#undo",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Перенесён на путь 4"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Перенесён на путь 4 · 08:38 – 09:17"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 84
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left",
+      "typePair": "Onest / IBM Plex Sans",
+      "palette": "rgb(237, 241, 244) / rgb(17, 34, 57) / rgb(178, 46, 18)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 6
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Северный вокзал",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "101",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "212",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "453",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "174",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "812",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "126",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "325",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "706",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "854",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "446",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "103",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "340",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "218",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Конфликт · путь 3\n№126 · Ржев\n08:38 – 09:17",
+          "height": 146,
+          "disabled": false
+        },
+        {
+          "label": "1",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "3",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "4",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "5",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "6",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Перенести №126",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "Сортировать по путям",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "101\nКлин\n08:00 – 08:28\nПуть 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "706\nМосква\n08:00 – 08:32\nПуть 4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "446\nРязань\n08:00 – 08:36\nПуть 5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "812\nТверь\n08:04 – 08:50\nПуть 3",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "340\nОрёл\n08:09 – 08:47\nПуть 6",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "453\nВологда\n08:14 – 08:54\nПуть 2",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 49
+          },
+          {
+            "hex": "#edf1f4",
+            "percent": 29.9
+          },
+          {
+            "hex": "#d5e6ff",
+            "percent": 6.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.7
+          },
+          {
+            "hex": "#b22e12",
+            "percent": 4.6
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 31.9,
+          "action": 4.1
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.38,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#again",
+          "#taskinfo",
+          "#pick",
+          "#b0",
+          "#b1",
+          "#b2",
+          "#b3",
+          "#b4",
+          "#b5",
+          "#b6",
+          "#b7",
+          "#b8",
+          "#b9",
+          "#b10",
+          "#b11",
+          "#b12",
+          "#find",
+          "#p1",
+          "#p2",
+          "#p3",
+          "#p4",
+          "#p5",
+          "#p6",
+          "#apply",
+          "#order",
+          "#r0",
+          "#r7",
+          "#r9",
+          "#r4",
+          "#r11",
+          "#r2",
+          "#r5",
+          "#r12",
+          "#r1",
+          "#r3",
+          "#r10",
+          "#r8",
+          "#r6"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#note",
+            "text": "Восстановлен путь 3"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Восстановлен путь 3"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ],
+        "p": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 84
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 43,
+      "box": {
+        "x": 14,
+        "y": 209.828125,
+        "width": 347,
+        "height": 406.796875
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 32,
+      "box": {
+        "x": 57,
+        "y": 202.875,
+        "width": 923.921875,
+        "height": 447.59375
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#find",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#b5",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(237, 241, 244)",
+                "rgb(17, 34, 57)",
+                "rgb(237, 241, 244)",
+                "3px none rgb(237, 241, 244)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#order",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 34, 57)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(17, 34, 57)",
+                "3px none rgb(17, 34, 57)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 34, 57)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(17, 34, 57)",
+                "3px none rgb(17, 34, 57)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#b0",
+            "#b1",
+            "#b2",
+            "#b3",
+            "#b4",
+            "#b5",
+            "#b6",
+            "#b7",
+            "#b8",
+            "#b9",
+            "#b10",
+            "#b11",
+            "#b12",
+            "#find",
+            "#order",
+            "#r0",
+            "#r7",
+            "#r9",
+            "#r4",
+            "#r11",
+            "#r2",
+            "#r5",
+            "#r12",
+            "#r1",
+            "#r3",
+            "#r10",
+            "#r8",
+            "#r6"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleCompetingActions": 6
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "rail",
+              "axis": "y",
+              "inner": {
+                "boxPx": 4,
+                "inkPx": 16,
+                "line": [
+                  98,
+                  667,
+                  98,
+                  683
+                ]
+              },
+              "outer": {
+                "boxPx": 14,
+                "inkPx": 28,
+                "line": [
+                  113,
+                  703,
+                  113,
+                  731
+                ]
+              },
+              "deltaPx": 12
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#b0",
+            "#b1",
+            "#b2",
+            "#b3",
+            "#b4",
+            "#b5",
+            "#b6",
+            "#b7",
+            "#b8",
+            "#b9",
+            "#b10",
+            "#b11",
+            "#b12",
+            "#find",
+            "#order",
+            "#r0",
+            "#r7",
+            "#r9",
+            "#r4",
+            "#r11",
+            "#r2",
+            "#r5",
+            "#r12",
+            "#r1",
+            "#r3",
+            "#r10",
+            "#r8",
+            "#r6"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleCompetingActions": 6
+          }
+        },
+        "gutter": 0
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#find",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#b5",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgb(178, 46, 18)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(237, 241, 244)",
+                "rgb(17, 34, 57)",
+                "rgb(237, 241, 244)",
+                "3px none rgb(237, 241, 244)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#order",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 34, 57)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(17, 34, 57)",
+                "3px none rgb(17, 34, 57)",
+                "none",
+                "underline"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 34, 57)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(17, 34, 57)",
+                "3px none rgb(17, 34, 57)",
+                "none",
+                "underline"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#b0",
+            "#b1",
+            "#b2",
+            "#b3",
+            "#b4",
+            "#b5",
+            "#b6",
+            "#b7",
+            "#b8",
+            "#b9",
+            "#b10",
+            "#b11",
+            "#b12",
+            "#find",
+            "#order",
+            "#r0",
+            "#r7",
+            "#r9",
+            "#r4",
+            "#r11",
+            "#r2",
+            "#r5",
+            "#r12",
+            "#r1",
+            "#r3",
+            "#r10",
+            "#r8",
+            "#r6"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleCompetingActions": 6
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "rail",
+              "axis": "y",
+              "inner": {
+                "boxPx": 4,
+                "inkPx": 16,
+                "line": [
+                  1093,
+                  243,
+                  1093,
+                  259
+                ]
+              },
+              "outer": {
+                "boxPx": 18,
+                "inkPx": 33,
+                "line": [
+                  1108,
+                  279,
+                  1108,
+                  312
+                ]
+              },
+              "deltaPx": 17
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#again",
+            "#taskinfo",
+            "#pick",
+            "#b0",
+            "#b1",
+            "#b2",
+            "#b3",
+            "#b4",
+            "#b5",
+            "#b6",
+            "#b7",
+            "#b8",
+            "#b9",
+            "#b10",
+            "#b11",
+            "#b12",
+            "#find",
+            "#order",
+            "#r0",
+            "#r7",
+            "#r9",
+            "#r4",
+            "#r11",
+            "#r2",
+            "#r5",
+            "#r12",
+            "#r1",
+            "#r3",
+            "#r10",
+            "#r8",
+            "#r6"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleCompetingActions": 6
+          }
+        },
+        "gutter": 0
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open0"
+      ],
+      "controls": [
+        "#find",
+        "#b5",
+        "#order"
+      ],
+      "spacing": {
+        "background": "#b22e12",
+        "groups": [
+          {
+            "name": "rail",
+            "axis": "y",
+            "inner": [
+              "#status",
+              "#route"
+            ],
+            "outer": [
+              "#route",
+              "#period"
+            ]
+          }
+        ]
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

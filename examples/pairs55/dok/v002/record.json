@@ -1,0 +1,24 @@
+{
+  "id": "051b4ad2c72cd80d8977",
+  "hashes": {
+    "direction.json": "fdcdd4493619e0beb33a7d74a1ed9191d802c4f82f22cc04905dd974e97f11e1",
+    "critic/1440x900-0.png": "1236b1f8a9a7bc877ec860ba826237bfb92c2c58c2e4382ca82c9b52fc720baf",
+    "critic/1440x900-1.png": "9e3ad2c73efd65ee5131c680753d56f18a1fc414e66a82c49fea35044e334b83",
+    "critic/1440x900-2.png": "1408c6cd798f8e4d5d7b42fcf18bca1697d7510219d8cea1d73df3ea0d3149c0",
+    "critic/1440x900-3.png": "72f30f10726beb030d431a6ef6913724874b412e733e0f4fc7a71741eceb6835",
+    "critic/1440x900-4.png": "8ce69bf48769d23e67f58622581498b1953b23c2dab3c6a3b84b9e088425c612",
+    "critic/1440x900-outside.png": "290d4f606541a23f71a0ad1c9546932ea0a9bb798d005cd83e1c41366c72f7ca",
+    "critic/1440x900-spacing.spacing.svg": "31a3570fd9b01e09850e6dd52cb868b1b4fe25e2312b67c0d6e53bcbc497ba44",
+    "critic/390x844-0.png": "44a2ac47fe6b6f91e8f08bff4f107a0541e008b0a7ae8d411854e5023aee047c",
+    "critic/390x844-1.png": "36e389a0b2fcfe0ee0da753435eb5a5c3193aa8708e8534659fffd876a315c44",
+    "critic/390x844-2.png": "04cc474e7f6acbdab846900aec0260be4ae4187ec9d7c24a0f5b4913adb2add9",
+    "critic/390x844-3.png": "def36cbb34bafd870810e369ee81e3cdaa25c5dec6268b6e82fe46aa8c19cb50",
+    "critic/390x844-4.png": "6f571d7266d0c80d7538037c6a0c9fc821d040275c897e0b49d362e76c6f87b9",
+    "critic/390x844-outside.png": "057387f31b6aa322562662db9842136c003e16095bb2421b6bfc892d171dd020",
+    "critic/390x844-spacing.spacing.svg": "5c813460fa94698f6bb580088d078db8c26834d096c4a4f98eda6e2e854db282",
+    "critic/brief.json": "594dbc2ca6614d7f180e7877ace6ab86cd9ebaf862cafa65c5dcd6c195a63a2c",
+    "critic/report.json": "b7b649749206223042469ff488d56b0c6cb2bd9760910df00690e542b4273434"
+  },
+  "source": "e09122027dcf02953121649e77652ac365fb1e8d31f873426b3f565671b719cd",
+  "change": "Повторная проверка общей сборки. Обновлены набор и переносы, фокус корзины, отмена часа, высота рассказа и группировка элементов."
+}

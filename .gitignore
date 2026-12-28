@@ -8,7 +8,9 @@ node_modules/
 evaluation/private/
 desrid-votes-*.json
 team-local/
+Desrid-18-scores*.json
 .desrid/
 plast-site/*-all.png
 plast-site/*-[0-9].png
 examples/plast/v[0-9][0-9][0-9]/
+examples/izgib/v[0-9][0-9][0-9]/

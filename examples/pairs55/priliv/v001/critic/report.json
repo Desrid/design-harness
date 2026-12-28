@@ -1,0 +1,2296 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 53.3
+          },
+          {
+            "hex": "#071527",
+            "percent": 13.3
+          },
+          {
+            "hex": "#0b1c34",
+            "percent": 3.9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.6
+          },
+          {
+            "hex": "#152946",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 52.7,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 163
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив"
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 844,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 72.4
+          },
+          {
+            "hex": "#031226",
+            "percent": 10
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#020f21",
+            "percent": 1.8
+          },
+          {
+            "hex": "#061936",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 52.7,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "На просвет"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "На просвет"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 160
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02"
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 844,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранено",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 72.4
+          },
+          {
+            "hex": "#031226",
+            "percent": 10
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#020f21",
+            "percent": 1.8
+          },
+          {
+            "hex": "#061936",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 52.7,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#restore",
+            "text": "К закладке"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "К закладке · 02"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 160
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02"
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 1688,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Всплыть",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010915",
+            "percent": 77.4
+          },
+          {
+            "hex": "#01050d",
+            "percent": 6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#030a24",
+            "percent": 1.7
+          },
+          {
+            "hex": "#d8fd72",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 52.7,
+          "action": 1.4
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "Один огонёк"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Один огонёк"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 156
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02"
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 844,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранено",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 72.4
+          },
+          {
+            "hex": "#031226",
+            "percent": 10
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          },
+          {
+            "hex": "#020f21",
+            "percent": 1.8
+          },
+          {
+            "hex": "#061936",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 52.7,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "На просвет"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "На просвет"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 160
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nСохранить"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#020b17",
+            "percent": 30.9
+          },
+          {
+            "hex": "#081627",
+            "percent": 20.1
+          },
+          {
+            "hex": "#142639",
+            "percent": 8.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.6
+          },
+          {
+            "hex": "#0c1c33",
+            "percent": 4.6
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 93.9,
+          "action": 0.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 164
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nСохранить"
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 900,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a15",
+            "percent": 77.4
+          },
+          {
+            "hex": "#031326",
+            "percent": 8.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#f2f6ff",
+            "percent": 1.6
+          },
+          {
+            "hex": "#020f22",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 93.9,
+          "action": 0.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "На просвет"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "На просвет"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 161
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02\nСохранено"
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 900,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранено",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a15",
+            "percent": 77.4
+          },
+          {
+            "hex": "#031326",
+            "percent": 8.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#f2f6ff",
+            "percent": 1.7
+          },
+          {
+            "hex": "#020f22",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 93.9,
+          "action": 0.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#restore",
+            "text": "К закладке"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "К закладке · 02"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 161
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02\nСохранить"
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 1800,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Всплыть",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010915",
+            "percent": 81.6
+          },
+          {
+            "hex": "#01050d",
+            "percent": 5.1
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#f2f6ff",
+            "percent": 1.7
+          },
+          {
+            "hex": "#030a24",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 93.9,
+          "action": 0.4
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "Один огонёк"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Один огонёк"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 156
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nК закладке · 02\nСохранено"
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 900,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "К закладке · 02",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сохранено",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a15",
+            "percent": 77.4
+          },
+          {
+            "hex": "#031326",
+            "percent": 8.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#f2f6ff",
+            "percent": 1.7
+          },
+          {
+            "hex": "#020f22",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 93.9,
+          "action": 0.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#restore",
+          "#save",
+          "#source",
+          "#d0",
+          "#d1",
+          "#d2",
+          "#next"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#chapter",
+            "text": "На просвет"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "На просвет"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 161
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 53,
+      "box": {
+        "x": 0,
+        "y": 46,
+        "width": 375,
+        "height": 462.828125
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 94,
+      "box": {
+        "x": 0,
+        "y": 46,
+        "width": 1425,
+        "height": 854
+      }
+    }
+  ],
+  "motion": [
+    {
+      "size": "390x844",
+      "step": 1,
+      "target": "#ocean",
+      "ms": 1152,
+      "image": "390x844-1-motion.png",
+      "delta": [
+        1.5,
+        2.3,
+        2.3,
+        1.8,
+        2.5,
+        0.9,
+        0.7,
+        0.5
+      ],
+      "distance": [
+        0,
+        1.5,
+        2.7,
+        3.3,
+        3.6,
+        5.4,
+        5.6,
+        5.5,
+        5.5
+      ],
+      "flag": "inspect"
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "target": "#ocean",
+      "ms": 1152,
+      "image": "1440x900-1-motion.png",
+      "delta": [
+        2,
+        3.5,
+        3.5,
+        2.7,
+        1.9,
+        1.2,
+        0.7,
+        0.3
+      ],
+      "distance": [
+        0,
+        2,
+        4.2,
+        5.3,
+        6.1,
+        7.3,
+        8,
+        8.1,
+        8.1
+      ],
+      "flag": "inspect"
+    }
+  ],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#next",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#save",
+            "#source",
+            "#d0",
+            "#d1",
+            "#d2",
+            "#next"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleHangingWords": 1
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "priliv",
+              "axis": "y",
+              "inner": {
+                "boxPx": 8,
+                "inkPx": 15,
+                "line": [
+                  110,
+                  641,
+                  110,
+                  656
+                ]
+              },
+              "outer": {
+                "boxPx": 22,
+                "inkPx": 38,
+                "line": [
+                  185,
+                  756,
+                  185,
+                  794
+                ]
+              },
+              "deltaPx": 23
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 21,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 48,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#save",
+            "#source",
+            "#d0",
+            "#d1",
+            "#d2",
+            "#next"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleHangingWords": 1
+          }
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 21,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 47,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#next",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 255, 255)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 255, 255)",
+                "3px none rgb(255, 255, 255)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#save",
+            "#source",
+            "#d0",
+            "#d1",
+            "#d2",
+            "#next"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "priliv",
+              "axis": "y",
+              "inner": {
+                "boxPx": 8,
+                "inkPx": 15,
+                "line": [
+                  1025,
+                  647,
+                  1025,
+                  662
+                ]
+              },
+              "outer": {
+                "boxPx": 30,
+                "inkPx": 44,
+                "line": [
+                  1132,
+                  755,
+                  1132,
+                  799
+                ]
+              },
+              "deltaPx": 29
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#save",
+            "#source",
+            "#d0",
+            "#d1",
+            "#d2",
+            "#next"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open0"
+      ],
+      "controls": [
+        "#next"
+      ],
+      "spacing": {
+        "background": "#010a15",
+        "groups": [
+          {
+            "name": "priliv",
+            "axis": "y",
+            "inner": [
+              "#chapter",
+              "#bodycopy"
+            ],
+            "outer": [
+              "#bodycopy",
+              "#folio"
+            ]
+          }
+        ]
+      },
+      "layers": {
+        "anchors": [
+          "header",
+          "#chapter"
+        ],
+        "cases": [
+          {
+            "name": "detail",
+            "open": "#source",
+            "layer": "#modal",
+            "close": "#close"
+          }
+        ],
+        "settleMs": 350,
+        "tolerance": 0.5
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

@@ -1,0 +1,1096 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "08c04efc71ffd5c030f99c8d048798778aa5ed2fb73082b0202115c3125633d6",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 163
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 56.4
+          },
+          {
+            "hex": "#071527",
+            "percent": 13.8
+          },
+          {
+            "hex": "#0b1c34",
+            "percent": 4.3
+          },
+          {
+            "hex": "#152946",
+            "percent": 3.8
+          },
+          {
+            "hex": "#13253a",
+            "percent": 3.3
+          }
+        ],
+        "areas": {
+          "title": 8.8,
+          "art": 55.8,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 39.983
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          6,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          12,
+          7
+        ],
+        [
+          8,
+          11,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 41.34,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            0,
+            0,
+            12,
+            7
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-0/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "41.34px",
+      "letterSpacing": "-2.067px",
+      "controls": [
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "bf971737d24a94aefadc5640ab1d2fb47f6fa5cd0844e2d6e9be1b1aa2e9e0fc",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 163
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 60
+          },
+          {
+            "hex": "#071527",
+            "percent": 12.8
+          },
+          {
+            "hex": "#0b1c34",
+            "percent": 4.2
+          },
+          {
+            "hex": "#152946",
+            "percent": 3.8
+          },
+          {
+            "hex": "#13253a",
+            "percent": 2.9
+          }
+        ],
+        "areas": {
+          "title": 8,
+          "art": 52.8,
+          "action": 1.3
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 34.4498
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          8,
+          1
+        ],
+        [
+          1,
+          1,
+          10,
+          7
+        ],
+        [
+          8,
+          11,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 46.8,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            1,
+            1,
+            10,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "46.8px",
+      "letterSpacing": "-2.34px",
+      "controls": [
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "25645b93720f57a33ebe51b74934053240ef581f113e977c6a44a7f04efb62bc",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 163
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a15",
+            "percent": 65.6
+          },
+          {
+            "hex": "#071527",
+            "percent": 10.2
+          },
+          {
+            "hex": "#142639",
+            "percent": 3.1
+          },
+          {
+            "hex": "#0c1c34",
+            "percent": 2.9
+          },
+          {
+            "hex": "#152946",
+            "percent": 2.8
+          }
+        ],
+        "areas": {
+          "title": 3.3,
+          "art": 42.3,
+          "action": 1.3
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 29.0139
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          10,
+          0
+        ],
+        [
+          0,
+          3,
+          12,
+          5
+        ],
+        [
+          8,
+          11,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 31.2,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            0,
+            3,
+            12,
+            5
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-0/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "31.2px",
+      "letterSpacing": "-1.56px",
+      "controls": [
+        {
+          "label": "Сохранить главу",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "dbf76f771b67a18b6be2f49b6f8d1c656b58bab2c2a308870d2af2066f6f90b1",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 164
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010b17",
+            "percent": 29
+          },
+          {
+            "hex": "#081627",
+            "percent": 21.2
+          },
+          {
+            "hex": "#14263a",
+            "percent": 9.7
+          },
+          {
+            "hex": "#0c1d33",
+            "percent": 5.9
+          },
+          {
+            "hex": "#162a45",
+            "percent": 5.5
+          }
+        ],
+        "areas": {
+          "title": 12.7,
+          "art": 99,
+          "action": 0.3
+        },
+        "titleLines": 2,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 66.4855
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          8,
+          7,
+          3
+        ],
+        [
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          10,
+          10,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 100.8,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            0,
+            0,
+            12,
+            12
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nСохранить"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "c65d43d2593c8ba8ca894030912e22be8e32a082912e7b549f333ebc6fc20501",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald",
+            "isCustomFont": true,
+            "glyphCount": 21
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 164
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 49.4
+          },
+          {
+            "hex": "#081627",
+            "percent": 16.3
+          },
+          {
+            "hex": "#142739",
+            "percent": 6.2
+          },
+          {
+            "hex": "#0c1c34",
+            "percent": 4.3
+          },
+          {
+            "hex": "#162a45",
+            "percent": 4.2
+          }
+        ],
+        "areas": {
+          "title": 10.4,
+          "art": 67.3,
+          "action": 0.3
+        },
+        "titleLines": 3,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 46.3262
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          2,
+          4,
+          4
+        ],
+        [
+          4,
+          0,
+          8,
+          12
+        ],
+        [
+          4,
+          11,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 100.8,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            4,
+            0,
+            8,
+            12
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nСохранить"
+        },
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-1/right-1/left-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "100.8px",
+      "letterSpacing": "-5.04px",
+      "controls": [
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "ae9a4d68e6acafe61aed8cc293c923425b016df2e3633383d66d2c295e5fec45",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 165
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#010a16",
+            "percent": 56.5
+          },
+          {
+            "hex": "#081626",
+            "percent": 14.4
+          },
+          {
+            "hex": "#142739",
+            "percent": 5.2
+          },
+          {
+            "hex": "#162b45",
+            "percent": 2.6
+          },
+          {
+            "hex": "#1c3346",
+            "percent": 2.1
+          }
+        ],
+        "areas": {
+          "title": 6.4,
+          "art": 59.4,
+          "action": 0.3
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 38.532
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          8,
+          1
+        ],
+        [
+          0,
+          2,
+          12,
+          7
+        ],
+        [
+          8,
+          10,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(0, 0, 0, 0)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 86.4,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(0, 0, 0, 0)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Под водой",
+          "box": [
+            0,
+            2,
+            12,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(1, 10, 21) / rgb(242, 246, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "прилив\nСохранить"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-2",
+      "tones": "-/0:7/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Там, где кончается свет",
+      "fontSize": "86.4px",
+      "letterSpacing": "-4.32px",
+      "controls": [
+        {
+          "label": "Сохранить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Глубже",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "treatment"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1109 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "43c27d79b308da6c41a525d0a8a73c93e9e99a99dc9125c1716cd00712572382",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 58
+          },
+          {
+            "hex": "#f5b79e",
+            "percent": 15.5
+          },
+          {
+            "hex": "#241b17",
+            "percent": 7.2
+          },
+          {
+            "hex": "#e7ac93",
+            "percent": 1.4
+          },
+          {
+            "hex": "#eeb299",
+            "percent": 0.8
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 33,
+          "action": 5.8
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 32.9475
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          4
+        ],
+        [
+          1,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            12,
+            4
+          ]
+        }
+      ],
+      "layout": "title-center/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия",
+          "height": 190,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия",
+          "height": 190,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения",
+          "height": 190,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "d28f0674d55ef09761079e826a73e678133f04d8d308229f91258a666974c739",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 52.5
+          },
+          {
+            "hex": "#f5b79e",
+            "percent": 26.2
+          },
+          {
+            "hex": "#241b17",
+            "percent": 7.6
+          },
+          {
+            "hex": "#41180a",
+            "percent": 1.3
+          },
+          {
+            "hex": "#e8ac93",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 38,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 37.9442
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          5
+        ],
+        [
+          0,
+          9,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            12,
+            5
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия",
+          "height": 31,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия",
+          "height": 31,
+          "disabled": false
+        },
+        {
+          "label": "Кения",
+          "height": 31,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "48184ca98e5e94dbd6ca7d52a1929b9f1836e3a0f9a65c3ab16e657082943fe2",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 52.6
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 30.9
+          },
+          {
+            "hex": "#241b17",
+            "percent": 7.5
+          },
+          {
+            "hex": "#eceae8",
+            "percent": 0.7
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 38.6,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 37.3505
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          5
+        ],
+        [
+          0,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 16,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            12,
+            5
+          ]
+        }
+      ],
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "4483ad61a6bfce83fd36f01bcaaf0f3e226d3dadd9a14b6cc204f52644bd6e3b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f5b79e",
+            "percent": 51.2
+          },
+          {
+            "hex": "#f7f5ef",
+            "percent": 24.5
+          },
+          {
+            "hex": "#231b17",
+            "percent": 1.5
+          },
+          {
+            "hex": "#531636",
+            "percent": 1
+          },
+          {
+            "hex": "#41170a",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 73.6,
+          "action": 0.8
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 73.383
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          12,
+          9
+        ],
+        [
+          10,
+          11,
+          2,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            12,
+            9
+          ]
+        }
+      ],
+      "layout": "title-center/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-1/right-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "20px",
+      "letterSpacing": "-0.8px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия",
+          "height": 423,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия",
+          "height": 423,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения",
+          "height": 423,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "90bf4e65405a37aa40c489a42ceab87b21e716ad5747cad6bf19b67d62ab669f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata",
+            "isCustomFont": true,
+            "glyphCount": 23
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 52.9
+          },
+          {
+            "hex": "#f5b79e",
+            "percent": 29.7
+          },
+          {
+            "hex": "#241b17",
+            "percent": 3.4
+          },
+          {
+            "hex": "#41180a",
+            "percent": 1.7
+          },
+          {
+            "hex": "#f25a2d",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 43,
+          "action": 2.2
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 42.8633
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          6,
+          11
+        ],
+        [
+          6,
+          8,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            6,
+            11
+          ]
+        }
+      ],
+      "layout": "title-center/art-left",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-1/right-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "20px",
+      "letterSpacing": "-0.8px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Эфиопия",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Кения",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "2282eb0983e89bcbab75a3fe57a2e8f87f32dd1bbe21b1f95a2da78e29f9ab16",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "percent": 45.7
+          },
+          {
+            "hex": "#f7f5ef",
+            "percent": 45.5
+          },
+          {
+            "hex": "#241b17",
+            "percent": 3.2
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.3
+          },
+          {
+            "hex": "#ebeae8",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 50.4188
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          7,
+          11
+        ],
+        [
+          7,
+          7,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(36, 27, 23)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 30,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(36, 27, 23)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Лоты",
+          "box": [
+            0,
+            1,
+            7,
+            11
+          ]
+        }
+      ],
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 196,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 196,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 196,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AC",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "BC",
+      "matches": [
+        "tones",
+        "swatches",
+        "geometry"
+      ]
+    }
+  ],
+  "errors": []
+}

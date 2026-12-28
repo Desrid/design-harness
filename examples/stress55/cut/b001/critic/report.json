@@ -1,0 +1,2499 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x720",
+      "image": "A-1280x720.png",
+      "imageHash": "5b861537d377ed530cbb1b18f1304670b565b601aa99dc92ef594e701a8ca340",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1b1d22",
+            "percent": 39.3
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 5.6
+          },
+          {
+            "hex": "#121517",
+            "percent": 4.7
+          },
+          {
+            "hex": "#253551",
+            "percent": 4.4
+          },
+          {
+            "hex": "#272a2c",
+            "percent": 3.2
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 28.1,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.04,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.6381
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          7,
+          6
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(160, 230, 85)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(160, 230, 85)",
+          "ink": "rgb(20, 34, 11)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            7,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(16, 17, 20) / rgb(240, 243, 246) / rgb(160, 230, 85)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 73,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 73,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x720",
+      "image": "B-1280x720.png",
+      "imageHash": "15974e95c85c2a7c626f88db14395cacadd66b644692c999158807902df0f77d",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fafbfc",
+            "percent": 35.4
+          },
+          {
+            "hex": "#131923",
+            "percent": 19.2
+          },
+          {
+            "hex": "#e4e6ea",
+            "percent": 7.3
+          },
+          {
+            "hex": "#ccdbf4",
+            "percent": 2.7
+          },
+          {
+            "hex": "#14191a",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 33.9,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 5.54,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.5628
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          5
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 93, 232)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 93, 232)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            9,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(228, 230, 234) / rgb(21, 34, 56) / rgb(32, 93, 232)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/right-0/right-0",
+      "tones": "-/5:neutral/1:7/3:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 96,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x720",
+      "image": "C-1280x720.png",
+      "imageHash": "9f6256b6bd45f5c5b08af60c7559d5699329c43a2c2ac7dda4b64016ae00378b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#221e25",
+            "percent": 36.5
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 9.1
+          },
+          {
+            "hex": "#382941",
+            "percent": 3.6
+          },
+          {
+            "hex": "#151a1b",
+            "percent": 2.3
+          },
+          {
+            "hex": "#1a2427",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 36.8,
+          "action": 0.5
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.76,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 30.9362
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 173, 103)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 173, 103)",
+          "ink": "rgb(35, 19, 13)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            0,
+            1,
+            8,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(17, 15, 19) / rgb(255, 244, 234) / rgb(255, 173, 103)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/0:neutral/5:1/4:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 64,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 83,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 83,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "1de5beac7d86c314c7bb41503cb52828253d32f1ca5222c3c70c43dc04e7a8cc",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1b1d22",
+            "percent": 36.2
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 6.2
+          },
+          {
+            "hex": "#131517",
+            "percent": 4.4
+          },
+          {
+            "hex": "#253551",
+            "percent": 3.8
+          },
+          {
+            "hex": "#86c1ff",
+            "percent": 3.7
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 30.2,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.04,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 26.4126
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          7,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(160, 230, 85)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(160, 230, 85)",
+          "ink": "rgb(20, 34, 11)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            7,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(16, 17, 20) / rgb(240, 243, 246) / rgb(160, 230, 85)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 99,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 105,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 105,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "a5824860e008e01616775591d466981e962fc4b2eaff12e023d1270ad0e00278",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fafbfc",
+            "percent": 32.2
+          },
+          {
+            "hex": "#131923",
+            "percent": 13
+          },
+          {
+            "hex": "#e4e6ea",
+            "percent": 5.9
+          },
+          {
+            "hex": "#ccdbf4",
+            "percent": 3.7
+          },
+          {
+            "hex": "#14191a",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 42.8,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 5.54,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 30.9627
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 93, 232)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 93, 232)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            9,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(228, 230, 234) / rgb(21, 34, 56) / rgb(32, 93, 232)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/right-1/right-0",
+      "tones": "-/5:neutral/1:7/3:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 58,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 96,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "96651ac81c95f1dfe3d7d070935e6a5aa44a1b10046ff4318c60da2bfba53646",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#221e25",
+            "percent": 33.1
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 4.9
+          },
+          {
+            "hex": "#382941",
+            "percent": 3.1
+          },
+          {
+            "hex": "#dab5f3",
+            "percent": 3.1
+          },
+          {
+            "hex": "#151a1b",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 38.4,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.76,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 36.432
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 173, 103)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 173, 103)",
+          "ink": "rgb(35, 19, 13)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            0,
+            1,
+            8,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(17, 15, 19) / rgb(255, 244, 234) / rgb(255, 173, 103)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/0:neutral/5:1/4:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 120,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1920x1080",
+      "image": "A-1920x1080.png",
+      "imageHash": "5ea505abd3fdf54e7d6f045208e0b8e1c0b1ba8a29a8ec2b4ce5d527b8141c5c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#1b1d22",
+            "percent": 33
+          },
+          {
+            "hex": "#253551",
+            "percent": 5.7
+          },
+          {
+            "hex": "#131618",
+            "percent": 4.3
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 4.1
+          },
+          {
+            "hex": "#26292c",
+            "percent": 3.1
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 31.6,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.04,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 29.5101
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          7,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(160, 230, 85)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(160, 230, 85)",
+          "ink": "rgb(20, 34, 11)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            7,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(16, 17, 20) / rgb(240, 243, 246) / rgb(160, 230, 85)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/center-1/right-0",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 127,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 137,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 137,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1920x1080",
+      "image": "B-1920x1080.png",
+      "imageHash": "4c34b4fdf181b95d921303db2b3780210870c0e15e9a448d3b7bb9d517809877",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fafbfc",
+            "percent": 28.9
+          },
+          {
+            "hex": "#131923",
+            "percent": 13.3
+          },
+          {
+            "hex": "#e4e6ea",
+            "percent": 4.8
+          },
+          {
+            "hex": "#141a1a",
+            "percent": 2.2
+          },
+          {
+            "hex": "#1a2427",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 49,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 5.54,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 35.9871
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          9,
+          7
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(32, 93, 232)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 20,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(32, 93, 232)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            3,
+            1,
+            9,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(228, 230, 234) / rgb(21, 34, 56) / rgb(32, 93, 232)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        },
+        {
+          "kind": "panels"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/right-1/right-0",
+      "tones": "-/5:neutral/1:7/3:7",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "20px",
+      "letterSpacing": "-0.6px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 96,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1920x1080",
+      "image": "C-1920x1080.png",
+      "imageHash": "c016bc1a046b4045edde3227cb2b5c88851846c1847ed2cd60bc38a2642d88b7",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": []
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#221e25",
+            "percent": 29.9
+          },
+          {
+            "hex": "#090a0d",
+            "percent": 5.4
+          },
+          {
+            "hex": "#382941",
+            "percent": 3.6
+          },
+          {
+            "hex": "#151a1b",
+            "percent": 2.7
+          },
+          {
+            "hex": "#1a2427",
+            "percent": 2.5
+          }
+        ],
+        "areas": {
+          "title": 0.2,
+          "art": 44.3,
+          "action": 0.2
+        },
+        "titleLines": 1,
+        "type": "Oswald, Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.76,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 41.3043
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          8
+        ],
+        [
+          11,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 173, 103)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 24,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 173, 103)",
+          "ink": "rgb(35, 19, 13)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Стоп-кадр",
+          "box": [
+            0,
+            1,
+            8,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(17, 15, 19) / rgb(255, 244, 234) / rgb(255, 173, 103)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/0:neutral/5:1/4:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Северный берег",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "Отменить правку",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспорт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Прибой\n5 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Тропа\n6 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Волна\n3 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Гавань\n4 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Маяк\n8 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Проводник\n6 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Русло\n4 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Табун\n3 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Закат\n6 с",
+          "height": 96,
+          "disabled": false
+        },
+        {
+          "label": "Назад на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Воспроизведение",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Вперёд на один клип",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Темнее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Экспозиция",
+          "height": 32,
+          "disabled": false
+        },
+        {
+          "label": "Светлее",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Укоротить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Удлинить на секунду",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Переключить звук",
+          "height": 36,
+          "disabled": false
+        },
+        {
+          "label": "Прибой",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Тропа",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Волна",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Гавань",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Маяк",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Проводник",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Русло",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Табун",
+          "height": 120,
+          "disabled": false
+        },
+        {
+          "label": "Закат",
+          "height": 120,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

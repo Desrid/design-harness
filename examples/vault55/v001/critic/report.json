@@ -1,0 +1,7025 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 239, 207) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        }
+      ],
+      "zones": "center-1/center-0/left-1",
+      "tones": "-/0:neutral/5:1/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "39px",
+      "letterSpacing": "-1.56px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 147,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111216",
+            "percent": 35.6
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.8
+          },
+          {
+            "hex": "#271917",
+            "percent": 3.5
+          },
+          {
+            "hex": "#2a2a2d",
+            "percent": 2.1
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 4.9,
+          "art": 43.1,
+          "action": 2
+        },
+        "titleLines": 1,
+        "type": "Literata, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#play",
+          "#favorite0",
+          "#manage",
+          "#invite",
+          "#all",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#recent4",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 5
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Магазин",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Кооператив",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Желаемое · 1",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Жанр",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Twin Summits\nПриключения · Кооператив",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Morph\nЭкшен · Для одного",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Northkeep\nСтратегии · Кооператив",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Echo League\nЭкшен · Кооператив",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Wildbloom\nРолевые · Для одного",
+          "height": 144,
+          "disabled": false
+        },
+        {
+          "label": "Burn Circuit\nГонки · Кооператив",
+          "height": 144,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 41.8
+          },
+          {
+            "hex": "#272b32",
+            "percent": 14.4
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.2
+          },
+          {
+            "hex": "#faecc8",
+            "percent": 1.1
+          },
+          {
+            "hex": "#2d3136",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#query",
+          "#coop",
+          "#wish",
+          "#filter",
+          "#shop18",
+          "#heart18",
+          "#compare18",
+          "#shop19",
+          "#heart19",
+          "#compare19",
+          "#shop20",
+          "#heart20",
+          "#compare20",
+          "#shop21",
+          "#heart21",
+          "#compare21",
+          "#shop22",
+          "#heart22",
+          "#compare22",
+          "#shop23",
+          "#heart23",
+          "#compare23"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6,
+          "possibleSvgIssues": 7
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#shop18",
+            "text": "Twin Summits"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Twin Summits\nПриключения · Кооператив"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-1/center-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "24px",
+      "letterSpacing": "-0.72px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Получить в демо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 60
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.6
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.2
+          },
+          {
+            "hex": "#faecc9",
+            "percent": 2.2
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2.1
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#claim",
+          "#heart18",
+          "#compare18"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1,
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#claim",
+            "text": "Получить в демо"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Получить в демо"
+          }
+        }
+      ],
+      "fonts": {
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 255, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Приключения\nКооператив"
+        }
+      ],
+      "zones": "center-1/center-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "32px",
+      "letterSpacing": "-1.28px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Установить",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "В избранное",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 19",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\n128 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 147,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0e1013",
+            "percent": 19.9
+          },
+          {
+            "hex": "#101216",
+            "percent": 18.1
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.9
+          },
+          {
+            "hex": "#faecc9",
+            "percent": 2.9
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2.3
+          }
+        ],
+        "areas": {
+          "title": 4.2,
+          "art": 26,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#install",
+          "#favorite18",
+          "#manage",
+          "#all",
+          "#recent0",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#install",
+            "text": "Установить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Установить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Память",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 59.5
+          },
+          {
+            "hex": "#171a20",
+            "percent": 26.9
+          },
+          {
+            "hex": "#272b32",
+            "percent": 4.4
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.8
+          },
+          {
+            "hex": "#f6f8fa",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#remove0",
+          "#remove1",
+          "#remove9",
+          "#remove4",
+          "#remove14",
+          "#remove2",
+          "#remove5",
+          "#remove8",
+          "#remove6",
+          "#remove13",
+          "#remove3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#short",
+            "text": "Не хватает 20 ГБ"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не хватает 20 ГБ"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Удалить Apex Drive с диска?",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить с диска",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отмена",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 83
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.5
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2
+          },
+          {
+            "hex": "#272b32",
+            "percent": 1
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 3.8,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#confirmRemove",
+          "#no"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1,
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#confirmRemove",
+            "text": "Удалить с диска"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Удалить с диска"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 59
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Память",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В очередь",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 63.7
+          },
+          {
+            "hex": "#171a20",
+            "percent": 21.5
+          },
+          {
+            "hex": "#272b32",
+            "percent": 4.9
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2.1
+          },
+          {
+            "hex": "#f6f8fa",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#retry",
+          "#remove0",
+          "#remove9",
+          "#remove4",
+          "#remove14",
+          "#remove2",
+          "#remove5",
+          "#remove8",
+          "#remove6",
+          "#remove13",
+          "#remove3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#retry",
+            "text": "В очередь"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В очередь"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 7,
+      "image": "390x844-7.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgb(189, 255, 87)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": 0,
+      "scrollY": 231,
+      "title": "Overgrowth",
+      "fontSize": "18px",
+      "letterSpacing": "-0.54px",
+      "controls": [
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 53.1
+          },
+          {
+            "hex": "#101216",
+            "percent": 31.3
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 2.7
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.3
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.7,
+          "art": 0,
+          "action": 1.7
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume10",
+          "#cancel10",
+          "#up7",
+          "#cancel7",
+          "#up18",
+          "#cancel18"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#up18",
+            "text": "В начало"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В начало"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 8,
+      "image": "390x844-8.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 62.5
+          },
+          {
+            "hex": "#101216",
+            "percent": 20.7
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.7
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 2.1
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#resume18",
+            "text": "Продолжить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Продолжить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 9,
+      "image": "390x844-9.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пауза",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Завершить сейчас",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 62.2
+          },
+          {
+            "hex": "#101216",
+            "percent": 20.7
+          },
+          {
+            "hex": "#272b32",
+            "percent": 4.2
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 1.9
+          },
+          {
+            "hex": "#3a3d42",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#pause18",
+          "#finish18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#pause18",
+            "text": "Пауза"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пауза"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 10,
+      "image": "390x844-10.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 62.5
+          },
+          {
+            "hex": "#101216",
+            "percent": 20.7
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.7
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 1.9
+          },
+          {
+            "hex": "#e5ffa3",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#resume18",
+            "text": "Продолжить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Продолжить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 11,
+      "image": "390x844-11.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/left-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пауза",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Завершить сейчас",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 62.2
+          },
+          {
+            "hex": "#101216",
+            "percent": 20.7
+          },
+          {
+            "hex": "#272b32",
+            "percent": 4.2
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 1.9
+          },
+          {
+            "hex": "#3a3d42",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#pause18",
+          "#finish18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#finish18",
+            "text": "Завершить сейчас"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Завершить сейчас"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 12,
+      "image": "390x844-12.png",
+      "layout": "title-left/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В библиотеку",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#171a20",
+            "percent": 48.7
+          },
+          {
+            "hex": "#101216",
+            "percent": 34
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 3.4
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.8
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#return18",
+          "#resume10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#return18",
+            "text": "В библиотеку"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В библиотеку"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 13,
+      "image": "390x844-13.png",
+      "layout": "title-center/art-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 255, 255) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Приключения\nКооператив"
+        }
+      ],
+      "zones": "center-1/center-0/left-1",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "32px",
+      "letterSpacing": "-1.28px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "В избранное",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 19",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\n128 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч · Не установлена",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 147,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 147,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0e1013",
+            "percent": 19.1
+          },
+          {
+            "hex": "#101216",
+            "percent": 17.9
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.9
+          },
+          {
+            "hex": "#faecc9",
+            "percent": 2.9
+          },
+          {
+            "hex": "#27282a",
+            "percent": 2.7
+          }
+        ],
+        "areas": {
+          "title": 4.2,
+          "art": 26,
+          "action": 2
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#play",
+          "#favorite18",
+          "#manage",
+          "#invite",
+          "#all",
+          "#recent0",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 5
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#invite",
+            "text": "Пригласить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пригласить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 14,
+      "image": "390x844-14.png",
+      "layout": "title-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Пригласить в Twin Summits",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 79.7
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.5
+          },
+          {
+            "hex": "#272b32",
+            "percent": 3.7
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.7
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.2
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#send0",
+          "#send1",
+          "#send2"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#send0",
+            "text": "Пригласить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пригласить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 45
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 15,
+      "image": "390x844-15.png",
+      "layout": "title-center",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Пригласить в Twin Summits",
+      "fontSize": "26px",
+      "letterSpacing": "-0.78px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отозвать",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 79.5
+          },
+          {
+            "hex": "#171a20",
+            "percent": 10.5
+          },
+          {
+            "hex": "#272b32",
+            "percent": 2.7
+          },
+          {
+            "hex": "#424d3c",
+            "percent": 0.9
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 3.7,
+          "art": 0,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#send0",
+          "#send1",
+          "#send2"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#send0",
+            "text": "Отозвать"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Отозвать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 45
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-center/art-center",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 239, 207) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Ролевые\nКооператив"
+        },
+        {
+          "kind": "gradient",
+          "count": 1
+        }
+      ],
+      "zones": "center-1/center-1/left-1",
+      "tones": "-/0:neutral/5:1/3:3",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "EMBERLINE",
+      "fontSize": "66.24px",
+      "letterSpacing": "-2.6496px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Red Shift",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Low Tide",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Runebound",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Night Train",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Sunfall",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Overgrowth",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Signal Void",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Iron Wake",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Terrarium",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Skyward",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Crag",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из избранного",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 18",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit\n18 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Все друзья",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Twin Summits",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "34 из 48",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111215",
+            "percent": 30.8
+          },
+          {
+            "hex": "#171a20",
+            "percent": 21.4
+          },
+          {
+            "hex": "#271816",
+            "percent": 3.9
+          },
+          {
+            "hex": "#0d0e11",
+            "percent": 3.3
+          },
+          {
+            "hex": "#0a0b0c",
+            "percent": 2
+          }
+        ],
+        "areas": {
+          "title": 6.4,
+          "art": 41.1,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata, serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#query",
+          "#filter",
+          "#stars",
+          "#open0",
+          "#open1",
+          "#open2",
+          "#open3",
+          "#open4",
+          "#open5",
+          "#open6",
+          "#open7",
+          "#open8",
+          "#open9",
+          "#open10",
+          "#open11",
+          "#open12",
+          "#open13",
+          "#open14",
+          "#open15",
+          "#open16",
+          "#open17",
+          "#play",
+          "#favorite0",
+          "#manage",
+          "#invite",
+          "#all",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#recent4",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 23
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Магазин",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Кооператив",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Желаемое · 1",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Жанр",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Twin Summits\nПриключения · Кооператив",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Morph\nЭкшен · Для одного",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Northkeep\nСтратегии · Кооператив",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Echo League\nЭкшен · Кооператив",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Wildbloom\nРолевые · Для одного",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "Убрать из желаемого",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Burn Circuit\nГонки · Кооператив",
+          "height": 268,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 52.3
+          },
+          {
+            "hex": "#171a20",
+            "percent": 7.4
+          },
+          {
+            "hex": "#272b32",
+            "percent": 3.9
+          },
+          {
+            "hex": "#faecc8",
+            "percent": 1.2
+          },
+          {
+            "hex": "#f8ecd8",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#query",
+          "#coop",
+          "#wish",
+          "#filter",
+          "#shop18",
+          "#heart18",
+          "#compare18",
+          "#shop19",
+          "#heart19",
+          "#compare19",
+          "#shop20",
+          "#heart20",
+          "#compare20",
+          "#shop21",
+          "#heart21",
+          "#compare21",
+          "#shop22",
+          "#heart22",
+          "#compare22",
+          "#shop23",
+          "#heart23",
+          "#compare23"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 6,
+          "possibleSvgIssues": 7
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#shop18",
+            "text": "Twin Summits"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Twin Summits\nПриключения · Кооператив"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-right/art-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "right-0/left-1/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "40px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Получить в демо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В желаемое",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сравнить",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 75.5
+          },
+          {
+            "hex": "#171a20",
+            "percent": 7.5
+          },
+          {
+            "hex": "#faecc9",
+            "percent": 1.4
+          },
+          {
+            "hex": "#0244c8",
+            "percent": 1
+          },
+          {
+            "hex": "#272b33",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 2.4,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#claim",
+          "#heart18",
+          "#compare18"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1,
+          "possibleHangingWords": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#claim",
+            "text": "Получить в демо"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Получить в демо"
+          }
+        }
+      ],
+      "fonts": {
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 255, 255) / rgba(0, 0, 0, 0)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Приключения\nКооператив"
+        },
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "43.2px",
+      "letterSpacing": "-1.728px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Twin Summits",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Emberline",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Red Shift",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Low Tide",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Runebound",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Night Train",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Sunfall",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Overgrowth",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Signal Void",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Iron Wake",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Terrarium",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Skyward",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Установить",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "В избранное",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 19",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\n128 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Все друзья",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Twin Summits",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "0 из 48",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 31.6
+          },
+          {
+            "hex": "#171a20",
+            "percent": 21.4
+          },
+          {
+            "hex": "#0e1014",
+            "percent": 13.4
+          },
+          {
+            "hex": "#f9ecc9",
+            "percent": 1.9
+          },
+          {
+            "hex": "#272c33",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 2,
+          "art": 41.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#query",
+          "#filter",
+          "#stars",
+          "#open18",
+          "#open0",
+          "#open1",
+          "#open2",
+          "#open3",
+          "#open4",
+          "#open5",
+          "#open6",
+          "#open7",
+          "#open8",
+          "#open9",
+          "#open10",
+          "#open11",
+          "#open12",
+          "#open13",
+          "#open14",
+          "#open15",
+          "#open16",
+          "#open17",
+          "#install",
+          "#favorite18",
+          "#manage",
+          "#all",
+          "#recent0",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 24
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#install",
+            "text": "Установить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Установить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Память",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 77.3
+          },
+          {
+            "hex": "#171a20",
+            "percent": 17.8
+          },
+          {
+            "hex": "#282c33",
+            "percent": 1.3
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.4
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#remove0",
+          "#remove1",
+          "#remove9",
+          "#remove4",
+          "#remove14",
+          "#remove2",
+          "#remove5",
+          "#remove8",
+          "#remove6",
+          "#remove13",
+          "#remove3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#short",
+            "text": "Не хватает 20 ГБ"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Не хватает 20 ГБ"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Удалить Apex Drive с диска?",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить с диска",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отмена",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 90.5
+          },
+          {
+            "hex": "#171a20",
+            "percent": 7.3
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.5
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.4
+          },
+          {
+            "hex": "#282c33",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 1.9,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#confirmRemove",
+          "#no"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#confirmRemove",
+            "text": "Удалить с диска"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Удалить с диска"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 27
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 60
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Память",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В очередь",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 80
+          },
+          {
+            "hex": "#171a20",
+            "percent": 14.4
+          },
+          {
+            "hex": "#272b33",
+            "percent": 1.5
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.7
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.5,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#retry",
+          "#remove0",
+          "#remove9",
+          "#remove4",
+          "#remove14",
+          "#remove2",
+          "#remove5",
+          "#remove8",
+          "#remove6",
+          "#remove13",
+          "#remove3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#retry",
+            "text": "В очередь"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В очередь"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 7,
+      "image": "1440x900-7.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 58.9
+          },
+          {
+            "hex": "#171a20",
+            "percent": 32.1
+          },
+          {
+            "hex": "#272b32",
+            "percent": 1.1
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 0.9
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume10",
+          "#cancel10",
+          "#up7",
+          "#cancel7",
+          "#up18",
+          "#cancel18"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#up18",
+            "text": "В начало"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В начало"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 8,
+      "image": "1440x900-8.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 58.9
+          },
+          {
+            "hex": "#171a20",
+            "percent": 32.1
+          },
+          {
+            "hex": "#3a3c42",
+            "percent": 0.9
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 0.9
+          },
+          {
+            "hex": "#272b32",
+            "percent": 0.8
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#resume18",
+            "text": "Продолжить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Продолжить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 9,
+      "image": "1440x900-9.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пауза",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Завершить сейчас",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 59.1
+          },
+          {
+            "hex": "#171a20",
+            "percent": 31.6
+          },
+          {
+            "hex": "#272b32",
+            "percent": 1.6
+          },
+          {
+            "hex": "#3a3c42",
+            "percent": 0.9
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#pause18",
+          "#finish18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#pause18",
+            "text": "Пауза"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пауза"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 10,
+      "image": "1440x900-10.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 58.9
+          },
+          {
+            "hex": "#171a20",
+            "percent": 32.1
+          },
+          {
+            "hex": "#272b32",
+            "percent": 1.1
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 0.9
+          },
+          {
+            "hex": "#393b40",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#resume18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#resume18",
+            "text": "Продолжить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Продолжить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 11,
+      "image": "1440x900-11.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "panels"
+        }
+      ],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n3",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пауза",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Завершить сейчас",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 59.1
+          },
+          {
+            "hex": "#171a20",
+            "percent": 31.6
+          },
+          {
+            "hex": "#272b32",
+            "percent": 1.6
+          },
+          {
+            "hex": "#3a3c42",
+            "percent": 0.9
+          },
+          {
+            "hex": "#2f3137",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#pause18",
+          "#finish18",
+          "#cancel18",
+          "#up10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#finish18",
+            "text": "Завершить сейчас"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Завершить сейчас"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 12,
+      "image": "1440x900-12.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Загрузки",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Память · 36 ГБ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В библиотеку",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "В начало",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отменить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 68.6
+          },
+          {
+            "hex": "#171a20",
+            "percent": 23.8
+          },
+          {
+            "hex": "#bdff57",
+            "percent": 1
+          },
+          {
+            "hex": "#272b32",
+            "percent": 0.9
+          },
+          {
+            "hex": "#2e3237",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#disk",
+          "#return18",
+          "#resume10",
+          "#cancel10",
+          "#up7",
+          "#cancel7"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#return18",
+            "text": "В библиотеку"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В библиотеку"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 77
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 13,
+      "image": "1440x900-13.png",
+      "layout": "title-left/art-right",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(255, 255, 255) / rgb(189, 255, 87)",
+      "treatment": "eyebrow",
+      "signals": [
+        {
+          "kind": "eyebrow",
+          "text": "Приключения\nКооператив"
+        },
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-1",
+      "tones": "-/0:neutral/5:neutral/3:3",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Twin Summits",
+      "fontSize": "43.2px",
+      "letterSpacing": "-1.728px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Поиск по названию",
+          "height": 22,
+          "disabled": false
+        },
+        {
+          "label": "Фильтры",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Показать избранное",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Twin Summits",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Emberline",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Cold Orbit",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Red Shift",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Low Tide",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Runebound",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Night Train",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Sunfall",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Overgrowth",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Signal Void",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Iron Wake",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Terrarium",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Skyward",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Играть",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "В избранное",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Управление игрой",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Все игры · 19",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Emberline\n128 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Apex Drive\n46 ч · Не установлена",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Fernwick\n35 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Glass Harbor\n22 ч",
+          "height": 202,
+          "disabled": false
+        },
+        {
+          "label": "Все друзья",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыть Twin Summits",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "0 из 48",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 31.6
+          },
+          {
+            "hex": "#171a20",
+            "percent": 21.4
+          },
+          {
+            "hex": "#0e1014",
+            "percent": 13
+          },
+          {
+            "hex": "#f9ecc9",
+            "percent": 1.9
+          },
+          {
+            "hex": "#272c33",
+            "percent": 1.2
+          }
+        ],
+        "areas": {
+          "title": 2,
+          "art": 41.1,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.24,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#query",
+          "#filter",
+          "#stars",
+          "#open18",
+          "#open0",
+          "#open1",
+          "#open2",
+          "#open3",
+          "#open4",
+          "#open5",
+          "#open6",
+          "#open7",
+          "#open8",
+          "#open9",
+          "#open10",
+          "#open11",
+          "#open12",
+          "#open13",
+          "#open14",
+          "#open15",
+          "#open16",
+          "#open17",
+          "#play",
+          "#favorite18",
+          "#manage",
+          "#invite",
+          "#all",
+          "#recent0",
+          "#recent1",
+          "#recent3",
+          "#recent2",
+          "#allfriends",
+          "#visit0",
+          "#visit1",
+          "#visit2",
+          "#stats"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 24
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#invite",
+            "text": "Пригласить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пригласить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 14,
+      "image": "1440x900-14.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Пригласить в Twin Summits",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 89.4
+          },
+          {
+            "hex": "#171a20",
+            "percent": 7.4
+          },
+          {
+            "hex": "#282c33",
+            "percent": 1.3
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.4
+          },
+          {
+            "hex": "#a4aab5",
+            "percent": 0.1
+          }
+        ],
+        "areas": {
+          "title": 1.8,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#send0",
+          "#send1",
+          "#send2"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#send0",
+            "text": "Пригласить"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Пригласить"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 46
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 15,
+      "image": "1440x900-15.png",
+      "layout": "title-left",
+      "typePair": "Onest / Onest",
+      "palette": "rgb(16, 18, 22) / rgb(247, 248, 250) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Пригласить в Twin Summits",
+      "fontSize": "36px",
+      "letterSpacing": "-1.08px",
+      "controls": [
+        {
+          "label": "КВАРЦ",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Библиотека",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Магазин",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Загрузки\n2",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Друзья",
+          "height": 71,
+          "disabled": false
+        },
+        {
+          "label": "Desrid",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Назад",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Отозвать",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Пригласить",
+          "height": 40,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#101216",
+            "percent": 89.3
+          },
+          {
+            "hex": "#171a20",
+            "percent": 7.4
+          },
+          {
+            "hex": "#282c33",
+            "percent": 1
+          },
+          {
+            "hex": "#f7f8fa",
+            "percent": 0.4
+          },
+          {
+            "hex": "#424d3c",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 1.8,
+          "art": 0,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Onest, Arial, sans-serif",
+        "contrast": []
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#home",
+          "#lib",
+          "#store",
+          "#queue",
+          "#friends",
+          "#account",
+          "#back",
+          "#send0",
+          "#send1",
+          "#send2"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 1
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#send0",
+            "text": "Отозвать"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Отозвать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Bold",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Black",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 46
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 43,
+      "box": {
+        "x": 0,
+        "y": 101,
+        "width": 390,
+        "height": 364
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 41,
+      "box": {
+        "x": 268,
+        "y": 72,
+        "width": 1157,
+        "height": 460.796875
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#store",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": true,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(172, 178, 189)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(172, 178, 189)",
+                "3px none rgb(172, 178, 189)",
+                "rgba(255, 255, 255, 0.008) 0px 0px 0px 20.2616px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": true,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(247, 248, 250)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(247, 248, 250)",
+                "3px none rgb(247, 248, 250)",
+                "rgba(255, 255, 255, 0.094) 0px 0px 0px 196.66px inset",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#play",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(19, 32, 5)",
+                "rgb(189, 255, 87)",
+                "rgb(19, 32, 5)",
+                "3px none rgb(19, 32, 5)",
+                "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(19, 32, 5)",
+                "rgb(189, 255, 87)",
+                "rgb(19, 32, 5)",
+                "3px none rgb(19, 32, 5)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#favorite0",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 211, 116)",
+                "rgba(255, 255, 255, 0.1)",
+                "rgb(255, 211, 116)",
+                "3px none rgb(255, 211, 116)",
+                "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": true,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 248, 250)",
+                "rgba(255, 255, 255, 0.1)",
+                "rgb(248, 248, 250)",
+                "3px none rgb(248, 248, 250)",
+                "rgba(255, 255, 255, 0.09) 0px 0px 0px 190.535px inset",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#home",
+            "#lib",
+            "#store",
+            "#queue",
+            "#friends",
+            "#account",
+            "#play",
+            "#favorite0",
+            "#manage",
+            "#invite",
+            "#all",
+            "#recent1",
+            "#recent3",
+            "#recent2",
+            "#recent4",
+            "#allfriends",
+            "#visit0",
+            "#visit1",
+            "#visit2",
+            "#stats"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 5
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "Недавние запуски",
+              "axis": "y",
+              "inner": {
+                "boxPx": 2,
+                "inkPx": 8,
+                "line": [
+                  31,
+                  652,
+                  31,
+                  660
+                ]
+              },
+              "outer": {
+                "boxPx": 18,
+                "inkPx": 24,
+                "line": [
+                  31,
+                  670,
+                  31,
+                  694
+                ]
+              },
+              "deltaPx": 16
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#home",
+            "#lib",
+            "#store",
+            "#queue",
+            "#friends",
+            "#account",
+            "#play",
+            "#favorite0",
+            "#manage",
+            "#invite",
+            "#all",
+            "#recent1",
+            "#recent3",
+            "#recent2",
+            "#recent4",
+            "#allfriends",
+            "#visit0",
+            "#visit1",
+            "#visit2",
+            "#stats"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 5
+          }
+        },
+        "gutter": 0
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#store",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(163, 170, 182)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(163, 170, 182)",
+                "3px none rgb(163, 170, 182)",
+                "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": true,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(247, 248, 250)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(247, 248, 250)",
+                "3px none rgb(247, 248, 250)",
+                "rgba(255, 255, 255, 0.094) 0px 0px 0px 196.686px inset",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#play",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(19, 32, 5)",
+                "rgb(189, 255, 87)",
+                "rgb(19, 32, 5)",
+                "3px none rgb(19, 32, 5)",
+                "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(19, 32, 5)",
+                "rgb(189, 255, 87)",
+                "rgb(19, 32, 5)",
+                "3px none rgb(19, 32, 5)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#favorite0",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 211, 116)",
+                "rgba(255, 255, 255, 0.1)",
+                "rgb(255, 211, 116)",
+                "3px none rgb(255, 211, 116)",
+                "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": true,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(248, 248, 250)",
+                "rgba(255, 255, 255, 0.1)",
+                "rgb(248, 248, 250)",
+                "3px none rgb(248, 248, 250)",
+                "rgba(255, 255, 255, 0.09) 0px 0px 0px 190.535px inset",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#home",
+            "#lib",
+            "#store",
+            "#queue",
+            "#friends",
+            "#account",
+            "#query",
+            "#filter",
+            "#stars",
+            "#open0",
+            "#open1",
+            "#open2",
+            "#open3",
+            "#open4",
+            "#open5",
+            "#open6",
+            "#open7",
+            "#open8",
+            "#open9",
+            "#open10",
+            "#open11",
+            "#open12",
+            "#open13",
+            "#open14",
+            "#open15",
+            "#open16",
+            "#open17",
+            "#play",
+            "#favorite0",
+            "#manage",
+            "#invite",
+            "#all",
+            "#recent1",
+            "#recent3",
+            "#recent2",
+            "#recent4",
+            "#allfriends",
+            "#visit0",
+            "#visit1",
+            "#visit2",
+            "#stats"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 23
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "Время в игре",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 11,
+                "line": [
+                  319,
+                  782,
+                  319,
+                  793
+                ]
+              },
+              "outer": {
+                "boxPx": 32.59,
+                "inkPx": 44,
+                "line": [
+                  319,
+                  803,
+                  319,
+                  847
+                ]
+              },
+              "deltaPx": 33
+            }
+          ],
+          "visibility": []
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#home",
+            "#lib",
+            "#store",
+            "#queue",
+            "#friends",
+            "#account",
+            "#query",
+            "#filter",
+            "#stars",
+            "#open0",
+            "#open1",
+            "#open2",
+            "#open3",
+            "#open4",
+            "#open5",
+            "#open6",
+            "#open7",
+            "#open8",
+            "#open9",
+            "#open10",
+            "#open11",
+            "#open12",
+            "#open13",
+            "#open14",
+            "#open15",
+            "#open16",
+            "#open17",
+            "#play",
+            "#favorite0",
+            "#manage",
+            "#invite",
+            "#all",
+            "#recent1",
+            "#recent3",
+            "#recent2",
+            "#recent4",
+            "#allfriends",
+            "#visit0",
+            "#visit1",
+            "#visit2",
+            "#stats"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 23
+          }
+        },
+        "gutter": 0
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "controls": [
+        "#store",
+        "#play",
+        "#favorite0"
+      ],
+      "spacing": {
+        "background": "#101216",
+        "groups": [
+          {
+            "name": "Время в игре",
+            "axis": "y",
+            "inner": [
+              "#recent1 strong",
+              "#recent1 small"
+            ],
+            "outer": [
+              "#recent1 small",
+              ".social section:first-child h2"
+            ],
+            "minWidth": 961
+          },
+          {
+            "name": "Недавние запуски",
+            "axis": "y",
+            "inner": [
+              "#recent1 strong",
+              "#recent1 small"
+            ],
+            "outer": [
+              "#recent1 small",
+              "#recent2 img"
+            ],
+            "maxWidth": 960
+          }
+        ]
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

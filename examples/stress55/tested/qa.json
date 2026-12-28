@@ -1,0 +1,684 @@
+{
+  "results": [
+    [
+      "beat",
+      "A",
+      1280,
+      6
+    ],
+    [
+      "beat",
+      "A",
+      1440,
+      6
+    ],
+    [
+      "beat",
+      "A",
+      1920,
+      6
+    ],
+    [
+      "beat",
+      "B",
+      1280,
+      6
+    ],
+    [
+      "beat",
+      "B",
+      1440,
+      6
+    ],
+    [
+      "beat",
+      "B",
+      1920,
+      6
+    ],
+    [
+      "beat",
+      "C",
+      1280,
+      6
+    ],
+    [
+      "beat",
+      "C",
+      1440,
+      6
+    ],
+    [
+      "beat",
+      "C",
+      1920,
+      6
+    ],
+    [
+      "crm",
+      "A",
+      1280,
+      4
+    ],
+    [
+      "crm",
+      "A",
+      1440,
+      4
+    ],
+    [
+      "crm",
+      "A",
+      1920,
+      4
+    ],
+    [
+      "crm",
+      "B",
+      1280,
+      4
+    ],
+    [
+      "crm",
+      "B",
+      1440,
+      4
+    ],
+    [
+      "crm",
+      "B",
+      1920,
+      4
+    ],
+    [
+      "crm",
+      "C",
+      1280,
+      4
+    ],
+    [
+      "crm",
+      "C",
+      1440,
+      4
+    ],
+    [
+      "crm",
+      "C",
+      1920,
+      4
+    ],
+    [
+      "cut",
+      "A",
+      1280,
+      7
+    ],
+    [
+      "cut",
+      "A",
+      1440,
+      7
+    ],
+    [
+      "cut",
+      "A",
+      1920,
+      7
+    ],
+    [
+      "cut",
+      "B",
+      1280,
+      7
+    ],
+    [
+      "cut",
+      "B",
+      1440,
+      7
+    ],
+    [
+      "cut",
+      "B",
+      1920,
+      7
+    ],
+    [
+      "cut",
+      "C",
+      1280,
+      7
+    ],
+    [
+      "cut",
+      "C",
+      1440,
+      7
+    ],
+    [
+      "cut",
+      "C",
+      1920,
+      7
+    ],
+    [
+      "fleet",
+      "A",
+      1280,
+      5
+    ],
+    [
+      "fleet",
+      "A",
+      1440,
+      5
+    ],
+    [
+      "fleet",
+      "A",
+      1920,
+      5
+    ],
+    [
+      "fleet",
+      "B",
+      1280,
+      5
+    ],
+    [
+      "fleet",
+      "B",
+      1440,
+      5
+    ],
+    [
+      "fleet",
+      "B",
+      1920,
+      5
+    ],
+    [
+      "fleet",
+      "C",
+      1280,
+      5
+    ],
+    [
+      "fleet",
+      "C",
+      1440,
+      5
+    ],
+    [
+      "fleet",
+      "C",
+      1920,
+      5
+    ],
+    [
+      "flow",
+      "A",
+      1280,
+      6
+    ],
+    [
+      "flow",
+      "A",
+      1440,
+      6
+    ],
+    [
+      "flow",
+      "A",
+      1920,
+      6
+    ],
+    [
+      "flow",
+      "B",
+      1280,
+      6
+    ],
+    [
+      "flow",
+      "B",
+      1440,
+      6
+    ],
+    [
+      "flow",
+      "B",
+      1920,
+      6
+    ],
+    [
+      "flow",
+      "C",
+      1280,
+      6
+    ],
+    [
+      "flow",
+      "C",
+      1440,
+      6
+    ],
+    [
+      "flow",
+      "C",
+      1920,
+      6
+    ],
+    [
+      "trade",
+      "A",
+      1280,
+      4
+    ],
+    [
+      "trade",
+      "A",
+      1440,
+      4
+    ],
+    [
+      "trade",
+      "A",
+      1920,
+      4
+    ],
+    [
+      "trade",
+      "B",
+      1280,
+      4
+    ],
+    [
+      "trade",
+      "B",
+      1440,
+      4
+    ],
+    [
+      "trade",
+      "B",
+      1920,
+      4
+    ],
+    [
+      "trade",
+      "C",
+      1280,
+      4
+    ],
+    [
+      "trade",
+      "C",
+      1440,
+      4
+    ],
+    [
+      "trade",
+      "C",
+      1920,
+      4
+    ]
+  ],
+  "errors": [],
+  "columns": [
+    "project",
+    "variant",
+    "viewport_width",
+    "main_steps"
+  ],
+  "sizes": [
+    "1280x720",
+    "1440x900",
+    "1920x1080"
+  ],
+  "environment": "Desktop Chrome, offline, Playwright",
+  "other_tests": [
+    "Exposure keyboard undo and JSON export",
+    "Node movement and undo, both outcomes",
+    "Insufficient balance, exact balance and release",
+    "CRM no results, bad amount, total and undo",
+    "Reroute, undo and empty state",
+    "Mixer sliders, transport and JSON export",
+    "18 gallery opens, action in each iframe, reload ratings, export scores"
+  ],
+  "steps": {
+    "cut": [
+      {
+        "selector": "#shot1",
+        "expect": "Тропа",
+        "checks": [
+          {
+            "selector": "#now",
+            "text": "Тропа"
+          }
+        ]
+      },
+      {
+        "selector": "#shot4",
+        "expect": "Маяк",
+        "checks": [
+          {
+            "selector": "#now",
+            "text": "Маяк"
+          }
+        ]
+      },
+      {
+        "selector": "#more",
+        "expect": "0,1 EV",
+        "checks": [
+          {
+            "selector": "#ev",
+            "text": "0,1 EV"
+          }
+        ]
+      },
+      {
+        "selector": "#trim",
+        "expect": "7 с",
+        "checks": [
+          {
+            "selector": "#seconds",
+            "text": "7 с"
+          }
+        ]
+      },
+      {
+        "selector": "#export",
+        "expect": "44 с",
+        "checks": [
+          {
+            "selector": "#summary",
+            "text": "44 с"
+          }
+        ]
+      },
+      {
+        "selector": "#back",
+        "expect": "Маяк",
+        "checks": [
+          {
+            "selector": "#now",
+            "text": "Маяк"
+          }
+        ]
+      },
+      {
+        "selector": "#undo",
+        "expect": "8 с",
+        "checks": [
+          {
+            "selector": "#seconds",
+            "text": "8 с"
+          }
+        ]
+      }
+    ],
+    "flow": [
+      {
+        "selector": "#node2",
+        "expect": "Есть почта?",
+        "checks": [
+          {
+            "selector": "#current",
+            "text": "Есть почта?"
+          }
+        ]
+      },
+      {
+        "selector": "#node3",
+        "expect": "Сделка CRM",
+        "checks": [
+          {
+            "selector": "#current",
+            "text": "Сделка CRM"
+          }
+        ]
+      },
+      {
+        "selector": "#fix",
+        "expect": "Адрес найден",
+        "checks": [
+          {
+            "selector": "#mapping",
+            "text": "Адрес найден"
+          }
+        ]
+      },
+      {
+        "selector": "#run",
+        "expect": "Без ошибок",
+        "checks": [
+          {
+            "selector": "#report",
+            "text": "Без ошибок"
+          }
+        ]
+      },
+      {
+        "selector": "#journal",
+        "expect": "Журнал",
+        "checks": [
+          {
+            "selector": "#logtitle",
+            "text": "Журнал"
+          }
+        ]
+      },
+      {
+        "selector": "#logs",
+        "expect": "Сделка CRM",
+        "checks": [
+          {
+            "selector": "#current",
+            "text": "Сделка CRM"
+          }
+        ]
+      }
+    ],
+    "trade": [
+      {
+        "selector": "#asset1",
+        "expect": "Вектор",
+        "checks": [
+          {
+            "selector": "#ticker",
+            "text": "Вектор"
+          }
+        ]
+      },
+      {
+        "selector": "#int2",
+        "expect": "1 ч",
+        "checks": [
+          {
+            "selector": "#interval",
+            "text": "1 ч"
+          }
+        ]
+      },
+      {
+        "selector": "#place",
+        "expect": "Снять",
+        "checks": [
+          {
+            "selector": "#orders",
+            "text": "Снять"
+          }
+        ]
+      },
+      {
+        "selector": "#cancel0",
+        "expect": "Нет заявок",
+        "checks": [
+          {
+            "selector": "#orders",
+            "text": "Нет заявок"
+          }
+        ]
+      }
+    ],
+    "crm": [
+      {
+        "selector": "#deal2",
+        "expect": "Меридиан",
+        "checks": [
+          {
+            "selector": "#active",
+            "text": "Меридиан"
+          }
+        ]
+      },
+      {
+        "selector": "#next",
+        "expect": "Согласование",
+        "checks": [
+          {
+            "selector": "#status",
+            "text": "Согласование"
+          }
+        ]
+      },
+      {
+        "selector": "#commit",
+        "expect": "Изменения сохранены",
+        "checks": [
+          {
+            "selector": "#history",
+            "text": "Изменения сохранены"
+          }
+        ]
+      },
+      {
+        "selector": "#undo",
+        "expect": "Предложение",
+        "checks": [
+          {
+            "selector": "#status",
+            "text": "Предложение"
+          }
+        ]
+      }
+    ],
+    "fleet": [
+      {
+        "selector": "#late",
+        "expect": "Опоздание",
+        "checks": [
+          {
+            "selector": "#info",
+            "text": "Опоздание"
+          }
+        ]
+      },
+      {
+        "selector": "#route",
+        "expect": "Подтвердить",
+        "checks": [
+          {
+            "selector": "#confirm",
+            "text": "Подтвердить"
+          }
+        ]
+      },
+      {
+        "selector": "#confirm",
+        "expect": "14:26",
+        "checks": [
+          {
+            "selector": "#info",
+            "text": "14:26"
+          }
+        ]
+      },
+      {
+        "selector": "#journal",
+        "expect": "Объезд принят",
+        "checks": [
+          {
+            "selector": "#log",
+            "text": "Объезд принят"
+          }
+        ]
+      },
+      {
+        "selector": "#undo",
+        "expect": "Опоздание",
+        "checks": [
+          {
+            "selector": "#info",
+            "text": "Опоздание"
+          }
+        ]
+      }
+    ],
+    "beat": [
+      {
+        "selector": "#track1",
+        "expect": "Малый",
+        "checks": [
+          {
+            "selector": "#voice",
+            "text": "Малый"
+          }
+        ]
+      },
+      {
+        "selector": "#solo1",
+        "expect": "Соло",
+        "checks": [
+          {
+            "selector": "#mode",
+            "text": "Соло"
+          }
+        ]
+      },
+      {
+        "selector": "#faster",
+        "expect": "113",
+        "checks": [
+          {
+            "selector": "#tempo",
+            "text": "113"
+          }
+        ]
+      },
+      {
+        "selector": "#undo",
+        "expect": "112",
+        "checks": [
+          {
+            "selector": "#tempo",
+            "text": "112"
+          }
+        ]
+      },
+      {
+        "selector": "#play",
+        "expect": "Стоп",
+        "checks": [
+          {
+            "selector": "#play",
+            "text": "Стоп"
+          }
+        ]
+      },
+      {
+        "selector": "#play",
+        "expect": "Играть",
+        "checks": [
+          {
+            "selector": "#play",
+            "text": "Играть"
+          }
+        ]
+      }
+    ]
+  }
+}

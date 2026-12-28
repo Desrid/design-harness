@@ -1,0 +1,1841 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "affc2d5f53fbb5a063858a9d1fd966e51f03a8d2669ab6bb762942101ba859d4",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 74
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.6
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 6.9
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.6
+          },
+          {
+            "hex": "#2b4657",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 31.8,
+          "action": 7
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.6549
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          4
+        ],
+        [
+          0,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 204, 64)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 204, 64)",
+          "ink": "rgb(17, 25, 32)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            0,
+            3,
+            11,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 64,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "dd131f416c0c4ef1a6cfaed06a1a8d40d238cf13df2a1117103377d90464666f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 68.2
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 12.5
+          },
+          {
+            "hex": "#325267",
+            "percent": 8.6
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 2.6
+          },
+          {
+            "hex": "#2b4657",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 31.8,
+          "action": 8.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.6549
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          11,
+          4
+        ],
+        [
+          0,
+          2,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 204, 64)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 204, 64)",
+          "ink": "rgb(17, 25, 32)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            0,
+            5,
+            11,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-0",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 74,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "1a896804c02ac7562f692ab549a594f7729f8f4e3fdab0aa2b42cb80f113fe66",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f5f6f5",
+            "percent": 74.6
+          },
+          {
+            "hex": "#356475",
+            "percent": 8.6
+          },
+          {
+            "hex": "#af2e16",
+            "percent": 6.7
+          },
+          {
+            "hex": "#315d6d",
+            "percent": 2.7
+          },
+          {
+            "hex": "#2e5765",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.8,
+          "action": 6.7
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.51,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.1974
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          4
+        ],
+        [
+          0,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(175, 46, 22)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 26,
+        "body": 16,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(175, 46, 22)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            0,
+            3,
+            11,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Golos Text / IBM Plex Sans",
+      "palette": "rgb(245, 246, 245) / rgb(12, 32, 48) / rgb(175, 46, 22)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-2",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "26px",
+      "letterSpacing": "-1.04px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 59,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "89ca5f1804737665d419aef081ff93e8c799a24539e343e01ce1e4b46fd357fd",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "IBM Plex Sans SemiBold",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 75.9
+          },
+          {
+            "hex": "#325267",
+            "percent": 10.3
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 4.5
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.1
+          },
+          {
+            "hex": "#2a4455",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 34.8,
+          "action": 4.2
+        },
+        "titleLines": 1,
+        "type": "\"IBM Plex Sans\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 18.8859
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          8,
+          6
+        ],
+        [
+          9,
+          3,
+          3,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 204, 64)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 53.28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 204, 64)",
+          "ink": "rgb(17, 25, 32)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            0,
+            3,
+            8,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "IBM Plex Sans / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/right-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 163,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "74688216ff2c41f6e61e71baaa908c71f2220f70c21a5f118bbf7816d843d6da",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#111920",
+            "percent": 65.9
+          },
+          {
+            "hex": "#ffcc40",
+            "percent": 14.7
+          },
+          {
+            "hex": "#325267",
+            "percent": 9.9
+          },
+          {
+            "hex": "#2f4d60",
+            "percent": 4.3
+          },
+          {
+            "hex": "#294455",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 34.3,
+          "action": 6.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 11.8,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 18.5867
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          8,
+          6
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(255, 204, 64)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 53.28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(255, 204, 64)",
+          "ink": "rgb(17, 25, 32)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            4,
+            3,
+            8,
+            6
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / IBM Plex Sans",
+      "palette": "rgb(17, 25, 32) / rgb(238, 244, 250) / rgb(255, 204, 64)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-1",
+      "tones": "-/0:neutral/5:neutral/3:1",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 95,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 239,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "1b63257a8cbb09bb7a3804e147ef758d1c56bb48faa91788639bc41aef586c05",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "button": [
+          {
+            "familyName": "IBM Plex Sans SemiBold",
+            "postScriptName": "IBMPlexSans-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBMPlexSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "IBM Plex Sans"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f5f6f5",
+            "percent": 77.1
+          },
+          {
+            "hex": "#356475",
+            "percent": 11.1
+          },
+          {
+            "hex": "#315d6d",
+            "percent": 4.4
+          },
+          {
+            "hex": "#af2e16",
+            "percent": 2
+          },
+          {
+            "hex": "#2e5765",
+            "percent": 0.8
+          }
+        ],
+        "areas": {
+          "title": 1.4,
+          "art": 39.7,
+          "action": 1.5
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.51,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 20.2003
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          11,
+          5
+        ],
+        [
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(175, 46, 22)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 53.28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(175, 46, 22)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "DIV",
+          "role": "Адреса блоков",
+          "box": [
+            0,
+            4,
+            11,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Golos Text / IBM Plex Sans",
+      "palette": "rgb(245, 246, 245) / rgb(12, 32, 48) / rgb(175, 46, 22)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/5:neutral/1:7/2:0",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Площадка 04",
+      "fontSize": "53.28px",
+      "letterSpacing": "-2.1312px",
+      "controls": [
+        {
+          "label": "A01\n1051",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A02",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A03\n1125",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A04\n1162",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A05\n1199",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A06\n1236",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A07",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "A08\n1310",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B01\n1347",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B02\n1384",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B03",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B04",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B05\n1495",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B06\n4812",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B07\n1569",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "B08",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C01",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C02\n1680",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C03\n1717",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C04\n1754",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C05",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C06\n1828",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C07\n1865",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "C08\n1902",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D01",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D02\n1976",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D03\n2013",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D04",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D05\n2087",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D06\n2124",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D07",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "D08\n2198",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Задержан · 1\nB06\nDKU 004812",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    },
+    {
+      "size": "1440x900",
+      "pair": "AB",
+      "matches": [
+        "tones",
+        "swatches"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1290 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "9000e8712bba5925efdcfab039bc57084642163e334031431edddf202ee24e8e",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffef6",
+            "percent": 55.1
+          },
+          {
+            "hex": "#deded9",
+            "percent": 22.6
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 9.1
+          },
+          {
+            "hex": "#221e18",
+            "percent": 7
+          },
+          {
+            "hex": "#17613b",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 0.8,
+          "art": 23.9,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 23.055
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          9,
+          11,
+          13
+        ],
+        [
+          0,
+          2,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(181, 47, 16)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(181, 47, 16)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            0,
+            9,
+            11,
+            13
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nВ работе · 2",
+          "height": 226,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nВ работе · 1",
+          "height": 226,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "39f3fe49ecb258195e9af74048dba29be226dfc55b737170255ce53ecbefc103",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#36273b",
+            "percent": 45.4
+          },
+          {
+            "hex": "#201526",
+            "percent": 23.1
+          },
+          {
+            "hex": "#68416a",
+            "percent": 10.9
+          },
+          {
+            "hex": "#994328",
+            "percent": 8.6
+          },
+          {
+            "hex": "#fff7e2",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 26.9,
+          "action": 9.3
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.59,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.5924
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          11,
+          4
+        ],
+        [
+          0,
+          6,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(153, 67, 40)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(153, 67, 40)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            0,
+            2,
+            11,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Onest / Golos Text",
+      "palette": "rgb(32, 21, 38) / rgb(255, 247, 226) / rgb(153, 67, 40)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/center-1",
+      "tones": "-/1:neutral/5:1/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет",
+          "height": 112,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 87,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "4f17dc3ca42057363ea5582a9d04d3baa4cba42e63a12424a9db2156b15941b5",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fefefe",
+            "percent": 43.8
+          },
+          {
+            "hex": "#eceff5",
+            "percent": 21.9
+          },
+          {
+            "hex": "#cedbff",
+            "percent": 11.1
+          },
+          {
+            "hex": "#183899",
+            "percent": 9.9
+          },
+          {
+            "hex": "#142d76",
+            "percent": 6.9
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 22.7,
+          "action": 10.5
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.17,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.2591
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          9,
+          11,
+          13
+        ],
+        [
+          0,
+          2,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(24, 56, 153)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(24, 56, 153)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            0,
+            9,
+            11,
+            13
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(236, 239, 245) / rgb(20, 45, 118) / rgb(24, 56, 153)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/center-0",
+      "tones": "-/5:neutral/1:7/2:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "28px",
+      "letterSpacing": "-1.12px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе",
+          "height": 113,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 98,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "f0fab003a3314833cfdbf9791ed42f10dc84da07995865e62ffc7d9fad81a69f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#deded9",
+            "percent": 48.9
+          },
+          {
+            "hex": "#fffef6",
+            "percent": 42.8
+          },
+          {
+            "hex": "#b52f10",
+            "percent": 2.9
+          },
+          {
+            "hex": "#221e18",
+            "percent": 1.9
+          },
+          {
+            "hex": "#84837b",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 38.8,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.22,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 35.3174
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          8,
+          7
+        ],
+        [
+          9,
+          2,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(181, 47, 16)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(181, 47, 16)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            0,
+            2,
+            8,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Oswald / Golos Text",
+      "palette": "rgb(222, 222, 217) / rgb(34, 30, 24) / rgb(181, 47, 16)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/4:neutral/1:neutral/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nВ работе · 2",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nВ работе · 1",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nВ работе · 1",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nВ работе · 3",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nВ работе · 1",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nВ работе · 2",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nВ работе · 2",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nВ работе · 2",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "cabd6e195ab4b89f8ff716301982982520dfdc17abff16186b2725e8c78515ad",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Onest",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#36273b",
+            "percent": 52.6
+          },
+          {
+            "hex": "#201526",
+            "percent": 33.2
+          },
+          {
+            "hex": "#68416a",
+            "percent": 5.3
+          },
+          {
+            "hex": "#994328",
+            "percent": 2.8
+          },
+          {
+            "hex": "#ffcf80",
+            "percent": 1.8
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 48.5,
+          "action": 2.9
+        },
+        "titleLines": 1,
+        "type": "Onest",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.59,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 45.3654
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          8,
+          9
+        ],
+        [
+          9,
+          2,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(153, 67, 40)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(153, 67, 40)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            0,
+            2,
+            8,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Onest / Golos Text",
+      "palette": "rgb(32, 21, 38) / rgb(255, 247, 226) / rgb(153, 67, 40)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/-/right-0",
+      "tones": "-/1:neutral/5:1/2:0",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nВ работе · 3",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 109,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "33accb7ba5f91c550c1507ebd6a080a430f05d9a815ed891069e01ee997e8744",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-Bold",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Golos Text"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fefefe",
+            "percent": 47.8
+          },
+          {
+            "hex": "#eceff5",
+            "percent": 35.2
+          },
+          {
+            "hex": "#cedbff",
+            "percent": 5.1
+          },
+          {
+            "hex": "#183899",
+            "percent": 3.7
+          },
+          {
+            "hex": "#e4e7ec",
+            "percent": 3.6
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 45.8,
+          "action": 3.9
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 10.17,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 43.89
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          8,
+          9
+        ],
+        [
+          0,
+          2,
+          3,
+          2
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(24, 56, 153)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 16,
+        "action": 16
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(24, 56, 153)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "SECTION",
+          "role": "Лента чеков",
+          "box": [
+            4,
+            2,
+            8,
+            9
+          ]
+        }
+      ],
+      "layout": "title-left",
+      "typePair": "Literata / Golos Text",
+      "palette": "rgb(236, 239, 245) / rgb(20, 45, 118) / rgb(24, 56, 153)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/-/left-0",
+      "tones": "-/5:neutral/1:7/2:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Раздача",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "Все заказы\n8",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\n4",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n5",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Стол 12\n№48\n19:26 · опоздание 4 мин\n2 Утиные ножки\nТартар\n2 Профитроля\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 8\n№49\n19:32 · через 2 мин\nТреска\nСвёкла\nБезе\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 3\n№50\n19:34 · через 4 мин\n2 Щёчки\nСалат с грушей\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 17\n№51\n19:36 · через 6 мин\nПалтус\n2 Тартара\nПавлова\nВ работе · 3",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 6\n№52\n19:39 · через 9 мин\nУтиная ножка\n2 Безе\nВ работе · 1",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 11\n№53\n19:42 · через 12 мин\nРизотто\n3 Свёклы\nСорбет\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 2\n№54\n19:44 · через 14 мин\n2 Трески\nСевиче\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Стол 4\n№55\n19:48 · через 18 мин\n2 Бурраты\n2 Павловы\nВ работе · 2",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Срок прошёл · 19:26\nСтол 12",
+          "height": 125,
+          "disabled": false
+        },
+        {
+          "label": "Горячий\n2 Утиные ножки\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Холодный\nТартар\nГотово",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Десерты\n2 Профитроля\nГотово?",
+          "height": 75,
+          "disabled": false
+        },
+        {
+          "label": "Выдать заказ",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

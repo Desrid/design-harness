@@ -1,0 +1,212 @@
+<!--NAV-->
+<button class="right" id="toggle">Проба шрифтов</button>
+<button id="restore">Загрузить JSON</button>
+<input hidden id="file" type="file" accept=".json,application/json">
+<button id="download" class="dark">Скачать оценки</button>
+<!--MORE-->
+#layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,29vw,454px);gap:clamp(28px,4vw,70px);margin-top:calc(16px + 1vw)}
+#photo{display:block;width:100%;margin:0;padding:0;border:0;border-radius:0;cursor:zoom-in;background:#eee;overflow:hidden}
+#photo img{display:block;width:100%}
+#count{font-size:14px;font-variant-numeric:tabular-nums}
+#head{margin:24px 0;align-items:baseline;gap:16px}
+#head span{font:400 18px Literata,serif;color:var(--dim)}
+#head a{font-size:14px}
+#strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:18px 0 0}
+#strip button{padding:9px 0 7px;border-radius:0;border:0;border-top:4px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+#strip .rated{border-color:var(--accent)}
+#strip [aria-current=true]{background:#191916;color:white;border-color:#191916}
+#strip .rated[aria-current=true]{border-color:var(--accent)}
+#rating{border-top:1px solid;padding-top:14px;min-width:0}
+#overall{display:grid;grid-template-columns:1fr 1fr 1fr;margin:14px 0 22px;gap:6px}
+#overall button{padding:12px 4px;font-weight:500}
+#overall button[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
+#parts{margin:10px 0 16px}
+.row{display:grid;grid-template-columns:minmax(110px,1fr) 58px 76px 58px;align-items:center;border-top:1px solid var(--line);padding:7px 0;gap:4px}
+.row button{font-size:14px;padding:8px 0;border-color:transparent}
+.row button:not([aria-pressed=true]){color:var(--dim)}
+#rating label{display:block;margin-bottom:8px}
+textarea{width:100%;resize:vertical;min-height:76px;display:block;padding:10px 12px}
+#rating footer{margin:16px 0 12px;gap:8px}
+#next{flex:1}
+#save{display:block;min-height:20px;line-height:1.45}
+#read{margin-top:18px;border-top:1px solid;padding:14px 0}
+#read p{margin:8px 0;font:18px/1.48 Literata,serif;max-width:70ch}
+#info{margin-top:16px;justify-content:space-between}
+#review{margin-top:16px}
+#summary{padding-top:24px}
+#summary h1{margin-bottom:20px}
+#summary button{display:flex;width:100%;align-items:center;text-align:left;gap:18px;border:0;border-radius:0;border-top:1px solid var(--line);padding:12px 0}
+#summary img{width:110px}
+dialog{padding:0;border:0;background:transparent;max-width:96vw;color:white}
+dialog img{max-width:95vw;max-height:84vh;display:block}
+dialog::backdrop{background:#121210e8}
+dialog button{display:block;margin:0 0 12px auto;color:white}
+dialog button:hover{color:black}
+#notice{color:var(--accent);font-size:14px}
+@media(max-width:940px){#layout{grid-template-columns:1fr;gap:24px}#rating{max-width:650px;width:100%;margin:auto}#head{margin:20px 0 16px}#strip{gap:2px;margin-top:12px}#strip button{font-size:12px}#head span{font-size:16px}#summary img{width:72px}}
+@media(max-width:570px){header strong{flex:1}header .muted{display:none}header button{padding:9px;font-size:13px}#restore,#download{flex:1 0 42%}#toggle{border:0}#head{gap:8px}#head h1{width:100%}#head a{margin-left:auto}#layout{margin-top:16px;gap:16px}.row{grid-template-columns:minmax(96px,1fr) 48px 66px 48px;font-size:14px}#info{gap:4px}#info small{font-size:12px}}
+<!--MAIN-->
+<div role="status" id="notice"></div>
+<main id="main">
+<nav id="strip" aria-label="Работы"></nav>
+<div id="page">
+<div class="flex" id="head"><h1 id="name"></h1><span id="title"></span><a class="right" rel="noopener noreferrer" target="_blank" id="url">Открыть оригинал</a></div>
+<div id="layout">
+<section>
+<button id="photo" aria-label="Увеличить работу"><img id="image" alt=""></button>
+<div class="flex" id="info"><small id="credit"></small><small id="count"></small></div>
+<details id="read" hidden><summary>Посмотреть разбор</summary><p id="observe"></p><p id="apply"></p><p id="limit"></p></details>
+</section>
+<section id="rating">
+<h2>Как тебе работа в целом?</h2>
+<div id="overall" role="group" aria-label="Общее впечатление"></div>
+<small>Детали по желанию</small>
+<div id="parts"></div>
+<label for="note">Что зацепило или помешало?</label>
+<textarea id="note" rows="2" maxlength="1500" placeholder="Можно оставить пустым"></textarea>
+<footer><button id="prev">Назад</button><button id="next" class="dark">Дальше</button></footer>
+<small role="status" id="save"></small>
+<button id="review">Все ответы</button>
+</section>
+</div></div>
+<section id="summary" hidden><h1>Твои оценки</h1><p id="stats"></p><div id="rows"></div></section>
+</main>
+<dialog id="large"><button id="close">Закрыть</button><img id="big" alt=""></dialog>
+<!--SCRIPT-->
+<script>
+'use strict'
+const works=__REFERENCES__
+const storageKey='desrid-studies-53-1'
+const labels={yes:'Нравится',mixed:'Спорно',no:'Мимо'}
+const props={composition:'Композиция',type:'Шрифты',color:'Цвет',art:'Графика'}
+const choices={keep:'Да',neutral:'Ровно',avoid:'Нет'}
+let data={},index=0,local=true,damaged=false
+const current=()=>works[index]
+const row=()=>data[current().id]??={id:current().id,aspects:{},note:''}
+const count=()=>Object.values(data).filter(x=>x.overall).length
+const valid=items=>{
+ if(!Array.isArray(items)||items.length>works.length)throw Error()
+ const out={}
+ for(const r of items){
+  if(!r||!works.some(w=>w.id===r.id)||out[r.id]||r.overall!==undefined&&!Object.keys(labels).includes(r.overall)||
+    typeof r.note!=='string'||r.note.length>1500||!r.aspects||Array.isArray(r.aspects)||typeof r.aspects!=='object'||
+    !Object.entries(r.aspects).every(([k,v])=>Object.keys(props).includes(k)&&Object.keys(choices).includes(v)))throw Error()
+  out[r.id]={id:r.id,overall:r.overall,aspects:r.aspects,note:r.note}
+ }
+ return out
+}
+try{
+ const saved=JSON.parse(localStorage.getItem(storageKey)||'null')
+ if(saved){data=valid(saved.items);index=works.findIndex(x=>x.id===saved.current);if(index<0)index=0}
+}catch{local=false;damaged=true}
+function persist(){
+ if(damaged)return
+ try{
+  const value=JSON.stringify({current:current().id,items:Object.values(data)})
+  localStorage.setItem(storageKey,value)
+  local=localStorage.getItem(storageKey)===value
+ }catch{local=false}
+}
+function report(){
+ const draft=!row().overall&&(row().note||Object.keys(row().aspects).length)
+ $('next').textContent=index===works.length-1?'К итогам':row().overall||draft?'Дальше':'Пропустить'
+ $('save').textContent=local?'Сохранено в этом браузере. Для переноса скачай JSON.':'Автосохранение недоступно. Скачай оценки перед закрытием.'
+ if(draft)$('save').textContent='Черновик. Для зачёта выбери впечатление вверху. '+$('save').textContent
+ $('count').textContent='Оценено '+count()+' из '+works.length
+ $('download').disabled=!Object.values(data).some(r=>r.overall||r.note||Object.keys(r.aspects).length)
+ ;[...$('strip').children].forEach((el,i)=>{
+  const rated=data[works[i].id]?.overall
+  el.classList.toggle('rated',!!rated)
+  el.setAttribute('aria-current',i===index&&!$('page').hidden)
+  el.setAttribute('aria-label',works[i].name+(rated?' · '+labels[rated]:''))
+ })
+}
+function btn(parent,name,handler){
+ const b=document.createElement('button')
+ b.textContent=name;b.onclick=handler;parent.append(b);return b
+}
+works.forEach((w,i)=>btn($('strip'),String(i+1).padStart(2,'0'),()=>show(i)))
+function group(parent,opts,part){
+ for(const [key,name] of Object.entries(opts)){
+  const b=btn(parent,name,()=>{
+   const r=row(),target=part?r.aspects:r,prop=part||'overall'
+   if(target[prop]===key)delete target[prop];else target[prop]=key
+   $('notice').textContent='';persist();mark()
+  })
+  b.dataset.field=part||'';b.dataset.key=key
+ }
+}
+group($('overall'),labels)
+for(const [part,text] of Object.entries(props)){
+ const el=document.createElement('div')
+ el.className='row';el.setAttribute('role','group');el.setAttribute('aria-label',text)
+ const label=document.createElement('span');label.textContent=text;el.append(label)
+ group(el,choices,part);$('parts').append(el)
+}
+function mark(){
+ const r=row()
+ for(const b of document.querySelectorAll('button[data-key]')){
+  const v=b.dataset.field?r.aspects[b.dataset.field]:r.overall
+  b.setAttribute('aria-pressed',v===b.dataset.key)
+ }
+ $('read').hidden=!r.overall
+ if(!r.overall)$('read').open=false
+ report()
+}
+function show(i,scroll=true){
+ index=i;const w=current()
+ $('page').hidden=false;$('summary').hidden=true
+ for(const key of ['name','title','observe','apply','limit'])$(key).textContent=w[key]
+ $('url').href=w.url;$('image').src=w.picture;$('image').alt=w.name+' · '+w.title
+ $('credit').textContent='Фрагмент · '+w.name
+ $('prev').disabled=i===0;$('read').open=false;$('note').value=row().note
+ persist();mark()
+ if(scroll)window.scrollTo(0,0)
+}
+$('note').oninput=()=>{row().note=$('note').value;$('notice').textContent='';persist();report()}
+$('prev').onclick=()=>show(index-1)
+$('next').onclick=()=>index===works.length-1?summary():show(index+1)
+$('photo').onclick=()=>{$('big').src=current().picture;$('big').alt=$('image').alt;$('large').showModal()}
+$('large').onclick=()=>$('large').close()
+function summary(){
+ $('page').hidden=true;$('summary').hidden=false;$('rows').replaceChildren()
+ $('stats').textContent='Оценено '+count()+' из '+works.length+'. Скачай JSON и пришли его в чат. Можно вернуться к любой работе.'
+ works.forEach((w,i)=>{
+  const r=data[w.id],b=btn($('rows'),w.name,()=>show(i)),img=new Image()
+  img.src=w.picture;img.alt='';b.prepend(img)
+  const v=document.createElement('span');v.className='right';v.textContent=labels[r?.overall]||(r&&(r.note||Object.keys(r.aspects).length)?'Черновик':'Без оценки');b.append(v)
+ })
+ report();window.scrollTo(0,0)
+}
+$('review').onclick=summary
+$('lab').hidden=true
+$('toggle').onclick=()=>{
+ $('lab').hidden=!$('lab').hidden;$('main').hidden=!$('lab').hidden
+ $('toggle').textContent=$('lab').hidden?'Проба шрифтов':'Вернуться к работам'
+ window.scrollTo(0,0)
+}
+$('download').onclick=()=>{
+ const items=Object.values(data).filter(x=>x.overall),drafts=Object.values(data).filter(x=>!x.overall&&(x.note||Object.keys(x.aspects).length))
+ const blob=new Blob([JSON.stringify({schema:'desrid-taste/1',items,drafts},null,2)],{type:'application/json'})
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='desrid-votes-5.3.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ $('notice').textContent='В файле '+items.length+' оценок и '+drafts.length+' черновиков. Для учёта черновика выбери общее впечатление.'
+}
+$('restore').onclick=()=>$('file').click()
+$('file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ try{
+  if(file.size>500000)throw Error()
+  const d=JSON.parse(await file.text())
+  if(d.schema!=='desrid-taste/1'||!Array.isArray(d.items)||!d.items.every(x=>x.overall)||!Array.isArray(d.drafts||[])||(d.drafts||[]).some(x=>x.overall))throw Error()
+  const restored=valid([...d.items,...(d.drafts||[])])
+  if(!Object.keys(restored).length)throw Error()
+  if(Object.keys(restored).some(id=>data[id]&&(data[id].overall||data[id].note||Object.keys(data[id].aspects).length))&&!confirm('Заменить совпадающие ответы оценками из файла?'))return
+  Object.assign(data,restored)
+  if($('main').hidden)$('toggle').click()
+  show(Math.max(0,works.findIndex(w=>!data[w.id]?.overall)))
+  $('notice').textContent='Загружено работ · '+Object.keys(restored).length
+ }catch{$('notice').textContent='Не удалось загрузить файл оценок 5.3. Текущие ответы сохранены.'}
+ finally{e.target.value=''}
+}
+show(index,false)
+</script>

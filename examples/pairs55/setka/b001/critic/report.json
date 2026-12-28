@@ -1,0 +1,1732 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "6c83a119f57c117cee1cf4b85dd4a1c27bb1084409f815b032d6bf8afdeb794e",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ed",
+            "percent": 57.1
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 20
+          },
+          {
+            "hex": "#d93815",
+            "percent": 7.7
+          },
+          {
+            "hex": "#cec8bd",
+            "percent": 5.6
+          },
+          {
+            "hex": "#231c17",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 0.9,
+          "art": 15.1,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 15.4624
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          2
+        ],
+        [
+          0,
+          5,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(239, 233, 221)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22.62,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(239, 233, 221)",
+          "ink": "rgb(34, 28, 22)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            0,
+            0,
+            12,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(239, 233, 221)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-1",
+      "tones": "-/5:neutral/1:neutral/5:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "129de569cd7b94ec9ac168fa3ecc171ac16be71767e0ce081ee31867530903ad",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#092c24",
+            "percent": 54.2
+          },
+          {
+            "hex": "#194839",
+            "percent": 20.1
+          },
+          {
+            "hex": "#11533d",
+            "percent": 8.4
+          },
+          {
+            "hex": "#32544b",
+            "percent": 5.6
+          },
+          {
+            "hex": "#fef6e7",
+            "percent": 3
+          }
+        ],
+        "areas": {
+          "title": 1.4,
+          "art": 15.1,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.98,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 17.939
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          2
+        ],
+        [
+          0,
+          5,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(25, 72, 57)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22.62,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(25, 72, 57)",
+          "ink": "rgb(255, 251, 234)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            0,
+            0,
+            12,
+            2
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(9, 44, 36) / rgb(255, 251, 234) / rgb(25, 72, 57)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-1",
+      "tones": "-/1:6/5:2/1:5",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "f73cd8a9706e95febfb091aa8d156466fd76ca67a96e0cc862c13649c784a81a",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f0f3e7",
+            "percent": 62.3
+          },
+          {
+            "hex": "#dde6d9",
+            "percent": 20.3
+          },
+          {
+            "hex": "#c5c5b8",
+            "percent": 5.6
+          },
+          {
+            "hex": "#123b32",
+            "percent": 1.3
+          },
+          {
+            "hex": "#081a17",
+            "percent": 1
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 12,
+          "action": 1.4
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.66,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 7.0941
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          5,
+          3,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(221, 230, 217)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 22.62,
+        "body": 16,
+        "action": 17
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(221, 230, 217)",
+          "ink": "rgb(18, 59, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            0,
+            0,
+            12,
+            1
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(240, 243, 231) / rgb(18, 59, 50) / rgb(221, 230, 217)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-0/left-1",
+      "tones": "-/5:neutral/1:6/4:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "22.62px",
+      "letterSpacing": "-0.9048px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "954040b183b6f66456e4948a7caba35f6e47368a532197ad943ba47751903619",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fcf7ec",
+            "percent": 62
+          },
+          {
+            "hex": "#d93815",
+            "percent": 20.6
+          },
+          {
+            "hex": "#efe9dd",
+            "percent": 8.3
+          },
+          {
+            "hex": "#221c16",
+            "percent": 0.7
+          },
+          {
+            "hex": "#cec8bd",
+            "percent": 0.6
+          }
+        ],
+        "areas": {
+          "title": 1.3,
+          "art": 31.7,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 13.94,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 27.6667
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          4,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          12,
+          4
+        ],
+        [
+          3,
+          6,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(239, 233, 221)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 54.72,
+        "body": 16,
+        "action": 21.6
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(239, 233, 221)",
+          "ink": "rgb(34, 28, 22)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            0,
+            0,
+            12,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(252, 247, 237) / rgb(34, 28, 22) / rgb(239, 233, 221)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-1/right-0/left-1",
+      "tones": "-/5:neutral/1:neutral/5:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "3dea37857dfef77cbcbf5f2e8590d3053bd915937f317cee85d3da6e5267f84b",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#092c24",
+            "percent": 58.4
+          },
+          {
+            "hex": "#11533d",
+            "percent": 17.3
+          },
+          {
+            "hex": "#194839",
+            "percent": 9.7
+          },
+          {
+            "hex": "#fff7e7",
+            "percent": 1.9
+          },
+          {
+            "hex": "#b5c904",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.6,
+          "art": 29.7,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.98,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 30.6498
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          4,
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          12
+        ],
+        [
+          5,
+          5,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(25, 72, 57)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 47.52,
+        "body": 16,
+        "action": 21.6
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(25, 72, 57)",
+          "ink": "rgb(255, 251, 234)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            0,
+            0,
+            4,
+            12
+          ]
+        }
+      ],
+      "layout": "title-center/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(9, 44, 36) / rgb(255, 251, 234) / rgb(25, 72, 57)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-1/center-1",
+      "tones": "-/1:6/5:2/1:5",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "47.52px",
+      "letterSpacing": "-1.9008px",
+      "controls": [
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 60,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 60,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "fe131e1f7413251b09560c9e76856e341c1a283fd941520b16868e71418dd83c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 32
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f0f3e7",
+            "percent": 71.8
+          },
+          {
+            "hex": "#dde6d9",
+            "percent": 8.4
+          },
+          {
+            "hex": "#123b32",
+            "percent": 2.9
+          },
+          {
+            "hex": "#081715",
+            "percent": 1.3
+          },
+          {
+            "hex": "#668aa8",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 27.9,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 9.66,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 16.915
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          1,
+          5,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          10,
+          4
+        ],
+        [
+          3,
+          7,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(221, 230, 217)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 54.72,
+        "body": 16,
+        "action": 21.6
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(221, 230, 217)",
+          "ink": "rgb(18, 59, 50)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Большой теннис",
+          "box": [
+            1,
+            1,
+            10,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(240, 243, 231) / rgb(18, 59, 50) / rgb(221, 230, 217)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-1/right-0/left-1",
+      "tones": "-/5:neutral/1:6/4:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Запись на корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.1888px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Тарифы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Пн, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "10:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "11:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "12:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "14:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "15:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 62,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Записаться",
+          "height": 54,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

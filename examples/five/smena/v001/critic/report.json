@@ -1,0 +1,1711 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 55.7
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 26.5
+          },
+          {
+            "hex": "#241b17",
+            "percent": 7.6
+          },
+          {
+            "hex": "#eceae7",
+            "percent": 0.6
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.4
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 1 200 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 47.3
+          },
+          {
+            "hex": "#fdfdfc",
+            "percent": 35.1
+          },
+          {
+            "hex": "#241b17",
+            "percent": 6.8
+          },
+          {
+            "hex": "#eceae7",
+            "percent": 0.8
+          },
+          {
+            "hex": "#47403c",
+            "percent": 0.7
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#lotname",
+            "text": "Гуджи"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Эфиопия · Гуджи"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 55.9
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 26.5
+          },
+          {
+            "hex": "#241b17",
+            "percent": 7
+          },
+          {
+            "hex": "#eceae7",
+            "percent": 0.6
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.5
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#add",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В корзину · 4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (1)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 35.1
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 34.5
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 15
+          },
+          {
+            "hex": "#131113",
+            "percent": 6.1
+          },
+          {
+            "hex": "#241b17",
+            "percent": 5.1
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (2)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 35
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 34.5
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 15
+          },
+          {
+            "hex": "#131113",
+            "percent": 6
+          },
+          {
+            "hex": "#241b17",
+            "percent": 5.1
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "8 400"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n8 400 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-center/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/left-0/center-2",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "16px",
+      "letterSpacing": "-0.64px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 111,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "К выбору кофе",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 51.1
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 15.7
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 14.4
+          },
+          {
+            "hex": "#131113",
+            "percent": 7.3
+          },
+          {
+            "hex": "#241b17",
+            "percent": 5.2
+          }
+        ],
+        "areas": {
+          "title": 1.7,
+          "art": 44.2,
+          "action": 5.9
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#empty",
+            "text": "Корзина пуста"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Корзина пуста"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 890 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 54.7
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 35.7
+          },
+          {
+            "hex": "#241b17",
+            "percent": 3.2
+          },
+          {
+            "hex": "#ebe9e6",
+            "percent": 0.3
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 1 200 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 45.7
+          },
+          {
+            "hex": "#fdfdfc",
+            "percent": 44.9
+          },
+          {
+            "hex": "#241b17",
+            "percent": 2.8
+          },
+          {
+            "hex": "#47403c",
+            "percent": 0.3
+          },
+          {
+            "hex": "#ebe9e6",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#lotname",
+            "text": "Гуджи"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Эфиопия · Гуджи"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f7f5ef",
+            "percent": 54.8
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 35.7
+          },
+          {
+            "hex": "#241b17",
+            "percent": 2.9
+          },
+          {
+            "hex": "#ebe9e6",
+            "percent": 0.3
+          },
+          {
+            "hex": "#bab9b8",
+            "percent": 0.3
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#add",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В корзину · 4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (1)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 47.5
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 29.3
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 12.8
+          },
+          {
+            "hex": "#131313",
+            "percent": 2.8
+          },
+          {
+            "hex": "#241b17",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (2)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 47.5
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 29.3
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 12.8
+          },
+          {
+            "hex": "#131313",
+            "percent": 2.8
+          },
+          {
+            "hex": "#241b17",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "8 400"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n8 400 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(247, 245, 239) / rgb(34, 28, 23) / rgb(36, 27, 23)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/-/right-1",
+      "tones": "-/5:neutral/1:neutral/1:neutral",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Кофе в зёрнах",
+      "fontSize": "30px",
+      "letterSpacing": "-1.2px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ / 01\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ / 02\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ / 03\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 206,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину · 4 200 ₽",
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "К выбору кофе",
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#68696a",
+            "percent": 50.6
+          },
+          {
+            "hex": "#6b6d70",
+            "percent": 32.9
+          },
+          {
+            "hex": "#ffffff",
+            "percent": 5.9
+          },
+          {
+            "hex": "#131313",
+            "percent": 3.2
+          },
+          {
+            "hex": "#241b17",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 0.4,
+          "art": 51,
+          "action": 2.1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.88,
+            "target": 4.5
+          }
+        ]
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#empty",
+            "text": "Корзина пуста"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Корзина пуста"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-Medium",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 44,
+      "box": {
+        "x": 0,
+        "y": 100,
+        "width": 390,
+        "height": 373.25
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 51,
+      "box": {
+        "x": 0,
+        "y": 94,
+        "width": 820.796875,
+        "height": 806
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true
+}

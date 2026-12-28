@@ -1,0 +1,1313 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "390x844",
+      "image": "A-390x844.png",
+      "imageHash": "cf048751b9489322ecec37315dc4f4a8b22608c34d4e2514ab29e8bcd433eb9f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#123c32",
+            "percent": 66.8
+          },
+          {
+            "hex": "#264d44",
+            "percent": 4.9
+          },
+          {
+            "hex": "#091715",
+            "percent": 2.8
+          },
+          {
+            "hex": "#fefffe",
+            "percent": 2.3
+          },
+          {
+            "hex": "#d5fe45",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 3.3,
+          "art": 22.5,
+          "action": 5.5
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.4386
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          4,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          11,
+          3
+        ],
+        [
+          0,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            0,
+            1,
+            11,
+            3
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(18, 60, 50) / rgb(255, 255, 255) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-1/center-0/center-2",
+      "tones": "-/1:6/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "28px",
+      "letterSpacing": "-1.4px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 50,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "390x844",
+      "image": "B-390x844.png",
+      "imageHash": "3ec97da32c71c0dcf0204e50594bd6d145b1e03a39636374138584e4080c41fe",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#133b9b",
+            "percent": 67
+          },
+          {
+            "hex": "#274ca4",
+            "percent": 4.9
+          },
+          {
+            "hex": "#091715",
+            "percent": 2.7
+          },
+          {
+            "hex": "#fefffe",
+            "percent": 2.2
+          },
+          {
+            "hex": "#d5fe45",
+            "percent": 1.9
+          }
+        ],
+        "areas": {
+          "title": 3.3,
+          "art": 22.5,
+          "action": 5.5
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.5137
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          4,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          11,
+          3
+        ],
+        [
+          0,
+          8,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            0,
+            1,
+            11,
+            3
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(19, 59, 155) / rgb(255, 255, 255) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-1/center-0/center-2",
+      "tones": "-/2:7/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "28px",
+      "letterSpacing": "-1.4px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 50,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "390x844",
+      "image": "C-390x844.png",
+      "imageHash": "4d2b99a5bc602750b844fe179c24963ec5e45e9bcfe11c75ae5130cdd339afa1",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f8f1",
+            "percent": 73.1
+          },
+          {
+            "hex": "#091715",
+            "percent": 2.8
+          },
+          {
+            "hex": "#163f9a",
+            "percent": 1.9
+          },
+          {
+            "hex": "#141b15",
+            "percent": 1.2
+          },
+          {
+            "hex": "#113966",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 3.3,
+          "art": 22.5,
+          "action": 5.5
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.4751
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          1,
+          11,
+          3
+        ],
+        [
+          0,
+          9,
+          11,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 28,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(17, 57, 102)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            0,
+            1,
+            11,
+            3
+          ]
+        }
+      ],
+      "layout": "title-center/art-center",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(249, 248, 241) / rgb(17, 57, 102) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-1/center-0/center-2",
+      "tones": "-/5:neutral/1:7/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "28px",
+      "letterSpacing": "-1.4px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 46,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 50,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "24cad6d76111abb74967f64ab92e7231d34ecabbf9df3cd71f606948c5a30da9",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#123c32",
+            "percent": 59.6
+          },
+          {
+            "hex": "#091715",
+            "percent": 4.3
+          },
+          {
+            "hex": "#264d44",
+            "percent": 2.4
+          },
+          {
+            "hex": "#141b15",
+            "percent": 1.7
+          },
+          {
+            "hex": "#feffff",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 2.6,
+          "art": 35.4,
+          "action": 2.5
+        },
+        "titleLines": 1,
+        "type": "Unbounded",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 35.2784
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          7,
+          3,
+          5,
+          1
+        ],
+        [
+          0,
+          2,
+          6,
+          9
+        ],
+        [
+          7,
+          9,
+          5,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 54.72,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            0,
+            2,
+            6,
+            9
+          ]
+        }
+      ],
+      "layout": "title-right/art-left",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(18, 60, 50) / rgb(255, 255, 255) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [],
+      "zones": "right-0/left-1/right-2",
+      "tones": "-/1:6/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "54.72px",
+      "letterSpacing": "-2.736px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 58,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "cd803aa1d28ea43abb168a3e9f1591120094a15606829edbe93c8c140e7f9284",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Oswald",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#133b9b",
+            "percent": 72.8
+          },
+          {
+            "hex": "#274ca4",
+            "percent": 2.1
+          },
+          {
+            "hex": "#668aa8",
+            "percent": 2
+          },
+          {
+            "hex": "#fefeff",
+            "percent": 1.7
+          },
+          {
+            "hex": "#081715",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 3.1,
+          "art": 22.1,
+          "action": 2.3
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 22.0833
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          2,
+          5,
+          4,
+          1
+        ],
+        [
+          2,
+          1,
+          9,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 72,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            2,
+            1,
+            9,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(19, 59, 155) / rgb(255, 255, 255) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/right-1",
+      "tones": "-/2:7/5:neutral/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "72px",
+      "letterSpacing": "-3.6px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 58,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "7a696bb73e5f4f10e352d9bb3f901c3a33a67dd7bc9d853dccb3983a93222560",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f8f1",
+            "percent": 72.8
+          },
+          {
+            "hex": "#091714",
+            "percent": 3.1
+          },
+          {
+            "hex": "#141b15",
+            "percent": 1.2
+          },
+          {
+            "hex": "#163f9a",
+            "percent": 0.9
+          },
+          {
+            "hex": "#192518",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 2.7,
+          "art": 27.1,
+          "action": 2.5
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\"",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.2615
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          3,
+          5,
+          1
+        ],
+        [
+          6,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          9,
+          5,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgba(255, 255, 255, 0.086)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 57.6,
+        "body": 16,
+        "action": 18
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgba(255, 255, 255, 0.086)",
+          "ink": "rgb(17, 57, 102)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "FIGURE",
+          "role": "Расположение кортов",
+          "box": [
+            6,
+            3,
+            6,
+            7
+          ]
+        }
+      ],
+      "layout": "title-left/art-right",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(249, 248, 241) / rgb(17, 57, 102) / rgba(255, 255, 255, 0.086)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "split"
+        }
+      ],
+      "zones": "left-0/right-1/left-2",
+      "tones": "-/5:neutral/1:7/-",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Выберите корт",
+      "fontSize": "57.6px",
+      "letterSpacing": "-2.88px",
+      "controls": [
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "01",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "02",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "03",
+          "height": 74,
+          "disabled": false
+        },
+        {
+          "label": "Пт, 12 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Сб, 13 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Вс, 14 июня",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "10:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "11:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "12:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "13:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "14:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "15:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "16:00",
+          "height": 56,
+          "disabled": true
+        },
+        {
+          "label": "17:00",
+          "height": 56,
+          "disabled": false
+        },
+        {
+          "label": "Выберите время",
+          "height": 58,
+          "disabled": true
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [
+    {
+      "size": "390x844",
+      "pair": "AB",
+      "matches": [
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "AC",
+      "matches": [
+        "swatches",
+        "geometry"
+      ]
+    },
+    {
+      "size": "390x844",
+      "pair": "BC",
+      "matches": [
+        "swatches",
+        "geometry"
+      ]
+    }
+  ],
+  "errors": []
+}

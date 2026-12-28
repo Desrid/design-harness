@@ -1,0 +1,22 @@
+{
+  "id": "bc7b3122a9d18c9947e8",
+  "hashes": {
+    "direction.json": "c13c3cd430190282a0fc1115b8b371baea0e875f4f3bfd572bc1c502e1a9507d",
+    "critic/1440x900-0.png": "4694542d3b667e61691ebae5cca5f5efa222bb17ebcb892be6265bebaba06635",
+    "critic/1440x900-1.png": "502880d6f331279044a2528948086d254737de0e52c832095c4dc8adc7a522d0",
+    "critic/1440x900-2.png": "779fb785478a6e78a776dc389ebc36e88be2ced01eef98abfb567c2823851f76",
+    "critic/1440x900-3.png": "24869285a7403cffd2c570eaa57c56e0c02ee8abea76abdfad09b72c3119a0d3",
+    "critic/1440x900-4.png": "97a023edccad0b59103e30b5dbcfa0fd6690a4d904ba40a1bc44fcc98af31f84",
+    "critic/1440x900-outside.png": "c308f239e6d586556550e86e68fdb4d61e0d54c922444a98d353c3aa8bf8f586",
+    "critic/390x844-0.png": "e32d9f266aa872450cbab8c97970a99d251b1d0981c9c5893dc20000440c04f2",
+    "critic/390x844-1.png": "42d2b026559443111877586dba9087d6eabedddd4d35f2585b17f32f248d8997",
+    "critic/390x844-2.png": "ad79e81f2d6d113dacd9607f1587cb60944a22ce34c61a0053ecbb8128b3d8ed",
+    "critic/390x844-3.png": "a15edf6e614f58de791bdcea5ea1c4093719802bea3d34a738f4af6712c6766d",
+    "critic/390x844-4.png": "35886b0bb1cb5bd757904cc2eae78f732d3207d03c94b34a8cbe966920a65d42",
+    "critic/390x844-outside.png": "e04c08a46db305bd6e9261fa41344bba86fb8c90cefe80c88479f5a314977c6f",
+    "critic/brief.json": "def0cbded74a3c2b9d385be05e3614d25e05e9ed9ab21893473f871c5c4f246c",
+    "critic/report.json": "6894821b76f7e66b0a08130bdb9ebb491f60a04d7bb119c90d5ba74546202a1d"
+  },
+  "source": "4d2d5186c790acb3dceaa0c7ba5600a42311fdbb5376e0de2aedcb32e395145a",
+  "change": "Плавная маска по фактической ширине вертикального снимка для глав 2 и 3 на десктопе"
+}

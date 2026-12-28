@@ -1,0 +1,97 @@
+[
+  {
+    "project": "folio",
+    "original": [
+      "audit",
+      "editor"
+    ],
+    "replace_check_with_compare": [
+      "fix",
+      "editor"
+    ],
+    "with_explicit_create_prefix": [
+      "audit",
+      "editor"
+    ],
+    "run_with_mode_new": [
+      "new",
+      "editor"
+    ]
+  },
+  {
+    "project": "hall",
+    "original": [
+      "audit",
+      "product"
+    ],
+    "replace_check_with_compare": [
+      "fix",
+      "product"
+    ],
+    "with_explicit_create_prefix": [
+      "audit",
+      "product"
+    ],
+    "run_with_mode_new": [
+      "new",
+      "product"
+    ]
+  },
+  {
+    "project": "pass",
+    "original": [
+      "audit",
+      "dashboard"
+    ],
+    "replace_check_with_compare": [
+      "audit",
+      "dashboard"
+    ],
+    "with_explicit_create_prefix": [
+      "new",
+      "dashboard"
+    ],
+    "run_with_mode_new": [
+      "new",
+      "dashboard"
+    ]
+  },
+  {
+    "project": "rail",
+    "original": [
+      "audit",
+      "dashboard"
+    ],
+    "replace_check_with_compare": [
+      "audit",
+      "dashboard"
+    ],
+    "with_explicit_create_prefix": [
+      "audit",
+      "dashboard"
+    ],
+    "run_with_mode_new": [
+      "new",
+      "dashboard"
+    ]
+  },
+  {
+    "project": "watt",
+    "original": [
+      "audit",
+      "dashboard"
+    ],
+    "replace_check_with_compare": [
+      "audit",
+      "dashboard"
+    ],
+    "with_explicit_create_prefix": [
+      "audit",
+      "dashboard"
+    ],
+    "run_with_mode_new": [
+      "new",
+      "dashboard"
+    ]
+  }
+]

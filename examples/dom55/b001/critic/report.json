@@ -1,0 +1,1672 @@
+{
+  "states": [
+    {
+      "letter": "A",
+      "size": "1280x800",
+      "image": "A-1280x800.png",
+      "imageHash": "566bae206caae1200d44638b43fa6107fec0a3abb198e1e03cc80f81a4444a0c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f9f8",
+            "percent": 67
+          },
+          {
+            "hex": "#fff2de",
+            "percent": 2.1
+          },
+          {
+            "hex": "#baa38a",
+            "percent": 1.6
+          },
+          {
+            "hex": "#b49d84",
+            "percent": 1.5
+          },
+          {
+            "hex": "#2858ea",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 36.6,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 5.72,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 24.7123
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          7,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(40, 88, 234)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(40, 88, 234)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            1,
+            3,
+            7,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(246, 247, 249) / rgb(29, 38, 52) / rgb(40, 88, 234)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/center-0",
+      "tones": "-/5:neutral/1:7/3:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 66,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 66,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1280x800",
+      "image": "B-1280x800.png",
+      "imageHash": "7a78a3bb49ed20ab404ef152902af0a42b8f12d22b99dc3675d161dd545ff5c6",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f0ede5",
+            "percent": 30.7
+          },
+          {
+            "hex": "#153b32",
+            "percent": 21.2
+          },
+          {
+            "hex": "#fefefe",
+            "percent": 10.6
+          },
+          {
+            "hex": "#efece4",
+            "percent": 8
+          },
+          {
+            "hex": "#33574c",
+            "percent": 2.6
+          }
+        ],
+        "areas": {
+          "title": 1.1,
+          "art": 31,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.27,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 20.6482
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          9,
+          1,
+          3,
+          1
+        ],
+        [
+          4,
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(17, 109, 87)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(17, 109, 87)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            4,
+            4,
+            6,
+            7
+          ]
+        }
+      ],
+      "layout": "title-right/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(240, 237, 229) / rgb(23, 46, 40) / rgb(17, 109, 87)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "right-0/right-1/left-0",
+      "tones": "-/5:neutral/1:5/1:6",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "36px",
+      "letterSpacing": "-1.44px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 66,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 66,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1280x800",
+      "image": "C-1280x800.png",
+      "imageHash": "5b4c2940c41151accf7e8261875898279816fa879f7152e072b993031931881f",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fefefe",
+            "percent": 69
+          },
+          {
+            "hex": "#eef0f6",
+            "percent": 13.7
+          },
+          {
+            "hex": "#f1eeff",
+            "percent": 3.8
+          },
+          {
+            "hex": "#fff2de",
+            "percent": 2.2
+          },
+          {
+            "hex": "#5342be",
+            "percent": 1.1
+          }
+        ],
+        "areas": {
+          "title": 1.2,
+          "art": 9.9,
+          "action": 0.6
+        },
+        "titleLines": 1,
+        "type": "Unbounded, Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.26,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 6.4665
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          7,
+          4,
+          4
+        ],
+        [
+          7,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(83, 66, 190)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(83, 66, 190)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            3,
+            7,
+            4,
+            4
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(238, 240, 246) / rgb(32, 35, 57) / rgb(83, 66, 190)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/center-2/center-0",
+      "tones": "-/5:neutral/1:8/3:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5° · 46 %\n75 %\n490 Вт",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22° · 52 %\n60 %\n1,32 кВт",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5° · 44 %\nВыкл.\n0 Вт",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24° · 58 %\nВыкл.\n24 Вт",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "23,5°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "22°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "21,5°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "24°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 68,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 66,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 66,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "A",
+      "size": "1440x900",
+      "image": "A-1440x900.png",
+      "imageHash": "045e0e0e4907c3f0dd8ea1d801de794d5976fcb2a277b361f7717b2851ec825c",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Golos Text",
+            "postScriptName": "Golos-Text-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Golos Text",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f9f9f8",
+            "percent": 67.5
+          },
+          {
+            "hex": "#fff2de",
+            "percent": 2
+          },
+          {
+            "hex": "#b9a38a",
+            "percent": 1.7
+          },
+          {
+            "hex": "#b49d84",
+            "percent": 1.5
+          },
+          {
+            "hex": "#d9c8b7",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 36.8,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "\"Golos Text\", Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 5.72,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 25.281
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          7,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(40, 88, 234)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 40,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(40, 88, 234)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            1,
+            3,
+            7,
+            8
+          ]
+        }
+      ],
+      "layout": "title-left/art-left",
+      "typePair": "Golos Text / Onest",
+      "palette": "rgb(246, 247, 249) / rgb(29, 38, 52) / rgb(40, 88, 234)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/left-1/right-0",
+      "tones": "-/5:neutral/1:7/3:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "40px",
+      "letterSpacing": "-1.6px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 70,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "B",
+      "size": "1440x900",
+      "image": "B-1440x900.png",
+      "imageHash": "00ae053f6157579612c21712beba2021bc0d5e69850de209e52ea6fb58b962ce",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Literata",
+            "postScriptName": "Literata-Medium",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Literata",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#f0ede5",
+            "percent": 28.6
+          },
+          {
+            "hex": "#153b32",
+            "percent": 19.3
+          },
+          {
+            "hex": "#fefefe",
+            "percent": 10.7
+          },
+          {
+            "hex": "#efece4",
+            "percent": 9.2
+          },
+          {
+            "hex": "#33574c",
+            "percent": 2.1
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 36.3,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Literata, Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 6.27,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 24.9333
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          9,
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          7,
+          7
+        ],
+        [
+          4,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(17, 109, 87)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 40,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(17, 109, 87)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            4,
+            4,
+            7,
+            7
+          ]
+        }
+      ],
+      "layout": "title-right/art-right",
+      "typePair": "Literata / Onest",
+      "palette": "rgb(240, 237, 229) / rgb(23, 46, 40) / rgb(17, 109, 87)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "right-0/right-1/left-0",
+      "tones": "-/5:neutral/1:5/1:6",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "40px",
+      "letterSpacing": "-1.6px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 80,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24°",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 76,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 70,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "letter": "C",
+      "size": "1440x900",
+      "image": "C-1440x900.png",
+      "imageHash": "e9f7f1cec28938b67873eebe32f275862d22004bafac1300d3c88eee904fb666",
+      "actual": {
+        "h1": [
+          {
+            "familyName": "Unbounded",
+            "postScriptName": "Unbounded-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-ExtraBold",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ]
+      },
+      "faces": [
+        "Unbounded",
+        "Onest"
+      ],
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fefefe",
+            "percent": 64.5
+          },
+          {
+            "hex": "#eef0f6",
+            "percent": 16.4
+          },
+          {
+            "hex": "#f1eeff",
+            "percent": 3.4
+          },
+          {
+            "hex": "#fff2de",
+            "percent": 2.1
+          },
+          {
+            "hex": "#5342be",
+            "percent": 0.9
+          }
+        ],
+        "areas": {
+          "title": 1,
+          "art": 14,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Unbounded, Onest, sans-serif",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 7.26,
+            "target": 4.5
+          }
+        ],
+        "artDelta": 9.6406
+      },
+      "samplePresent": true,
+      "boxes": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          6,
+          4,
+          5
+        ],
+        [
+          7,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nested": 0,
+      "swatches": [
+        "rgb(83, 66, 190)"
+      ],
+      "artCount": 1,
+      "hierarchy": {
+        "heading": 36,
+        "body": 14,
+        "action": 14
+      },
+      "colors": [
+        {
+          "role": "Действие",
+          "fill": "rgb(83, 66, 190)",
+          "ink": "rgb(255, 255, 255)"
+        }
+      ],
+      "material": [
+        {
+          "tag": "IMG",
+          "role": "Предмет",
+          "box": [
+            3,
+            6,
+            4,
+            5
+          ]
+        }
+      ],
+      "layout": "title-left/art-center",
+      "typePair": "Unbounded / Onest",
+      "palette": "rgb(238, 240, 246) / rgb(32, 35, 57) / rgb(83, 66, 190)",
+      "treatment": "",
+      "signals": [
+        {
+          "kind": "earthPalette"
+        }
+      ],
+      "zones": "left-0/center-2/center-0",
+      "tones": "-/5:neutral/1:8/3:8",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Моя квартира",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "среда",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Обзор",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Устройства",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Энергия",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "Журнал",
+          "height": 72,
+          "disabled": false
+        },
+        {
+          "label": "2",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Демо",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "1,83 кВт",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Вне дома",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Гостиная\n23,5° · 46 %\n75 %\n490 Вт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Кухня\n22° · 52 %\n60 %\n1,32 кВт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Спальня\n21,5° · 44 %\nВыкл.\n0 Вт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Ванная\n24° · 58 %\nВыкл.\n24 Вт",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "23,5°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "22°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "21,5°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "24°",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Температура",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Свет",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Мощность",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Предыдущая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Следующая комната",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Снизить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Повысить на 0,5 градуса",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Основной свет\n75 %",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Яркость, Гостиная",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Телевизор\n94 Вт",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Шторы\nОткрыты",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Все события",
+          "height": 40,
+          "disabled": false
+        },
+        {
+          "label": "Открыто окно\nСпальня",
+          "height": 70,
+          "disabled": false
+        },
+        {
+          "label": "Робот-пылесос\nКухня · Нет связи",
+          "height": 70,
+          "disabled": false
+        }
+      ],
+      "broken": 0
+    }
+  ],
+  "patterns": [],
+  "errors": []
+}

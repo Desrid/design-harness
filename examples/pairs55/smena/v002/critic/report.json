@@ -1,0 +1,4137 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "БразилияМожиана",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 54.7
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 14.9
+          },
+          {
+            "hex": "#251b14",
+            "percent": 7.3
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 4.6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 2.4,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n1 200 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 54.8
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 14.9
+          },
+          {
+            "hex": "#261b14",
+            "percent": 7.2
+          },
+          {
+            "hex": "#feb7af",
+            "percent": 5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#lotname",
+            "text": "Гуджи"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "ЭфиопияГуджи"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 54.8
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 15
+          },
+          {
+            "hex": "#251b13",
+            "percent": 6.7
+          },
+          {
+            "hex": "#ffaaa2",
+            "percent": 4.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#add",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В корзину\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 54.8
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 14.7
+          },
+          {
+            "hex": "#251b13",
+            "percent": 6.3
+          },
+          {
+            "hex": "#ffaaa2",
+            "percent": 4.5
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#method2",
+            "text": "Для фильтра"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Для фильтра"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (1)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 39.8
+          },
+          {
+            "hex": "#6b6b6b",
+            "percent": 36.1
+          },
+          {
+            "hex": "#141212",
+            "percent": 5.1
+          },
+          {
+            "hex": "#261b14",
+            "percent": 4
+          },
+          {
+            "hex": "#0f1317",
+            "percent": 3.7
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#remove0",
+          "#minus0",
+          "#plus0",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "Итого"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (2)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 39.8
+          },
+          {
+            "hex": "#6b6b6b",
+            "percent": 36
+          },
+          {
+            "hex": "#141212",
+            "percent": 5.1
+          },
+          {
+            "hex": "#261b14",
+            "percent": 4
+          },
+          {
+            "hex": "#0f1317",
+            "percent": 3.7
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#remove0",
+          "#minus0",
+          "#plus0",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "8 400"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n8 400 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-1/center-0/center-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "ЭфиопияГуджи",
+      "fontSize": "36px",
+      "letterSpacing": "-2.16px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 250,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "К выбору кофе",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#6a6b6a",
+            "percent": 51.2
+          },
+          {
+            "hex": "#fffcf4",
+            "percent": 17.8
+          },
+          {
+            "hex": "#141212",
+            "percent": 6.8
+          },
+          {
+            "hex": "#6a4949",
+            "percent": 4.6
+          },
+          {
+            "hex": "#0e1418",
+            "percent": 4.1
+          }
+        ],
+        "areas": {
+          "title": 2.5,
+          "art": 26.1,
+          "action": 5.4
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#empty",
+            "text": "Корзина пуста"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Корзина пуста"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Бразилия\nМожиана",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n890 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 48.1
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 11
+          },
+          {
+            "hex": "#ffc45c",
+            "percent": 9.1
+          },
+          {
+            "hex": "#f6f1e7",
+            "percent": 9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 24
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 250 г\nБразилия\nФундук, какао и карамель\n890 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 250 г\nЭфиопия\nМалина, жасмин и бергамот\n1 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 250 г\nКения\nСмородина, лайм и мёд\n1 350 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n1 200 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 48.1
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 19.8
+          },
+          {
+            "hex": "#ffb7af",
+            "percent": 9.2
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#251b13",
+            "percent": 3.5
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#lotname",
+            "text": "Гуджи"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Эфиопия\nГуджи"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 48.1
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 19.9
+          },
+          {
+            "hex": "#ffaaa2",
+            "percent": 9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#251b13",
+            "percent": 3.4
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#add",
+            "text": "4 200"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "В корзину\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 62,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#fffcf4",
+            "percent": 48.1
+          },
+          {
+            "hex": "#f4efe4",
+            "percent": 19.8
+          },
+          {
+            "hex": "#ffaaa2",
+            "percent": 9
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.5
+          },
+          {
+            "hex": "#251b13",
+            "percent": 3.3
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#method2",
+            "text": "Для фильтра"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Для фильтра"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (1)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#696a6a",
+            "percent": 62.4
+          },
+          {
+            "hex": "#fffcf4",
+            "percent": 14.9
+          },
+          {
+            "hex": "#0e1418",
+            "percent": 5.6
+          },
+          {
+            "hex": "#141112",
+            "percent": 3.5
+          },
+          {
+            "hex": "#6a4949",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#remove0",
+          "#minus0",
+          "#plus0",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "Итого"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n4 200 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (2)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 42,
+          "disabled": false
+        },
+        {
+          "label": "Меньше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Больше",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Продолжить выбор",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#696a6a",
+            "percent": 62.4
+          },
+          {
+            "hex": "#fffcf4",
+            "percent": 14.9
+          },
+          {
+            "hex": "#0e1418",
+            "percent": 5.6
+          },
+          {
+            "hex": "#141112",
+            "percent": 3.5
+          },
+          {
+            "hex": "#6a4949",
+            "percent": 2.2
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#remove0",
+          "#minus0",
+          "#plus0",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleCompetingActions": 1,
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#total",
+            "text": "8 400"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Итого\n8 400 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(255, 252, 244) / rgb(34, 25, 16) / rgb(38, 27, 20)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-2/center-1/right-2",
+      "tones": "-/5:neutral/0:neutral/1:neutral",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Эфиопия\nГуджи",
+      "fontSize": "68px",
+      "letterSpacing": "-4.08px",
+      "controls": [
+        {
+          "label": "Корзина (0)",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nБРАЗИЛИЯ\nМожиана / 1 кг\nБразилия\nФундук, какао и карамель\n3 150 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nЭФИОПИЯ\nГуджи / 1 кг\nЭфиопия\nМалина, жасмин и бергамот\n4 200 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "СМЕНА\nКЕНИЯ\nНьери / 1 кг\nКения\nСмородина, лайм и мёд\n4 700 ₽",
+          "height": 430,
+          "disabled": false
+        },
+        {
+          "label": "250 г",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "1 кг",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В зёрнах",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для турки",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для фильтра",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для эспрессо",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Для френч-пресса",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В корзину\n4 200 ₽",
+          "height": 62,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "К выбору кофе",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#6a6a6a",
+            "percent": 66.3
+          },
+          {
+            "hex": "#fffcf4",
+            "percent": 6.7
+          },
+          {
+            "hex": "#6a4949",
+            "percent": 6
+          },
+          {
+            "hex": "#0e1418",
+            "percent": 5.6
+          },
+          {
+            "hex": "#141112",
+            "percent": 3.7
+          }
+        ],
+        "areas": {
+          "title": 5,
+          "art": 41.6,
+          "action": 2.7
+        },
+        "titleLines": 2,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 16.16,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#cart",
+          "#lot0",
+          "#lot1",
+          "#lot2",
+          "#small",
+          "#big",
+          "#method0",
+          "#method1",
+          "#method2",
+          "#method3",
+          "#method4",
+          "#add",
+          "#close",
+          "#more"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {
+          "possibleSvgIssues": 3
+        }
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#empty",
+            "text": "Корзина пуста"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Корзина пуста"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 11
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 25
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 26,
+      "box": {
+        "x": 16,
+        "y": 131,
+        "width": 343,
+        "height": 250.1875
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 42,
+      "box": {
+        "x": 85.5,
+        "y": 151,
+        "width": 1254,
+        "height": 429.6875
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#lot1",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(255, 170, 162)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#big",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#method4",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#add",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#cart",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#cart",
+            "#lot0",
+            "#lot1",
+            "#lot2",
+            "#small",
+            "#big",
+            "#method0",
+            "#method1",
+            "#method2",
+            "#method3",
+            "#method4",
+            "#add"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 3
+          }
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "smena",
+              "axis": "y",
+              "inner": {
+                "boxPx": 8,
+                "inkPx": 12,
+                "line": [
+                  118,
+                  437,
+                  118,
+                  449
+                ]
+              },
+              "outer": {
+                "boxPx": 24,
+                "inkPx": 26,
+                "line": [
+                  68,
+                  465,
+                  68,
+                  491
+                ]
+              },
+              "deltaPx": 14
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 26,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "order",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 29,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 63,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#cart",
+            "#lot0",
+            "#lot1",
+            "#lot2",
+            "#small",
+            "#big",
+            "#method0",
+            "#method1",
+            "#method2",
+            "#method3",
+            "#method4",
+            "#add"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 3
+          }
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "order",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 29,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 59,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#lot1",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(255, 170, 162)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#big",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#method4",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgb(244, 239, 228)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#add",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 240)",
+                "rgb(38, 27, 20)",
+                "rgb(255, 250, 240)",
+                "3px none rgb(255, 250, 240)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#cart",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(34, 25, 16)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(34, 25, 16)",
+                "3px none rgb(34, 25, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#cart",
+            "#lot0",
+            "#lot1",
+            "#lot2",
+            "#small",
+            "#big",
+            "#method0",
+            "#method1",
+            "#method2",
+            "#method3",
+            "#method4",
+            "#add"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 3
+          }
+        },
+        "gutter": 15,
+        "spacing": {
+          "groups": [
+            {
+              "name": "smena",
+              "axis": "y",
+              "inner": {
+                "boxPx": 16,
+                "inkPx": 16,
+                "line": [
+                  783,
+                  653,
+                  783,
+                  669
+                ]
+              },
+              "outer": {
+                "boxPx": 26,
+                "inkPx": 41,
+                "line": [
+                  879,
+                  750,
+                  879,
+                  791
+                ]
+              },
+              "deltaPx": 25
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 40,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 84,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "order",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 30,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 57,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#cart",
+            "#lot0",
+            "#lot1",
+            "#lot2",
+            "#small",
+            "#big",
+            "#method0",
+            "#method1",
+            "#method2",
+            "#method3",
+            "#method4",
+            "#add"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {
+            "possibleSvgIssues": 3
+          }
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 19,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 47,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "order",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 29,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open1"
+      ],
+      "controls": [
+        "#lot1",
+        "#big",
+        "#method4",
+        "#add",
+        "#cart"
+      ],
+      "spacing": {
+        "background": "#fffcf4",
+        "groups": [
+          {
+            "name": "smena",
+            "axis": "y",
+            "inner": [
+              "#lotname",
+              "#taste"
+            ],
+            "outer": [
+              "#taste",
+              ".pack"
+            ],
+            "maxWidth": 740
+          },
+          {
+            "name": "smena",
+            "axis": "y",
+            "inner": [
+              ".pack",
+              ".grind"
+            ],
+            "outer": [
+              ".grind",
+              "#add"
+            ],
+            "minWidth": 741
+          }
+        ]
+      },
+      "layers": {
+        "anchors": [
+          "header",
+          "#lot0"
+        ],
+        "cases": [
+          {
+            "name": "detail",
+            "open": "#cart",
+            "layer": "#modal",
+            "close": "#close"
+          },
+          {
+            "name": "order",
+            "open": "#add",
+            "layer": "#modal",
+            "close": "#close"
+          }
+        ],
+        "settleMs": 350,
+        "tolerance": 0.5
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

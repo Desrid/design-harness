@@ -1,0 +1,4384 @@
+{
+  "states": [
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 69.6
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.6
+          },
+          {
+            "hex": "#ffe257",
+            "percent": 1.9
+          },
+          {
+            "hex": "#02191c",
+            "percent": 1.6
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#211f20",
+            "percent": 43.1
+          },
+          {
+            "hex": "#0b0d10",
+            "percent": 31.2
+          },
+          {
+            "hex": "#0b1317",
+            "percent": 6.8
+          },
+          {
+            "hex": "#100f10",
+            "percent": 3.9
+          },
+          {
+            "hex": "#6b622a",
+            "percent": 2.7
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3",
+          "#close",
+          "#toggle"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#modal",
+            "text": "Водитель"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Последний рейс\n\nВодитель последнего автобуса решает доехать до конца линии, хотя единственная пассажирка сошла две остановки назад.\n\nИлья Чен\n\n18 июля · 18:30 – 18:56 · Зал 1\n\nВ план"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 111
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 68.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.6
+          },
+          {
+            "hex": "#ffe257",
+            "percent": 1.9
+          },
+          {
+            "hex": "#02191c",
+            "percent": 1.6
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 1"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 3,
+      "image": "390x844-3.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оставить как есть",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0b0d10",
+            "percent": 34.8
+          },
+          {
+            "hex": "#211f20",
+            "percent": 33.9
+          },
+          {
+            "hex": "#0b1317",
+            "percent": 7.5
+          },
+          {
+            "hex": "#100f10",
+            "percent": 3.9
+          },
+          {
+            "hex": "#6b622a",
+            "percent": 3.4
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3",
+          "#close",
+          "#back"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#conflict",
+            "text": "Сеансы пересекаются"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Сеансы пересекаются"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 59
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 4,
+      "image": "390x844-4.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 68.8
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 3.6
+          },
+          {
+            "hex": "#ffe257",
+            "percent": 1.9
+          },
+          {
+            "hex": "#02191c",
+            "percent": 1.6
+          },
+          {
+            "hex": "#031b23",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 1"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 5,
+      "image": "390x844-5.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 69.7
+          },
+          {
+            "hex": "#1a1d22",
+            "percent": 5.2
+          },
+          {
+            "hex": "#ffe267",
+            "percent": 1.8
+          },
+          {
+            "hex": "#ffe05a",
+            "percent": 1.5
+          },
+          {
+            "hex": "#261a27",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie4",
+          "#put4",
+          "#movie5",
+          "#put5",
+          "#movie6",
+          "#put6",
+          "#movie7",
+          "#put7"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Окна во двор"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nВ план\n18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04\nВ план\n19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35\nВ план\n19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19\nВ план"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 6,
+      "image": "390x844-6.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Мой план · 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 63,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 69
+          },
+          {
+            "hex": "#1a1d22",
+            "percent": 5.2
+          },
+          {
+            "hex": "#ffe267",
+            "percent": 1.8
+          },
+          {
+            "hex": "#ffe05a",
+            "percent": 1.5
+          },
+          {
+            "hex": "#261a27",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie4",
+          "#put4",
+          "#movie5",
+          "#put5",
+          "#movie6",
+          "#put6",
+          "#movie7",
+          "#put7"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 2"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 7,
+      "image": "390x844-7.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Все сеансы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля\n18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        },
+        {
+          "label": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 69.5
+          },
+          {
+            "hex": "#1a1d22",
+            "percent": 5.2
+          },
+          {
+            "hex": "#ffe267",
+            "percent": 1.8
+          },
+          {
+            "hex": "#ffdc38",
+            "percent": 1.6
+          },
+          {
+            "hex": "#ffe05a",
+            "percent": 1.5
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#movie0",
+          "#put0",
+          "#movie4",
+          "#put4"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Последний рейс"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "18 июля\n18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56\nУбрать\n19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nУбрать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 8,
+      "image": "390x844-8.png",
+      "layout": "title-left/art-center",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/center-0/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "18px",
+      "letterSpacing": "-0.36px",
+      "controls": [
+        {
+          "label": "Все сеансы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 94,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 61,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 71.3
+          },
+          {
+            "hex": "#1a1d22",
+            "percent": 5.2
+          },
+          {
+            "hex": "#ffe267",
+            "percent": 1.8
+          },
+          {
+            "hex": "#ffe05a",
+            "percent": 1.5
+          },
+          {
+            "hex": "#261a27",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.6,
+          "art": 20.4,
+          "action": 1
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#movie4",
+          "#put4"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Окна во двор"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nУбрать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 0,
+      "image": "1440x900-0.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56.3
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.6
+          },
+          {
+            "hex": "#02191e",
+            "percent": 4.4
+          },
+          {
+            "hex": "#021b23",
+            "percent": 3.9
+          },
+          {
+            "hex": "#ffdf51",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": false,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 1,
+      "image": "1440x900-1.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 0",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0b0d10",
+            "percent": 45.3
+          },
+          {
+            "hex": "#211f20",
+            "percent": 14.2
+          },
+          {
+            "hex": "#0a1317",
+            "percent": 12.2
+          },
+          {
+            "hex": "#6b6229",
+            "percent": 4
+          },
+          {
+            "hex": "#171918",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3",
+          "#close",
+          "#toggle"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#modal",
+            "text": "Водитель"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Последний рейс\n\nВодитель последнего автобуса решает доехать до конца линии, хотя единственная пассажирка сошла две остановки назад.\n\nИлья Чен\n\n18 июля · 18:30 – 18:56 · Зал 1\n\nВ план"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 113
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 2,
+      "image": "1440x900-2.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.6
+          },
+          {
+            "hex": "#02191e",
+            "percent": 4.4
+          },
+          {
+            "hex": "#021b23",
+            "percent": 3.9
+          },
+          {
+            "hex": "#ffdf51",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 1"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 3,
+      "image": "1440x900-3.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Закрыть",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Оставить как есть",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#0b0d11",
+            "percent": 46.9
+          },
+          {
+            "hex": "#0a1217",
+            "percent": 12.4
+          },
+          {
+            "hex": "#211f20",
+            "percent": 11.5
+          },
+          {
+            "hex": "#6b6129",
+            "percent": 4
+          },
+          {
+            "hex": "#171918",
+            "percent": 1.3
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3",
+          "#close",
+          "#back"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#conflict",
+            "text": "Сеансы пересекаются"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Сеансы пересекаются"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 59
+          }
+        ]
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 4,
+      "image": "1440x900-4.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nЧерез дорогу \nЗал 2 · 18 мин · до 18:58",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:10\nДо рассвета \nЗал 1 · 32 мин · до 19:42",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nСоль на стекле \nЗал 2 · 21 мин · до 20:11",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56
+          },
+          {
+            "hex": "#1a1e20",
+            "percent": 4.6
+          },
+          {
+            "hex": "#02191e",
+            "percent": 4.4
+          },
+          {
+            "hex": "#021b23",
+            "percent": 3.9
+          },
+          {
+            "hex": "#ffdf51",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie0",
+          "#put0",
+          "#movie1",
+          "#put1",
+          "#movie2",
+          "#put2",
+          "#movie3",
+          "#put3"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 1"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 1"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 5,
+      "image": "1440x900-5.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgba(0, 0, 0, 0)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/-",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 1",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56.3
+          },
+          {
+            "hex": "#1a1c23",
+            "percent": 7.5
+          },
+          {
+            "hex": "#261a28",
+            "percent": 2.3
+          },
+          {
+            "hex": "#282637",
+            "percent": 1.8
+          },
+          {
+            "hex": "#382736",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie4",
+          "#put4",
+          "#movie5",
+          "#put5",
+          "#movie6",
+          "#put6",
+          "#movie7",
+          "#put7"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Окна во двор"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nВ план\n18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04\nВ план\n19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35\nВ план\n19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19\nВ план"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 6,
+      "image": "1440x900-6.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Мой план · 2",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "19 июля",
+          "height": 53,
+          "disabled": false
+        },
+        {
+          "label": "18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18:40\nТри квартала \nЗал 1 · 24 мин · до 19:04",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:20\nВторая смена \nЗал 2 · 15 мин · до 19:35",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19:50\nВода под мостом \nЗал 1 · 29 мин · до 20:19",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "В план",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56
+          },
+          {
+            "hex": "#1a1c23",
+            "percent": 7.5
+          },
+          {
+            "hex": "#261a28",
+            "percent": 2.3
+          },
+          {
+            "hex": "#282637",
+            "percent": 1.8
+          },
+          {
+            "hex": "#382736",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#day0",
+          "#day1",
+          "#movie4",
+          "#put4",
+          "#movie5",
+          "#put5",
+          "#movie6",
+          "#put6",
+          "#movie7",
+          "#put7"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#mine",
+            "text": "Мой план · 2"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "Мой план · 2"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 7,
+      "image": "1440x900-7.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Все сеансы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "18 июля\n18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 56.6
+          },
+          {
+            "hex": "#1a1c23",
+            "percent": 7.5
+          },
+          {
+            "hex": "#261a28",
+            "percent": 2.3
+          },
+          {
+            "hex": "#282637",
+            "percent": 1.8
+          },
+          {
+            "hex": "#382736",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": 14.14,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#movie0",
+          "#put0",
+          "#movie4",
+          "#put4"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Последний рейс"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "18 июля\n18:30\nПоследний рейс \nЗал 1 · 26 мин · до 18:56\nУбрать\n19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nУбрать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ],
+        "p": []
+      }
+    },
+    {
+      "size": "1440x900",
+      "step": 8,
+      "image": "1440x900-8.png",
+      "layout": "title-left/art-left",
+      "typePair": "Oswald / Onest",
+      "palette": "rgb(16, 15, 16) / rgb(255, 250, 237) / rgb(255, 220, 56)",
+      "treatment": "",
+      "signals": [],
+      "zones": "left-0/left-1/right-1",
+      "tones": "-/0:neutral/5:neutral/3:2",
+      "overflow": -15,
+      "scrollY": 0,
+      "title": "Короткое кино",
+      "fontSize": "24px",
+      "letterSpacing": "-0.48px",
+      "controls": [
+        {
+          "label": "Все сеансы",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "Источники фотографий",
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "label": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50",
+          "height": 126,
+          "disabled": false
+        },
+        {
+          "label": "Убрать",
+          "height": 44,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "visual": {
+        "colors": [
+          {
+            "hex": "#100f10",
+            "percent": 57.5
+          },
+          {
+            "hex": "#1a1c23",
+            "percent": 7.5
+          },
+          {
+            "hex": "#261a28",
+            "percent": 2.3
+          },
+          {
+            "hex": "#282637",
+            "percent": 1.8
+          },
+          {
+            "hex": "#382736",
+            "percent": 1.4
+          }
+        ],
+        "areas": {
+          "title": 0.3,
+          "art": 36.1,
+          "action": 0.4
+        },
+        "titleLines": 1,
+        "type": "Oswald",
+        "contrast": [
+          {
+            "role": "Действие",
+            "ratio": null,
+            "target": 4.5
+          }
+        ]
+      },
+      "inventory": {
+        "native": [],
+        "icons": [],
+        "controls": [
+          "#backhome",
+          "#viewA",
+          "#viewB",
+          "#pick",
+          "#mine",
+          "#source",
+          "#movie4",
+          "#put4"
+        ],
+        "ends": [],
+        "layers": true,
+        "overflow": false,
+        "hit": {
+          "small": [],
+          "covered": []
+        },
+        "review": {}
+      },
+      "checks": [
+        {
+          "check": {
+            "selector": "#list",
+            "text": "Окна во двор"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "19 июля\n18:30\nОкна во двор \nЗал 2 · 20 мин · до 18:50\nУбрать"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Oswald",
+            "postScriptName": "Oswald-SemiBold",
+            "isCustomFont": true,
+            "glyphCount": 13
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Onest",
+            "postScriptName": "Onest",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ],
+        "p": []
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [
+    {
+      "size": "390x844",
+      "image": "390x844-outside.png",
+      "coverage": 20,
+      "box": {
+        "x": 0,
+        "y": 107,
+        "width": 375,
+        "height": 179.390625
+      }
+    },
+    {
+      "size": "1440x900",
+      "image": "1440x900-outside.png",
+      "coverage": 36,
+      "box": {
+        "x": 0,
+        "y": 119,
+        "width": 598.5,
+        "height": 781
+      }
+    }
+  ],
+  "motion": [],
+  "offline": true,
+  "acceptance": {
+    "schema": "desrid-acceptance/1",
+    "rules": [
+      {
+        "id": "meaning",
+        "title": "Смысл и действие",
+        "cards": [
+          "copy",
+          "whole-screen",
+          "critique"
+        ],
+        "question": "Какое свойство предмета управляет действием? Что теряется в обычном шаблоне? Проверь возврат и обе настройки движения, если оно значимо.",
+        "rule": "Удали элемент мысленно и в макете. Если выбор, выполнение задачи, понимание состояния и доступность остаются прежними, убери его. Надзаголовки, подзаголовки-пояснения, бейджи, вступления и подписи «для красоты» добавляй только по явному ТЗ. Постоянная метка поля, единица измерения и сообщение об ошибке выполняют проверяемую функцию. Утверждённое заказчиком содержание сохраняй в пределах задания. Для выразительной концепции покажи, как действие меняет состояние, что узнаёт человек и как возвращается. Если движение несёт смысл, проверь переход и сокращённый режим. Для утилиты допустим мгновенный отклик."
+      },
+      {
+        "id": "icons",
+        "title": "Пиктограммы",
+        "cards": [
+          "icons"
+        ],
+        "question": "Сверь назначение, формат и фактический размер значков. Отдели графику от элементов управления.",
+        "rule": "Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или 32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области нажатия выбирай независимо."
+      },
+      {
+        "id": "controls",
+        "title": "Управление",
+        "cards": [
+          "components",
+          "feedback",
+          "access"
+        ],
+        "question": "Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, длинное значение и закрытие.",
+        "rule": "Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге."
+      },
+      {
+        "id": "fonts",
+        "title": "Шрифты",
+        "cards": [
+          "type"
+        ],
+        "question": "Сопоставь реально загруженные начертания со строками проекта и лицензиями.",
+        "rule": "Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной поставки бери файл и лицензию из официального каталога."
+      },
+      {
+        "id": "copy",
+        "title": "Набор и шкала",
+        "cards": [
+          "copy",
+          "type",
+          "scale"
+        ],
+        "question": "Проверь переносы, пунктуацию, размерные токены и иерархию на обоих размерах.",
+        "rule": "При первом наборе проверь заголовки и подзаголовки без завершающей повествовательной точки, связи коротких слов и переносы. Для новых размеров используй чётные целые токены золотой шкалы. Различай связи по видимым расстояниям внутри группы и между соседними группами."
+      },
+      {
+        "id": "spacing",
+        "title": "Интервалы",
+        "cards": [
+          "spacing",
+          "visual-proof"
+        ],
+        "question": "Сравни внутреннюю и внешнюю группы на размеченном снимке по рабочим осям.",
+        "rule": "Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS."
+      },
+      {
+        "id": "stability",
+        "title": "Стабильность",
+        "cards": [
+          "scroll",
+          "overlays"
+        ],
+        "question": "Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.",
+        "rule": "Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке."
+      }
+    ],
+    "checks": [
+      {
+        "size": "390x844",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#movie0",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#day1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237) rgb(255, 250, 237) rgba(0, 0, 0, 0)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 220, 56)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 220, 56)",
+                "3px none rgb(255, 220, 56)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#mine",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#put0",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgba(255, 255, 255, 0.4)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 15, 16)",
+                "rgb(255, 220, 56)",
+                "rgb(17, 15, 16)",
+                "3px none rgb(17, 15, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#source",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#mine",
+            "#source",
+            "#day0",
+            "#day1",
+            "#movie0",
+            "#put0",
+            "#movie1",
+            "#put1",
+            "#movie2",
+            "#put2",
+            "#movie3",
+            "#put3"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "posle",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 8,
+                "line": [
+                  137,
+                  406,
+                  137,
+                  414
+                ]
+              },
+              "outer": {
+                "boxPx": 64.61,
+                "inkPx": 70,
+                "line": [
+                  130,
+                  425,
+                  130,
+                  495
+                ]
+              },
+              "deltaPx": 62
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "photo",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 53,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "390x844",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#mine",
+            "#source",
+            "#day0",
+            "#day1",
+            "#movie0",
+            "#put0",
+            "#movie1",
+            "#put1",
+            "#movie2",
+            "#put2",
+            "#movie3",
+            "#put3"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "photo",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 21,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 47,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "classic",
+        "controls": [
+          {
+            "selector": "#movie0",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#day1",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237) rgb(255, 250, 237) rgba(0, 0, 0, 0)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 220, 56)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 220, 56)",
+                "3px none rgb(255, 220, 56)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#mine",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#put0",
+            "hover": {
+              "border": true,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgba(255, 255, 255, 0.4)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": true,
+              "keyboard": false,
+              "paint": [
+                "rgb(17, 15, 16)",
+                "rgb(255, 220, 56)",
+                "rgb(17, 15, 16)",
+                "3px none rgb(17, 15, 16)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          },
+          {
+            "selector": "#source",
+            "hover": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "pointer": {
+              "border": false,
+              "outline": false,
+              "spread": false,
+              "double": false,
+              "focused": false,
+              "keyboard": false,
+              "paint": [
+                "rgb(255, 250, 237)",
+                "rgba(0, 0, 0, 0)",
+                "rgb(255, 250, 237)",
+                "3px none rgb(255, 250, 237)",
+                "none",
+                "none"
+              ]
+            },
+            "menu": false,
+            "escaped": true,
+            "keyboard": {
+              "reached": true,
+              "changed": true
+            }
+          }
+        ],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#mine",
+            "#source",
+            "#day0",
+            "#day1",
+            "#movie0",
+            "#put0",
+            "#movie1",
+            "#put1",
+            "#movie2",
+            "#put2",
+            "#movie3",
+            "#put3"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "spacing": {
+          "groups": [
+            {
+              "name": "posle",
+              "axis": "y",
+              "inner": {
+                "boxPx": 6,
+                "inkPx": 10,
+                "line": [
+                  846,
+                  333,
+                  846,
+                  343
+                ]
+              },
+              "outer": {
+                "boxPx": 65.94,
+                "inkPx": 75,
+                "line": [
+                  846,
+                  358,
+                  846,
+                  433
+                ]
+              },
+              "deltaPx": 65
+            }
+          ],
+          "visibility": []
+        },
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 54,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "photo",
+              "opened": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 0,
+                "frames": 27,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": true,
+                "beforeGutter": 15,
+                "gutter": 15,
+                "frames": 53,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": true
+        }
+      },
+      {
+        "size": "1440x900",
+        "mode": "overlay",
+        "controls": [],
+        "inventory": {
+          "native": [],
+          "icons": [],
+          "controls": [
+            "#backhome",
+            "#viewA",
+            "#viewB",
+            "#pick",
+            "#mine",
+            "#source",
+            "#day0",
+            "#day1",
+            "#movie0",
+            "#put0",
+            "#movie1",
+            "#put1",
+            "#movie2",
+            "#put2",
+            "#movie3",
+            "#put3"
+          ],
+          "ends": [],
+          "layers": false,
+          "overflow": false,
+          "hit": {
+            "small": [],
+            "covered": []
+          },
+          "review": {}
+        },
+        "gutter": 0,
+        "layers": {
+          "rows": [
+            {
+              "name": "detail",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 55,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            },
+            {
+              "name": "photo",
+              "opened": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 28,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "cycle": {
+                "scrollable": false,
+                "beforeGutter": 0,
+                "gutter": 0,
+                "frames": 57,
+                "missing": false,
+                "peak": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "scrollDelta": {
+                  "x": 0,
+                  "y": 0
+                }
+              },
+              "maxDelta": 0,
+              "focusReturned": true,
+              "shifted": false,
+              "restored": true
+            }
+          ],
+          "tolerance": 0.5,
+          "classicCovered": false
+        }
+      }
+    ],
+    "blockers": [],
+    "config": {
+      "entry": [
+        "#open4",
+        "#viewB"
+      ],
+      "controls": [
+        "#movie0",
+        "#day1",
+        "#mine",
+        "#put0",
+        "#source"
+      ],
+      "spacing": {
+        "background": "#100f10",
+        "groups": [
+          {
+            "name": "posle",
+            "axis": "y",
+            "inner": [
+              "#name0",
+              "#where0"
+            ],
+            "outer": [
+              "#where0",
+              "#name1"
+            ]
+          }
+        ]
+      },
+      "layers": {
+        "anchors": [
+          "header",
+          "#movie0"
+        ],
+        "cases": [
+          {
+            "name": "detail",
+            "open": "#movie0",
+            "layer": "#modal",
+            "close": "#close"
+          },
+          {
+            "name": "photo",
+            "open": "#source",
+            "layer": "#modal",
+            "close": "#close"
+          }
+        ],
+        "settleMs": 350,
+        "tolerance": 0.5
+      }
+    },
+    "files": [
+      "390x844-spacing.spacing.svg",
+      "1440x900-spacing.spacing.svg"
+    ]
+  }
+}

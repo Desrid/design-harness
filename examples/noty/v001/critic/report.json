@@ -1,0 +1,380 @@
+{
+  "states": [
+    {
+      "size": "1280x800",
+      "step": 0,
+      "image": "1280x800-0.png",
+      "layout": "title-center/art-center",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-1/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "89.6px",
+      "letterSpacing": "-3.136px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    },
+    {
+      "size": "1280x800",
+      "step": 1,
+      "image": "1280x800-1.png",
+      "layout": "title-center/art-center",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-1/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "89.6px",
+      "letterSpacing": "-3.136px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [
+        {
+          "check": {
+            "selector": "#sum",
+            "text": "410 ₽"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "410 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    },
+    {
+      "size": "1280x800",
+      "step": 2,
+      "image": "1280x800-2.png",
+      "layout": "title-center/art-center",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/center-1/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "89.6px",
+      "letterSpacing": "-3.136px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 50,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [
+        {
+          "check": {
+            "selector": "#sum",
+            "text": "0 ₽"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "0 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 0,
+      "image": "390x844-0.png",
+      "layout": "title-center/art-right",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/right-0/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "40.95px",
+      "letterSpacing": "-1.43325px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 1,
+      "image": "390x844-1.png",
+      "layout": "title-center/art-right",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/right-0/right-0",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "40.95px",
+      "letterSpacing": "-1.43325px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "Удалить",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [
+        {
+          "check": {
+            "selector": "#sum",
+            "text": "410 ₽"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "410 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    },
+    {
+      "size": "390x844",
+      "step": 2,
+      "image": "390x844-2.png",
+      "layout": "title-center/art-right",
+      "typePair": "Cambria / Cambria",
+      "palette": "rgb(252, 251, 247) / rgb(33, 44, 104) / rgb(33, 44, 104)",
+      "treatment": "",
+      "signals": [],
+      "zones": "center-0/right-0/right-1",
+      "tones": "-/5:neutral/1:8/1:8",
+      "overflow": 0,
+      "scrollY": 0,
+      "title": "Для фортепиано",
+      "fontSize": "40.95px",
+      "letterSpacing": "-1.43325px",
+      "controls": [
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        },
+        {
+          "label": "В корзину",
+          "height": 46,
+          "disabled": false
+        }
+      ],
+      "broken": 0,
+      "checks": [
+        {
+          "check": {
+            "selector": "#sum",
+            "text": "0 ₽"
+          },
+          "count": 1,
+          "pass": true,
+          "actual": {
+            "text": "0 ₽"
+          }
+        }
+      ],
+      "fonts": {
+        "h1": [
+          {
+            "familyName": "Cambria",
+            "postScriptName": "Cambria",
+            "isCustomFont": false,
+            "glyphCount": 14
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Arial",
+            "postScriptName": "Arial-BoldMT",
+            "isCustomFont": false,
+            "glyphCount": 9
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "surroundings": [],
+  "motion": [],
+  "offline": true
+}
