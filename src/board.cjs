@@ -106,25 +106,25 @@ async function renderBoard(browser,request){
  <title>Сравнение эскизов</title><style>
  *{box-sizing:border-box}body{margin:0;padding:3vw;background:#f1f0eb;color:#232420;font:16px/1.45 Arial,sans-serif}
  header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}header{justify-content:space-between;gap:16px;margin-bottom:20px}
- h1{font-size:clamp(24px,3vw,42px);letter-spacing:-.04em;margin:0}button,select{cursor:pointer;background:white;color:inherit;border:1px solid #ccc9c2;font:inherit;border-radius:6px;padding:9px 14px}
+ h1{font-size:clamp(24px,3vw,42px);letter-spacing:-.04em;margin:0}button{appearance:none;cursor:pointer;background:white;color:inherit;border:1px solid #ccc9c2;font:inherit;border-radius:6px;padding:9px 14px}
  [aria-pressed=true]{color:white;background:#20241f;border-color:#20241f}main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
  main.zoom{grid-template-columns:1fr}section{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}section button{font-weight:bold;align-self:stretch}
  img{max-width:100%;display:block}small{font-size:14px}aside{margin-top:24px;border-top:1px solid #bbb;padding-top:16px}p{margin:6px 0}
- @media(max-width:840px){main{grid-template-columns:1fr}button,select{font-size:14px;padding:10px}}
- </style><header><h1>Сравнение эскизов</h1><nav><select aria-label="Размер"></select></nav></header><main></main><aside></aside>
+ @media(max-width:840px){main{grid-template-columns:1fr}button{font-size:14px;padding:10px}}
+ #sizes{display:flex;gap:6px;flex-wrap:wrap}button:focus-visible{border-color:transparent;outline:2px solid currentColor;outline-offset:2px}</style><header><h1>Сравнение эскизов</h1><nav><div id="sizes" role="group" aria-label="Размер"></div></nav></header><main></main><aside></aside>
  <script>
- const {sizes,report,images}=${payload},main=document.querySelector('main'),nav=document.querySelector('nav'),size=document.querySelector('select'),aside=document.querySelector('aside')
+ const {sizes,report,images}=${payload},main=document.querySelector('main'),nav=document.querySelector('nav'),size={value:sizes[0]},bar=document.querySelector('#sizes'),aside=document.querySelector('aside')
  const modes=['Цвет','Без цвета','Шрифты','Без графики'],labels={faces:'гарнитуры',tones:'близкие цвета',swatches:'порядок акцентов',geometry:'расположение элементов',treatment:'оформление'}
  const single=${JSON.stringify(single)}
  let mode=0,zoom=single
  if(single)document.querySelector('h1').textContent='Эскиз '+single
  function add(parent,tag,txt){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
- for(const s of sizes)size.add(new Option(s.replace('x',' × '),s))
- size.onchange=draw
+ for(const s of sizes)add(bar,'button',s.replace('x',' × ')).onclick=()=>{size.value=s;draw()}
  modes.forEach((m,i)=>add(nav,'button',m).onclick=()=>{mode=i;draw()})
  function draw(){
   main.replaceChildren();aside.replaceChildren()
-  nav.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',mode===i))
+  bar.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',size.value===sizes[i]))
+  nav.querySelectorAll(':scope>button').forEach((b,i)=>b.setAttribute('aria-pressed',mode===i))
   main.classList.toggle('zoom',!!zoom)
   for(const s of report.states.filter(t=>t.size===size.value&&(!zoom||zoom===t.letter))){
    const box=add(main,'section',''),btn=add(box,'button',s.letter+(zoom?' · Все эскизы':' · Увеличить'))

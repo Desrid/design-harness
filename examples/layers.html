@@ -2,6 +2,9 @@
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Проверка прокрутки</title>
 <style>
+button,input,textarea{appearance:none}textarea{resize:none}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+button:focus-visible,summary:focus-visible{border-color:transparent;outline:2px solid currentColor;outline-offset:2px}
 *{box-sizing:border-box}
 html{scrollbar-gutter:stable}
 html:has(dialog[open]){overflow:hidden}

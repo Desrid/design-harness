@@ -26,12 +26,39 @@ function monitor(anchors) {
   const start=bounds(), x=scrollX, y=scrollY, root=document.documentElement;
   const beforeGutter=innerWidth-root.clientWidth;
   const scrollable=root.scrollHeight>root.clientHeight;
-  const peak=start.map(()=>[0,0,0,0]);
-  let dx=0, dy=0, frames=0, raf, missing=false;
+  const peak=start.map(()=>[0,0,0,0]), regions=[];
+  const rootWidth=root.getBoundingClientRect().width;
+  // Reconnect a replaced scroll region after a framework re-renders its children.
+  function collect(scope){
+    for(const el of scope.querySelectorAll('*')){
+      if(el.shadowRoot)collect(el.shadowRoot);
+      if(el===document.scrollingElement||!el.clientWidth||!el.clientHeight)continue;
+      const style=getComputedStyle(el);
+      if(!el.scrollTop&&!el.scrollLeft&&
+        !(el.scrollHeight>el.clientHeight&&/auto|scroll/.test(style.overflowY))&&
+        !(el.scrollWidth>el.clientWidth&&/auto|scroll/.test(style.overflowX)))continue;
+      let selector='';
+      for(let n=el;n;n=n.parentElement){
+        const label=n.id?'#'+CSS.escape(n.id):n.localName+':nth-child('+(Array.prototype.indexOf.call(n.parentNode.children,n)+1)+')';
+        selector=label+(selector?' > '+selector:'');
+        if(n.id)break;
+      }
+      regions.push({scope,el,selector,x:el.scrollLeft,y:el.scrollTop,dx:0,dy:0});
+    }
+  }
+  collect(document);
+  let dx=0, dy=0, widthDelta=0, frames=0, raf, missing=false;
   function sample() {
     frames++;
     dx=Math.max(dx,Math.abs(scrollX-x));
     dy=Math.max(dy,Math.abs(scrollY-y));
+    widthDelta=Math.max(widthDelta,Math.abs(root.getBoundingClientRect().width-rootWidth));
+    for(const r of regions){
+      const el=r.el.isConnected?r.el:r.scope.querySelector(r.selector);
+      if(!el||!el.getClientRects().length)continue;
+      r.dx=Math.max(r.dx,Math.abs(el.scrollLeft-r.x));
+      r.dy=Math.max(r.dy,Math.abs(el.scrollTop-r.y));
+    }
     bounds().forEach((box,i)=>{
       if (!box || !start[i]) { missing=true; return; }
       for(let j=0;j<4;j++) peak[i][j]=Math.max(peak[i][j],Math.abs(box[j]-start[i][j]));
@@ -43,10 +70,27 @@ function monitor(anchors) {
     snapshot(done) {
       sample();
       if(done)cancelAnimationFrame(raf);
+      const nested=regions.filter(r=>r.dx||r.dy).map(({selector,x,y,dx,dy})=>({selector,x,y,dx,dy}));
+      const maxDelta=Math.max(dx,dy,widthDelta,...nested.flatMap(r=>[r.dx,r.dy]),...peak.flat());
       return {scrollable,beforeGutter,gutter:innerWidth-root.clientWidth,frames,missing,
+        maxDelta,widthDelta,nested,regions:regions.length,start:{x,y},
         peak:peak.map(([x,y,width,height])=>({x,y,width,height})),scrollDelta:{x:dx,y:dy}};
     }
   };
+}
+
+// Exercise a non-zero reading position only where the trigger remains visible.
+function seedScroll(el){
+  const seeded=[];
+  for(let a=el.parentElement;a;a=a.parentElement){
+    if(a===document.body||a.scrollTop||a.scrollHeight<=a.clientHeight)continue;
+    if(a!==document.scrollingElement&&!/auto|scroll/.test(getComputedStyle(a).overflowY))continue;
+    if(a===document.scrollingElement&&getComputedStyle(el).position==='fixed')continue;
+    const top=a===document.scrollingElement?0:a.getBoundingClientRect().top+a.clientTop;
+    const d=Math.floor(Math.min(48,el.getBoundingClientRect().top-top-8));
+    if(d>0){a.scrollTo({top:d,behavior:'instant'});if(a.scrollTop)seeded.push(a.scrollTop)}
+  }
+  return seeded;
 }
 
 async function settle(page,ms) {
@@ -57,7 +101,7 @@ async function settle(page,ms) {
   },ms);
 }
 
-async function auditLayers(page,cfg,mobile=false) {
+async function auditLayers(page,cfg,mobile=false,onOpen=null) {
   const activate=mobile?'tap':'click';
   const rows=[];
   const opts={timeout:4000};
@@ -66,6 +110,8 @@ async function auditLayers(page,cfg,mobile=false) {
     const trigger=page.locator(c.open), layer=page.locator(c.layer);
     if(await layer.isVisible())throw Error('layers: overlay must initially be closed');
     await trigger[activate]({...opts,trial:true});
+    const seeded=await trigger.evaluate(seedScroll);
+    await trigger[activate]({...opts,trial:true});
     await settle(page,0);
     const handle=await page.evaluateHandle(monitor,cfg.anchors);
     try {
@@ -73,18 +119,19 @@ async function auditLayers(page,cfg,mobile=false) {
       await layer.waitFor({state:'visible', ...opts});
       await settle(page,cfg.settleMs);
       const opened=await handle.evaluate(m=>m.snapshot(false));
+      if(onOpen)await onOpen(c.name);
       if(c.close==='Escape')await page.keyboard.press('Escape');
       else await page.locator(c.close)[activate](opts);
       await layer.waitFor({state:'hidden', ...opts});
       await settle(page,cfg.settleMs);
       const cycle=await handle.evaluate(m=>m.snapshot(true));
-      const maxDelta=Math.max(cycle.scrollDelta.x,cycle.scrollDelta.y,...cycle.peak.flatMap(Object.values));
+      const maxDelta=cycle.maxDelta;
       const focusReturned=await trigger.evaluate(el=>el===document.activeElement||el.contains(document.activeElement));
-      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,
-        shifted:maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});
+      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,seeded,
+        shifted:cycle.missing||maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});
     } finally { await handle.dispose(); }
   }
   return {rows, tolerance:cfg.tolerance,classicCovered:rows.some(r=>r.cycle.scrollable && r.cycle.beforeGutter>0)};
 }
 
-module.exports={readLayers,auditLayers};
+module.exports={readLayers,auditLayers,monitor,seedScroll,settle};

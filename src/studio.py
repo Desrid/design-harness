@@ -387,12 +387,10 @@ def _validate_run(folder):
 
 def _gate_config(file):
     cfg=_read(file) if file else {}
-    _need(set(cfg)<={"layers","controls","entry","spacing","systemSelect"},"Неизвестный параметр приёмки")
+    _need(set(cfg)<={"layers","controls","entry","spacing"},"Неизвестный параметр приёмки")
     for k in ("entry","controls"):
         if k in cfg:
             _need(isinstance(cfg[k],list) and cfg[k] and all(isinstance(s,str) and s.strip() for s in cfg[k]),"Нужны селекторы "+k)
-    if "systemSelect" in cfg:
-        _fields(cfg,"systemSelect")
     if "layers" in cfg:
         spec=cfg["layers"]
         _need(isinstance(spec,dict) and set(spec)<={"anchors","cases","settleMs","tolerance"},"Проверь layers")
@@ -412,6 +410,10 @@ def _gate_config(file):
         for g in s["groups"]:
             _fields(g,"name axis")
             _need(g["axis"] in ("x","y"),"Нужна ось x или y")
+            for prop in ("minWidth","maxWidth","minDelta","maxOuter","minInner","maxInner"):
+                if prop in g:
+                    _need(type(g[prop]) in (int,float) and 0<=g[prop]<float("inf"),"Проверь spacing."+prop)
+            _need(g.get("minInner",0)<=g.get("maxInner",float("inf")),"Проверь пределы внутреннего отступа")
             for k in ("inner","outer"):
                 _need(isinstance(g.get(k),list) and len(g[k])==2 and all(isinstance(a,str) and a.strip() for a in g[k]),"Нужна пара "+k)
     return cfg
@@ -465,8 +467,7 @@ def _gate_accept(direction,report,form):
     _fields(craft,"level reference difference behavior risk")
     _need(craft["level"]=="ready","Эскиз ниже уровня показа")
     _need(craft["reference"] in [r.get("work") or r["source"] for r in direction["sources"]],"Сверь качество с работой из задания")
-    if gate["config"].get("systemSelect"):
-        _fields(craft,"exception")
+    _need("systemSelect" not in gate["config"],"Пересними макет без системных списков")
     _need(craft.get("motion") in ("instant","demonstrated"),"Оцени связь действия с идеей")
     if direction.get("interaction",{}).get("motion")=="sequence":
         _need(craft["motion"]=="demonstrated","Нужна проверка заявленного перехода")

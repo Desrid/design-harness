@@ -1,0 +1,13 @@
+button.dd-choice,.dd-pop{--dd-bg:var(--panel,#fff);--dd-ink:var(--fg,#191b1d);--dd-action:var(--accent,#283b33);--dd-line:var(--line,#ced1ca);--dd-radius:var(--radius,8px);color:var(--dd-ink);background:var(--dd-bg);font:500 14px/1.3 var(--body,Onest),Arial,sans-serif;box-sizing:border-box;text-align:left;letter-spacing:normal}
+button.dd-choice{appearance:none;display:inline-flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px 0 14px;min-height:40px;height:42px;border:1px solid var(--dd-line);border-radius:var(--dd-radius);max-width:100%;min-width:0;box-shadow:none;outline:none;cursor:pointer;white-space:nowrap;transform:none}
+button.dd-choice span{overflow:hidden;text-overflow:ellipsis}
+button.dd-choice svg,.dd-pop svg{display:block;width:16px;height:16px;flex:none;margin:0}
+button.dd-choice[aria-expanded=true] svg{transform:rotate(180deg)}
+button.dd-choice:enabled:hover{border-color:color-mix(in srgb,var(--dd-action) 65%,var(--dd-bg));background:var(--dd-bg)}
+button.dd-choice[aria-expanded=true],button.dd-choice:focus-visible{border:2px solid var(--dd-action);padding:0 11px 0 13px;outline:none;box-shadow:none;background:var(--dd-bg)}
+.dd-pop{position:fixed;z-index:2147483640;width:max-content;border:1px solid var(--dd-line);padding:6px;border-radius:calc(var(--dd-radius) + 4px);box-shadow:0 8px 26px #16233421;overflow:auto;overscroll-behavior:contain}
+.dd-pop [role=option]{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;box-sizing:border-box;padding:8px 10px;cursor:pointer;border-radius:var(--dd-radius);overflow-wrap:anywhere;user-select:none}
+.dd-pop [role=option][aria-selected=true]{font-weight:650;color:var(--dd-action);background:color-mix(in srgb,var(--dd-action) 10%,var(--dd-bg))}
+.dd-pop .dd-active:not([aria-selected=true]),.dd-pop [role=option]:hover{background:color-mix(in srgb,var(--dd-action) 7%,var(--dd-bg))}
+.dd-pop .dd-active:not([aria-selected=true]){color:var(--dd-action);text-decoration:underline;text-underline-offset:3px}
+@media(forced-colors:active){button.dd-choice:focus-visible,button.dd-choice[aria-expanded=true]{border-color:Highlight}.dd-pop [aria-selected=true]{color:Highlight}}

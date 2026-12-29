@@ -24,6 +24,21 @@ def call(script, *args, ok=True, cwd=None):
 
 
 def verify():
+    stress = ROOT / "examples" / "stress55"
+    if (stress / "Stress-18.html").exists():
+        gallery = (stress / "Stress-18.html").read_text(encoding="utf8")
+        payload = re.search(r'<script id="data"[^>]*>(.*?)</script>', gallery, re.S)
+        assert payload
+        projects = json.loads(payload[1])
+        assert len(projects) == 6
+        native = re.compile(r"""<(?:select\b|input\b[^>]*\s(?:list\s*=|type\s*=\s*['"]?(?:date|datetime-local|time|month|week|number|color|search)\b)|(?:audio|video)\b[^>]*\scontrols\b|(?:progress|meter)\b)""", re.I)
+        assert not native.search(gallery)
+        for project in projects:
+            assert len(project["pages"]) == 3
+            for variant, page in zip("ABC", project["pages"]):
+                filepath = stress / "tested" / (project["id"] + "-" + variant + ".html")
+                assert not native.search(page) and page == filepath.read_text(encoding="utf8"), filepath
+
     src = runpy.run_path(str(ROOT / "src" / "desrid_design.py"))
     portable = runpy.run_path(str(PORTABLE))
     assert src["skill_files"]() == portable["skill_files"]()

@@ -16,11 +16,10 @@ function uiInventory(){
   collect(document)
   const control='button,a[href],input,textarea,select,summary,[role=button],[role=tab],[role=combobox],[role=switch]'
   const name=e=>e.id?'#'+e.id:e.localName
-  const native=[],icons=[],controls=[],ends=[]
+  const icons=[],controls=[],ends=[]
   for(const e of elements){
     if(e.matches(control)){
       controls.push(name(e))
-      if(e.localName==='select'&&getComputedStyle(e).appearance!=='base-select')native.push(name(e))
       for(const icon of e.querySelectorAll('svg[aria-hidden="true"],svg[data-icon]')){
         const r=icon.getBoundingClientRect()
         if(r.width && r.height && (![16,24,32].includes(r.width)||r.width!==r.height))
@@ -29,12 +28,15 @@ function uiInventory(){
     }
     if(e.matches('h1,h2,h3,h4,h5,h6,[role=heading]')&&/[\p{L}]\.$/u.test(e.innerText.trim()))ends.push(name(e))
   }
-  return {native,icons,controls,ends,layers:!!document.querySelector('dialog[open],dialog:not(:empty),[role=dialog],[popover],[aria-haspopup=dialog]'),
+  return {icons,controls,ends,layers:!!document.querySelector('dialog[open],dialog:not(:empty),[role=dialog],[popover],[aria-haspopup=dialog]'),
     overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1}
 }
 
-async function inventory(page){
+async function inventory(page,required){
   const data=await page.evaluate(uiInventory)
+  data.controlsIssues=await ui_spacing.auditControls(page,required)
+  data.native=data.controlsIssues['system-select']||[]
+  data.iconInsets=await page.evaluate(ui_spacing.iconClearance)
   const probe=await page.evaluate(uiProbe)
   const hit=await page.evaluate(ui_interaction.touchAudit,24)
   data.hit={small:hit.targets,covered:hit.covered}
@@ -47,39 +49,44 @@ async function inventory(page){
 
 function checkInventory(data,fail,cfg){
   if(data.overflow)fail('spacing','horizontal-overflow')
-  if(data.native.length&&!cfg.systemSelect)fail('controls','system-select',data.native)
+  for(const [code,items] of Object.entries(data.controlsIssues))fail('controls',code,items)
   if(data.icons.length)fail('icons','icon-size',data.icons)
+  if(data.iconInsets.length)fail('spacing','icon-edge',data.iconInsets)
   if(data.ends.length)fail('copy','heading-stop',data.ends)
   if(data.hit.covered.length)fail('controls','covered-control',data.hit.covered)
   if(data.layers&&!cfg.layers)fail('stability','missing-layer-cycle')
 }
 
 // Record separate keyboard and pointer states. No arbitrary form submissions.
-async function controlCheck(page,selector) {
+async function controlCheck(page,selector,inspectEdges) {
   const target=page.locator(selector)
+  await target.click({trial:true})
+  const seeded=await target.evaluate(ui_layers.seedScroll)
   await target.hover()
+  await ui_layers.settle(page,160)
+  await inspectEdges('hover')
   const stats=()=>target.evaluate(e=>{
     const s=getComputedStyle(e)
-    const border=['Top','Bottom','Left','Right'].some(k=>parseFloat(s['border'+k+'Width'])>0)
-    const outline=parseFloat(s.outlineWidth)>0&&s.outlineStyle!=='none'
-    const spread=s.boxShadow.split(/,(?![^(]*\))/).some(v=>{
-      const n=v.match(/-?[\d.]+px/g)||[]
-      return n.length>=4&&parseFloat(n[3])>0&&parseFloat(n[2])<1
-    })
-    return {border,outline,spread,double:[border,outline,spread].filter(Boolean).length>1,
-      focused:e===e.getRootNode().activeElement,keyboard:e.matches(':focus-visible'),
+    return {focused:e===e.getRootNode().activeElement,keyboard:e.matches(':focus-visible'),
       paint:[s.borderColor,s.backgroundColor,s.color,s.outline,s.boxShadow,s.textDecoration]}
   })
   const hover=await stats()
-  await target.click()
-  await page.waitForTimeout(120)
-  const pointer=await stats()
-  const expanded=await target.getAttribute('aria-expanded')
-  const menu=expanded==='true'&&await target.evaluate(e=>e.matches('[aria-haspopup=menu],[aria-haspopup=listbox],[role=combobox]'))
-  await page.keyboard.press('Escape')
-  await page.waitForTimeout(80)
-  const escaped=!menu||await target.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&e.getRootNode().activeElement===e)
-  return {selector,hover,pointer,menu,escaped}
+  const watcher=await page.evaluateHandle(ui_layers.monitor,[])
+  try{
+    await target.click()
+    await ui_layers.settle(page,250)
+    await inspectEdges('click')
+    const pointer=await stats()
+    const choice=await target.evaluate(e=>e.matches('[role=combobox],[aria-haspopup=listbox],[data-calendar]'))
+    const expanded=await target.getAttribute('aria-expanded')
+    const menu=expanded==='true'&&await target.evaluate(e=>e.matches('[aria-haspopup=menu],[aria-haspopup=listbox],[role=combobox],[data-calendar]'))
+    await page.keyboard.press('Escape')
+    await ui_layers.settle(page,250)
+    await inspectEdges('escape')
+    const escaped=!menu||await target.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&e.getRootNode().activeElement===e)
+    const cycle=await watcher.evaluate(m=>m.snapshot(true))
+    return {selector,hover,pointer,choice,menu,escaped,seeded,cycle}
+  }finally{await watcher.dispose()}
 }
 
 async function tabCheck(page,selector){
@@ -114,6 +121,12 @@ async function gateRun(browser,request) {
     const problem=(...args)=>fail(size,...args)
     const ctx=await b.newContext({viewport,offline:true,locale:'ru-RU',reducedMotion:'no-preference'})
     const page=await ctx.newPage()
+    const inspectEdges=async state=>{
+      for(const [code,items] of Object.entries(await ui_spacing.auditControls(page)))
+        problem('controls',code,{state,mode,items})
+      const edges=await page.evaluate(ui_spacing.iconClearance)
+      if(edges.length)problem('spacing','icon-edge',{state,mode,edges})
+    }
     page.setDefaultTimeout(3500)
     page.on('pageerror',()=>problem('meaning','script-error'))
     await ctx.route(/^https?:/,r=>{problem('meaning','remote-dependency');return r.abort()})
@@ -123,7 +136,7 @@ async function gateRun(browser,request) {
     }
     try{
       await load()
-      row.inventory=await inventory(page)
+      row.inventory=await inventory(page,cfg.controls||[])
       checkInventory(row.inventory,problem,cfg)
       row.gutter=await page.evaluate(()=>innerWidth-document.documentElement.clientWidth)
       if(mode==='classic'){
@@ -136,28 +149,65 @@ async function gateRun(browser,request) {
           report.files.push(file.replace('.png','.spacing.svg'))
         }else problem('spacing','missing-spacing')
         if(row.inventory.controls.length&&!cfg.controls?.length)problem('controls','missing-pointer-tab')
-        for(const selector of cfg.controls||[]){
-          await load()
-          const keyboard=await tabCheck(page,selector)
-          await load()
-          const pointer=await controlCheck(page,selector)
-          row.controls.push({...pointer,keyboard})
-          if(!keyboard.reached)problem('controls','tab-unreachable',selector)
-          if(pointer.hover.double||pointer.pointer.double)problem('controls','double-ring',selector)
-          if(!pointer.escaped)problem('controls','escape-or-focus',selector)
-          if(!keyboard.changed)problem('controls','no-visible-tab-style',selector)
+      }
+      for(const selector of cfg.controls||[]){
+        await load()
+        const keyboard=mode==='classic'?await tabCheck(page,selector):null
+        if(keyboard?.reached){
+          await inspectEdges('tab '+selector)
+          const target=page.locator(selector)
+          if(await target.evaluate(e=>e.matches('[role=combobox],[aria-haspopup=listbox],[data-calendar]'))){
+            await page.keyboard.press(await target.evaluate(e=>e.hasAttribute('data-calendar'))?'Enter':'ArrowDown')
+            await ui_layers.settle(page,200)
+            await inspectEdges('keyboard open '+selector)
+            keyboard.opened=await target.getAttribute('aria-expanded')==='true'
+            if(!keyboard.opened)problem('controls','keyboard-choice-not-opened',selector)
+            await page.keyboard.press('Escape')
+            await ui_layers.settle(page,200)
+            await inspectEdges('keyboard escape '+selector)
+            keyboard.returned=await target.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&e.getRootNode().activeElement===e)
+            if(!keyboard.returned)problem('controls','keyboard-escape-or-focus',selector)
+          }
         }
+        await load()
+        const pointer=await controlCheck(page,selector,state=>inspectEdges(state+' '+selector))
+        row.controls.push({...pointer,keyboard})
+        if(pointer.cycle.maxDelta>0.5)problem('stability','scroll-jump',{selector,mode,cycle:pointer.cycle})
+        if(keyboard&&!keyboard.reached)problem('controls','tab-unreachable',selector)
+        if(pointer.choice&&!pointer.menu)problem('controls','choice-not-opened',selector)
+        if(!pointer.escaped)problem('controls','escape-or-focus',selector)
+        if(keyboard&&!keyboard.changed)problem('controls','no-visible-tab-style',selector)
       }
       if(cfg.layers){
         await load()
         // A short document must exercise the same real browser gutter as a long one.
         if(mode==='classic')await page.addStyleTag({content:'body{min-height:calc(100vh + 128px)!important}'})
-        row.layers=await ui_layers.auditLayers(page,cfg.layers)
+        row.layers=await ui_layers.auditLayers(page,cfg.layers,false,name=>inspectEdges('layer '+name))
         if(mode==='classic'&&!row.layers.classicCovered)problem('stability','classic-not-exercised')
         for(const c of row.layers.rows){
           if(mode==='overlay'&&c.cycle.beforeGutter!==0)problem('stability','overlay-not-exercised')
-          if(c.shifted||!c.restored)problem('stability','layer-shift',{name:c.name,mode,delta:c.maxDelta})
+          if(c.shifted||!c.restored)problem('stability','layer-shift',{name:c.name,mode,delta:c.maxDelta,missing:c.cycle.missing,nested:c.cycle.nested})
           if(!c.focusReturned)problem('controls','focus-not-restored',c.name)
+        }
+      }
+      // Replay only declared local actions. Let Playwright reveal the target
+      // before measuring so its own auto-scroll is outside the observed cycle.
+      if(request.steps?.length){
+        await load()
+        row.transitions=[]
+        for(const [i,step] of request.steps.entries()){
+          const target=page.locator(step.selector)
+          await target.click({trial:true})
+          await ui_layers.settle(page,0)
+          const watcher=await page.evaluateHandle(ui_layers.monitor,[])
+          try{
+            await target.click()
+            await ui_layers.settle(page,350)
+            const cycle=await watcher.evaluate(m=>m.snapshot(true))
+            row.transitions.push({step:i+1,cycle})
+            if(cycle.maxDelta>0.5)problem('stability','scroll-jump',{step:i+1,mode,cycle})
+            await inspectEdges('step '+(i+1))
+          }finally{await watcher.dispose()}
         }
       }
     }catch(e){problem('meaning','incomplete-run',{mode,message:e.message.slice(0,250)})}

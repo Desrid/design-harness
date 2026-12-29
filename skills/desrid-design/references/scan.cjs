@@ -52,7 +52,9 @@ async function snapshot(page, probe, screenshot, brief) {
     const result = await page.evaluate(probe);
     const items = await page.evaluate(inventory);
     if (screenshot) await page.screenshot({path:screenshot, fullPage:true, animations:'disabled'});
-    const defects = {}, review = {};
+    const defects = await spacing.auditControls(page), review = {};
+    const edges = await page.evaluate(spacing.iconClearance);
+    if (edges.length) defects.iconEdge = edges;
     if (!await page.evaluate(() => !!document.body.innerText.trim() ||
       document.querySelector('img,svg,video,canvas,iframe,input,select,textarea') !== null)) review.possibleEmptyPage = true;
     if (result.horizontalOverflow) defects.overflowPx = result.documentWidth - result.viewport[0];
@@ -99,10 +101,17 @@ async function inspect(browser, url, viewport, probe, screenshot, config, scenar
       const issues = [...metrics.groups,...metrics.visibility].filter(row=>row.issue);
       if (!metrics.groups.length) issues.push({issue:'no-applicable-groups'});
       if (issues.length) review.spacing = issues.map(({name,index,issue})=>({name,index,issue}));
+      const invalid=issues.filter(row=>['tight-inner','loose-inner','overlap'].includes(row.issue));
+      if(invalid.length)defects.spacingBounds=invalid.map(({name,issue,inner})=>({name,issue,px:inner.inkPx}));
     }
     if (!scenarios && await page.locator('dialog,[aria-modal="true"],[aria-haspopup="dialog"]').count())
       review.layerStabilityUntested = true;
-    const cycles = scenarios && await layers.auditLayers(page,scenarios,mobile);
+    const cycles = scenarios && await layers.auditLayers(page,scenarios,mobile,async name=>{
+      for(const [code,issues] of Object.entries(await spacing.auditControls(page)))
+        (defects[code]??=[]).push({name,issues});
+      const edges=await page.evaluate(spacing.iconClearance);
+      if(edges.length)(defects.layerIconEdge??=[]).push({name,edges});
+    });
     if (cycles) {
       const unstable = cycles.rows.filter(r=>r.shifted || !r.restored);
       if (unstable.length) defects.layerShift = unstable.map(r=>({name:r.name,maxDelta:r.maxDelta,restored:r.restored}));
@@ -114,13 +123,24 @@ async function inspect(browser, url, viewport, probe, screenshot, config, scenar
     const states=steps && [], inventories=[initial.items];
     for (const [i,step] of (steps || []).entries()) {
       const previousErrors=pageErrors;
+      let watcher,cycle;
       try {
+        if(step.click){
+          await page.locator(step.click)[mobile?'tap':'click']({trial:true});
+          await layers.settle(page,0);
+          watcher=await page.evaluateHandle(layers.monitor,[]);
+        }
         await flow.perform(page,step,mobile);
+        if(watcher){
+          await layers.settle(page,250);
+          cycle=await watcher.evaluate(m=>m.snapshot(true));
+        }
       } catch {
         throw Error('Step '+step.name+' at '+viewport.width+': check action and waitFor on the test page');
-      }
+      } finally { if(watcher)await watcher.dispose(); }
       const shot=screenshot && screenshot.replace(/\.png$/,'.step-'+(i+1)+'.png');
       const current=await snapshot(page,probe,shot,step.brief || brief);
+      if(cycle?.maxDelta>0.5)current.defects.scrollJump=cycle;
       await checkState(current,step);
       if (pageErrors>previousErrors) current.defects.pageErrors=pageErrors-previousErrors;
       const {items,...state}=current;

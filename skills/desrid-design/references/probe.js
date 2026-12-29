@@ -219,12 +219,13 @@
       }
     } else if (declared && !el.querySelector('svg,img') && !el.closest('svg')) reviewIcons.push(rect(el));
     if (el.matches(controlSelector) || declared || el.matches('label,[data-control]')) {
-      const hasBorder = ['Top','Right','Bottom','Left'].some(side => parseFloat(css['border'+side+'Width']) > 0 && !['none','hidden'].includes(css['border'+side+'Style']));
-      const outline = css.outlineStyle !== 'none' && parseFloat(css.outlineWidth) > 0;
+      const clear = v => v==='transparent'||/rgba\([^)]*,\s*0\)|\/\s*0%?\)/.test(v);
+      const hasBorder = ['Top','Right','Bottom','Left'].every(side => !clear(css['border'+side+'Color']) && parseFloat(css['border'+side+'Width']) > 0 && !['none','hidden'].includes(css['border'+side+'Style']));
+      const outline = !clear(css.outlineColor) && css.outlineStyle !== 'none' && parseFloat(css.outlineWidth) > 0;
       const shadows = css.boxShadow.split(/,(?![^()]*\))/);
       const ringShadow = shadows.some(shadow => {
         const px = shadow.match(/-?[\d.]+px/g)?.map(parseFloat) || [];
-        return px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;
+        return !clear(shadow) && px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;
       });
       if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) extraRings.push({...rect(el),hover:el.matches(':hover'),active:el.matches(':active'),focusVisible:el.matches(':focus-visible')});
     }

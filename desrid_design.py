@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 from urllib.parse import quote_plus
 
-DATA = {'version': '5.5.0',
+DATA = {'version': '5.5.3',
  'direction': 'Начни с действия человека и отличительного свойства материала. Для нового языка открой аналог '
               'задачи и контрастную работу. Разведи три идеи, силуэты и порядок чтения. Подставь соседний '
               'продукт, сравни шрифты на настоящей строке, потуши графику и сверь интенсивность акцентов в '
@@ -603,7 +603,10 @@ DATA = {'version': '5.5.0',
                                  '{"background":"#ffffff","groups":[{"name":"Название","axis":"y","inner":["h1",".meta"],"outer":[".meta",".options"]}]}. '
                                  'Сверь метки со снимком. При сложном фоне, тени вне блока, обрезке и '
                                  'переносе измерь край вручную. Для других носителей используй те же пары на '
-                                 'экспорте.'],
+                                 'экспорте.',
+                                 'Не допускай касания содержимого и края контейнера. Укажи рабочий диапазон '
+                                 'внутреннего интервала в minInner и maxInner по токенам проекта. Замерь '
+                                 'фактический зазор после загрузки шрифта и изменений состояния.'],
                        'check': 'Сохрани чистый кадр и разметку X/Y с численными интервалами. Сравни '
                                 'ближайшую пару и внешний интервал при одинаковой высоте до и после '
                                 'перестроения, а также после выбора. Отдельно запиши наблюдение, причину и '
@@ -677,7 +680,11 @@ DATA = {'version': '5.5.0',
                                'же способом.',
                                'Закрепи один набор и исходный ID каждого знака. Для нового знака проверь '
                                'источник и лицензию, вес штриха и оптический центр рядом с существующим '
-                               'рядом. Не заменяй фирменный знак похожим глифом.'],
+                               'рядом. Не заменяй фирменный знак похожим глифом.',
+                               'Измерь расстояние от SVG до внутренних границ кнопки или видимой подложки с '
+                               'четырёх сторон. Сохраняй минимум 4 CSS px, при более строгом токене '
+                               'используй его. Для одиночного значка проверь оптическое центрирование. '
+                               'Повтори с длинной подписью, при наведении, Tab и выборе.'],
                      'check': 'Открой ряд на 1× при реальном размере, проверь контраст, направление, имя и '
                               'нажатие по краю цели.',
                      'principle': '16×16 для компактной строки или вложенной команды, 24×24 для обычного '
@@ -773,7 +780,12 @@ DATA = {'version': '5.5.0',
                                 'при неизменной ширине колонки. Сначала проверь постоянный stable. Если он '
                                 'оставляет нежелательную полосу на коротком экране или меняет геометрию, '
                                 'сохрани прежний режим gutter и примени только измеренную компенсацию на '
-                                'время блокировки.'],
+                                'время блокировки.',
+                                'Начни с прокрученной страницы и вложенного списка. Сохраняй место при '
+                                'выборе, обновлении данных и возврате, включая замену DOM. Резервируй полосу '
+                                'на фактическом контейнере прокрутки. Возвращай фокус с preventScroll. '
+                                'Измеряй пиковое смещение в течение перехода, даже если последний кадр '
+                                'совпадает.'],
                       'check': 'Дойди от первой строки до последней и обратно, открой подсказку у края, '
                                'нажми Tab и PageDown в зоне, закрой модалку. Сверь положение страницы, фокус '
                                'и отсутствие двойного вертикального скролла там, где он не нужен.',
@@ -931,7 +943,18 @@ DATA = {'version': '5.5.0',
                                     'px. У отдельно стоящей кнопки собственная форма.',
                                     'Для работы с фронтендом открой component-map и state-contract. Для '
                                     'затронутого состояния сопоставь поведение по клавиатуре и мышью, '
-                                    'события аналитики и результат отправки формы.'],
+                                    'события аналитики и результат отправки формы.',
+                                    'Для выбора одного значения используй оформленный combobox с listbox и '
+                                    'option. Готовый пример в references/choice.js и references/choice.css. '
+                                    'Проверь каждое поле открытым и закрытым, выбор мышью, стрелки, Enter, '
+                                    'Escape, Tab, фокус и прокрутку. Системное меню, прижатый шеврон и '
+                                    'двойной контур блокируют выдачу.',
+                                    'Начни с перечня всех контролов, встроенных частей и всплывающих '
+                                    'состояний. Возьми за основу references/fields.css и '
+                                    'references/fields.js. Для каждой части назначь типографику, размеры, '
+                                    'фон, цвет, форму, отступы и состояния из системы проекта. Измеряй '
+                                    'значок относительно поля и кнопки. Проверь примеры в '
+                                    'references/studio.md.'],
                           'check': 'Проверь замену через обычную точку входа приложения, сопоставь пилот с '
                                    'исходником до раскатки на другие экраны.',
                           'principle': 'Проверь варианты в месте реального использования. Локальный '
@@ -1677,28 +1700,41 @@ DATA = {'version': '5.5.0',
                  'title': 'Пиктограммы',
                  'cards': ['icons'],
                  'question': 'Сверь назначение, формат и фактический размер значков. Отдели графику от '
-                             'элементов управления.',
+                             'элементов управления. Где минимальный зазор между значком и краями элемента в '
+                             'каждом состоянии?',
                  'rule': 'Любая интерфейсная пиктограмма — только SVG в фактическом размере 16×16, 24×24 или '
                          '32×32 CSS px. Запрет действует везде, включая навигацию, кнопки, пустые состояния, '
                          'таблицы и псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, '
                          'лигатуры, иконочные шрифты, растровые пиктограммы и имитацию через CSS. '
                          'Осмысленные математические знаки и обычная пунктуация в содержимом остаются '
                          'текстом. Если понятной подписи достаточно, оставь её без иконки. Размер области '
-                         'нажатия выбирай независимо.'},
+                         'нажатия выбирай независимо. Измерь расстояние от SVG до внутренних границ кнопки '
+                         'или видимой подложки с четырёх сторон. Сохраняй минимум 4 CSS px, при более '
+                         'строгом токене используй его. Для одиночного значка проверь оптическое '
+                         'центрирование. Повтори с длинной подписью, при наведении, Tab и выборе.'},
                 {'id': 'controls',
                  'title': 'Управление',
                  'cards': ['components', 'feedback', 'access'],
                  'question': 'Сверь покой, наведение, нажатие, выбор, ошибку и Tab. Проверь раскрытие, '
-                             'длинное значение и закрытие.',
+                             'длинное значение и закрытие. Для каждого списка измерь отступ SVG, открой меню '
+                             'и проверь единственный контур. Какие части рисует браузер? Сними раскрытые '
+                             'календарь, подсказку и ошибку. Устрани системное оформление во всех '
+                             'состояниях.',
                  'rule': 'Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет '
                          'текста либо изменение существующей границы. Не наслаивай border, outline, ring и '
                          'spread-shadow. Для навигации клавиатурой оставь отчётливо видимый фокус. Для '
-                         'нового выпадающего списка оформи кнопку, список, отступы и состояния как единое '
-                         'целое, сохрани клавиатурный ввод, Escape и возврат фокуса. Системный вид оставь по '
-                         'явному требованию целевого проекта. Применяй :focus-visible, для текстового поля, '
-                         'которое браузер может выделить и при клике, используй одиночный индикатор в той же '
-                         'границе. Проверь мышь и Tab отдельно, включая смену способа ввода в открытом '
-                         'диалоге.'},
+                         'каждого выпадающего списка оформи кнопку, список, отступы и состояния как единое '
+                         'целое, сохрани клавиатурный ввод, Escape и возврат фокуса. В каждом проекте '
+                         'оформляй все видимые элементы и их состояния в единой системе, вплоть до ползунка, '
+                         'маркера, календаря, подсказки, ошибки и прокрутки. Любой оставшийся браузерный вид '
+                         'блокирует выдачу. Сохраняй семантику, доступность, системные настройки контраста и '
+                         'клавиатуру. У полей даты и суммы исключи встроенный календарь и стрелки числа. '
+                         'Системные select и input[list] запрещены во всех проектах, включая стилизованные и '
+                         'скрытые. У шеврона SVG оставь от 12 px до внешнего края и от 8 px до подписи. '
+                         'Центрируй его по высоте. Во всех состояниях допускается только один видимый '
+                         'контур. Применяй :focus-visible, для текстового поля, которое браузер может '
+                         'выделить и при клике, используй одиночный индикатор в той же границе. Проверь мышь '
+                         'и Tab отдельно, включая смену способа ввода в открытом диалоге.'},
                 {'id': 'fonts',
                  'title': 'Шрифты',
                  'cards': ['type'],
@@ -1721,16 +1757,25 @@ DATA = {'version': '5.5.0',
                  'rule': 'Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по '
                          'каждой рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. '
                          'При отсутствии рендера укажи, что осталось проверить. Не объявляй проверку '
-                         'успешной по одним числам из CSS.'},
+                         'успешной по одним числам из CSS. Не допускай касания содержимого и края '
+                         'контейнера. Укажи рабочий диапазон внутреннего интервала в minInner и maxInner по '
+                         'токенам проекта. Замерь фактический зазор после загрузки шрифта и изменений '
+                         'состояния.'},
                 {'id': 'stability',
                  'title': 'Стабильность',
                  'cards': ['scroll', 'overlays'],
-                 'question': 'Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса.',
+                 'question': 'Сверь фон при открытии, замене и закрытии слоя, длину списка и возврат фокуса. '
+                             'Удерживается ли позиция уже прокрученной страницы и каждого вложенного списка '
+                             'на всём переходе?',
                  'rule': 'Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или '
                          'исчезновении полосы прокрутки. При открытии, смене и закрытии слоя удержи '
                          'координаты и ширину фона, закреплённых элементов и позицию чтения. Проверь весь '
                          'переход с обычной полосой и без занимающей место полосы. Без проверки с реальной '
-                         'шириной полосы укажи пробел в приёмке.'}],
+                         'шириной полосы укажи пробел в приёмке. Начни с прокрученной страницы и вложенного '
+                         'списка. Сохраняй место при выборе, обновлении данных и возврате, включая замену '
+                         'DOM. Резервируй полосу на фактическом контейнере прокрутки. Возвращай фокус с '
+                         'preventScroll. Измеряй пиковое смещение в течение перехода, даже если последний '
+                         'кадр совпадает.'}],
  'policy': '## Обязательные правила интерфейса\n'
            '\n'
            'Проверяй эти правила и в итоговой сборке. Точное ТЗ, обязательные требования проекта, '
@@ -1749,15 +1794,23 @@ DATA = {'version': '5.5.0',
            'псевдоэлементы. Исключи текстовые стрелки, emoji, буквы вместо значка, лигатуры, иконочные '
            'шрифты, растровые пиктограммы и имитацию через CSS. Осмысленные математические знаки и обычная '
            'пунктуация в содержимом остаются текстом. Если понятной подписи достаточно, оставь её без '
-           'иконки. Размер области нажатия выбирай независимо.\n'
+           'иконки. Размер области нажатия выбирай независимо. Измерь расстояние от SVG до внутренних границ '
+           'кнопки или видимой подложки с четырёх сторон. Сохраняй минимум 4 CSS px, при более строгом '
+           'токене используй его. Для одиночного значка проверь оптическое центрирование. Повтори с длинной '
+           'подписью, при наведении, Tab и выборе.\n'
            '3. Для hover, pressed, выбранного состояния и клика мышью используй заливку, цвет текста либо '
            'изменение существующей границы. Не наслаивай border, outline, ring и spread-shadow. Для '
-           'навигации клавиатурой оставь отчётливо видимый фокус. Для нового выпадающего списка оформи '
+           'навигации клавиатурой оставь отчётливо видимый фокус. Для каждого выпадающего списка оформи '
            'кнопку, список, отступы и состояния как единое целое, сохрани клавиатурный ввод, Escape и '
-           'возврат фокуса. Системный вид оставь по явному требованию целевого проекта. Применяй '
-           ':focus-visible, для текстового поля, которое браузер может выделить и при клике, используй '
-           'одиночный индикатор в той же границе. Проверь мышь и Tab отдельно, включая смену способа ввода в '
-           'открытом диалоге.\n'
+           'возврат фокуса. В каждом проекте оформляй все видимые элементы и их состояния в единой системе, '
+           'вплоть до ползунка, маркера, календаря, подсказки, ошибки и прокрутки. Любой оставшийся '
+           'браузерный вид блокирует выдачу. Сохраняй семантику, доступность, системные настройки контраста '
+           'и клавиатуру. У полей даты и суммы исключи встроенный календарь и стрелки числа. Системные '
+           'select и input[list] запрещены во всех проектах, включая стилизованные и скрытые. У шеврона SVG '
+           'оставь от 12 px до внешнего края и от 8 px до подписи. Центрируй его по высоте. Во всех '
+           'состояниях допускается только один видимый контур. Применяй :focus-visible, для текстового поля, '
+           'которое браузер может выделить и при клике, используй одиночный индикатор в той же границе. '
+           'Проверь мышь и Tab отдельно, включая смену способа ввода в открытом диалоге.\n'
            '4. Подключай Google Fonts по запросу или явному типографическому основанию. Сначала проверь '
            'семейство, нужный алфавит и начертания. Загружай только используемые стили. Для автономной '
            'поставки бери файл и лицензию из официального каталога.\n'
@@ -1766,11 +1819,17 @@ DATA = {'version': '5.5.0',
            'Различай связи по видимым расстояниям внутри группы и между соседними группами.\n'
            '6. Перед показом интерфейса проверь после рендера ближайшую пару и соседнюю группу по каждой '
            'рабочей оси. Сохрани снимок с разметкой видимых интервалов и исходный вид. При отсутствии '
-           'рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS.\n'
+           'рендера укажи, что осталось проверить. Не объявляй проверку успешной по одним числам из CSS. Не '
+           'допускай касания содержимого и края контейнера. Укажи рабочий диапазон внутреннего интервала в '
+           'minInner и maxInner по токенам проекта. Замерь фактический зазор после загрузки шрифта и '
+           'изменений состояния.\n'
            '7. Блокирующее замечание для веб-интерфейсов — скачок фона при появлении или исчезновении полосы '
            'прокрутки. При открытии, смене и закрытии слоя удержи координаты и ширину фона, закреплённых '
            'элементов и позицию чтения. Проверь весь переход с обычной полосой и без занимающей место '
-           'полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке.',
+           'полосы. Без проверки с реальной шириной полосы укажи пробел в приёмке. Начни с прокрученной '
+           'страницы и вложенного списка. Сохраняй место при выборе, обновлении данных и возврате, включая '
+           'замену DOM. Резервируй полосу на фактическом контейнере прокрутки. Возвращай фокус с '
+           'preventScroll. Измеряй пиковое смещение в течение перехода, даже если последний кадр совпадает.',
  'environments': {'web': ['Публичный веб',
                           'Переход по прямой ссылке и кнопка «Назад» должны восстановить контекст. Проверь '
                           'узкую ширину, zoom и клавиатуру.'],
@@ -2198,12 +2257,12 @@ DATA = {'version': '5.5.0',
             'штрихи при фактических 16 px. Если знак лишний после чтения подписи, удали. |\n'
             '\n'
             '**Порядок выбора.** Проверь компонент текущей системы и доступную семантику. Для нового меню '
-            'выбора спроектируй раскрытое состояние, клавиатуру, возврат фокуса и выбор. Нативная семантика '
-            'не требует оставлять системный вид. Утверждённый компонент проекта имеет приоритет. На одном '
-            'фрагменте проверь ввод мышью, клавиатурой, показ ошибки, длинную метку, disabled и повтор. Если '
-            'компонент требует второй библиотеки для единственного поведения, оцени цену зависимостей и '
-            'вероятность расхождения тем. Ссылка на красивый пример сама по себе не подтверждает '
-            'совместимость.\n'
+            'выбора спроектируй раскрытое состояние, клавиатуру, возврат фокуса и выбор. Сохрани семантику, '
+            'замени системный вид каждого элемента и всех его частей. Утверждённый компонент проекта имеет '
+            'приоритет. На одном фрагменте проверь ввод мышью, клавиатурой, показ ошибки, длинную метку, '
+            'disabled и повтор. Если компонент требует второй библиотеки для единственного поведения, оцени '
+            'цену зависимостей и вероятность расхождения тем. Ссылка на красивый пример сама по себе не '
+            'подтверждает совместимость.\n'
             '\n'
             '## Цветовые пары: от палитры к читаемому состоянию\n'
             '\n'
@@ -2511,7 +2570,9 @@ DATA = {'version': '5.5.0',
          '    const items = await page.evaluate(inventory);\n'
          '    if (screenshot) await page.screenshot({path:screenshot, fullPage:true, '
          "animations:'disabled'});\n"
-         '    const defects = {}, review = {};\n'
+         '    const defects = await spacing.auditControls(page), review = {};\n'
+         '    const edges = await page.evaluate(spacing.iconClearance);\n'
+         '    if (edges.length) defects.iconEdge = edges;\n'
          '    if (!await page.evaluate(() => !!document.body.innerText.trim() ||\n'
          "      document.querySelector('img,svg,video,canvas,iframe,input,select,textarea') !== null)) "
          'review.possibleEmptyPage = true;\n'
@@ -2564,11 +2625,20 @@ DATA = {'version': '5.5.0',
          '      const issues = [...metrics.groups,...metrics.visibility].filter(row=>row.issue);\n'
          "      if (!metrics.groups.length) issues.push({issue:'no-applicable-groups'});\n"
          '      if (issues.length) review.spacing = issues.map(({name,index,issue})=>({name,index,issue}));\n'
+         '      const '
+         "invalid=issues.filter(row=>['tight-inner','loose-inner','overlap'].includes(row.issue));\n"
+         '      '
+         'if(invalid.length)defects.spacingBounds=invalid.map(({name,issue,inner})=>({name,issue,px:inner.inkPx}));\n'
          '    }\n'
          '    if (!scenarios && await '
          'page.locator(\'dialog,[aria-modal="true"],[aria-haspopup="dialog"]\').count())\n'
          '      review.layerStabilityUntested = true;\n'
-         '    const cycles = scenarios && await layers.auditLayers(page,scenarios,mobile);\n'
+         '    const cycles = scenarios && await layers.auditLayers(page,scenarios,mobile,async name=>{\n'
+         '      for(const [code,issues] of Object.entries(await spacing.auditControls(page)))\n'
+         '        (defects[code]??=[]).push({name,issues});\n'
+         '      const edges=await page.evaluate(spacing.iconClearance);\n'
+         '      if(edges.length)(defects.layerIconEdge??=[]).push({name,edges});\n'
+         '    });\n'
          '    if (cycles) {\n'
          '      const unstable = cycles.rows.filter(r=>r.shifted || !r.restored);\n'
          '      if (unstable.length) defects.layerShift = '
@@ -2582,14 +2652,25 @@ DATA = {'version': '5.5.0',
          '    const states=steps && [], inventories=[initial.items];\n'
          '    for (const [i,step] of (steps || []).entries()) {\n'
          '      const previousErrors=pageErrors;\n'
+         '      let watcher,cycle;\n'
          '      try {\n'
+         '        if(step.click){\n'
+         "          await page.locator(step.click)[mobile?'tap':'click']({trial:true});\n"
+         '          await layers.settle(page,0);\n'
+         '          watcher=await page.evaluateHandle(layers.monitor,[]);\n'
+         '        }\n'
          '        await flow.perform(page,step,mobile);\n'
+         '        if(watcher){\n'
+         '          await layers.settle(page,250);\n'
+         '          cycle=await watcher.evaluate(m=>m.snapshot(true));\n'
+         '        }\n'
          '      } catch {\n'
          "        throw Error('Step '+step.name+' at '+viewport.width+': check action and waitFor on the "
          "test page');\n"
-         '      }\n'
+         '      } finally { if(watcher)await watcher.dispose(); }\n'
          "      const shot=screenshot && screenshot.replace(/\\.png$/,'.step-'+(i+1)+'.png');\n"
          '      const current=await snapshot(page,probe,shot,step.brief || brief);\n'
+         '      if(cycle?.maxDelta>0.5)current.defects.scrollJump=cycle;\n'
          '      await checkState(current,step);\n'
          '      if (pageErrors>previousErrors) current.defects.pageErrors=pageErrors-previousErrors;\n'
          '      const {items,...state}=current;\n'
@@ -2729,10 +2810,13 @@ DATA = {'version': '5.5.0',
                "    if (!g || !word(g.name) || names.has(g.name) || !['x','y'].includes(g.axis) ||\n"
                '        !pair(g.inner) || !pair(g.outer) || (g.minWidth ?? 0) > (g.maxWidth ?? Infinity))\n'
                "      throw Error('spacing: invalid or duplicate group');\n"
-               "    for (const prop of ['minWidth','maxWidth','minDelta','maxOuter']) {\n"
+               "    for (const prop of ['minWidth','maxWidth','minDelta','maxOuter','minInner','maxInner']) "
+               '{\n'
                '      if (g[prop] !== undefined && (!Number.isFinite(g[prop]) || g[prop] < 0))\n'
                "        throw Error('spacing: invalid ' + prop);\n"
                '    }\n'
+               "    if ((g.minInner??0)>(g.maxInner??Infinity)) throw Error('spacing: invalid inner "
+               "range');\n"
                '    names.add(g.name);\n'
                '  }\n'
                '  return cfg;\n'
@@ -2844,6 +2928,8 @@ DATA = {'version': '5.5.0',
                '    else {\n'
                '      row.deltaPx=outer.inkPx-inner.inkPx;\n'
                "      if (Math.min(inner.inkPx,outer.inkPx)<0) row.issue='overlap';\n"
+               "      else if (inner.inkPx<(g.minInner??1)) row.issue='tight-inner';\n"
+               "      else if (inner.inkPx>(g.maxInner??Infinity)) row.issue='loose-inner';\n"
                "      else if (row.deltaPx<=0) row.issue='weak-grouping';\n"
                "      else if (row.deltaPx<(g.minDelta??0)) row.issue='low-separation';\n"
                "      else if (outer.inkPx>(g.maxOuter??Infinity)) row.issue='excess-space';\n"
@@ -2861,7 +2947,226 @@ DATA = {'version': '5.5.0',
                '  return {groups:groupsMeasured,visibility};\n'
                '}\n'
                '\n'
-               'module.exports = {readSpacing, auditSpacing};\n',
+               '// Runs in the inspected document. Measure the rendered box, including transforms.\n'
+               '// A transparent, unpainted wrapper is not the edge of a button or a panel.\n'
+               'function iconClearance() {\n'
+               '  const problems=[]\n'
+               '  const '
+               "control='button,a[href],summary,[role=button],[role=tab],[role=switch],[role=menuitem],[role=option],[role=combobox]'\n"
+               '  const parent=e=>e.parentElement||e.getRootNode().host\n'
+               "  const sides=['left','top','right','bottom']\n"
+               '  const '
+               "label=e=>e.id?'#'+e.id:e.localName+':nth-child('+(Array.prototype.indexOf.call(e.parentNode.children,e)+1)+')'\n"
+               "  const visibleColor=c=>c!=='transparent'&&!/[,/]\\s*0\\s*\\)$/.test(c)\n"
+               '  function visit(root){\n'
+               "    for(const e of root.querySelectorAll('*')){\n"
+               '      if(e.shadowRoot)visit(e.shadowRoot)\n'
+               '      if(!e.matches(\'svg,[data-icon],img[src*=".svg" '
+               'i],img[src^="data:image/svg+xml"]\')||e.ownerSVGElement)continue\n'
+               "      if(e.localName!=='svg'&&e.querySelector('svg,img'))continue\n"
+               '      const r=e.getBoundingClientRect()\n'
+               "      if(!r.width||!r.height||getComputedStyle(e).visibility!=='visible')continue\n"
+               "      if(r.width>40&&r.width>=2*r.height&&!e.hasAttribute('data-icon')&&\n"
+               '        e.closest(\'[data-logo],.logo,[class$="-logo" i],[class*="-logo " i]\'))continue\n'
+               '      const boxes=[]\n'
+               '      let inControl=false,hidden=false\n'
+               '      for(let a=e;a;a=parent(a)){\n'
+               '        const s=getComputedStyle(a)\n'
+               '        if(+s.opacity===0){hidden=true;break}\n'
+               "        if(a===e||s.display==='contents')continue\n"
+               '        const interactive=a.matches(control)\n'
+               '        inControl ||= interactive\n'
+               '        const '
+               "bordered=sides.some(k=>parseFloat(s.getPropertyValue('border-'+k+'-width'))>0)\n"
+               '        const '
+               "painted=visibleColor(s.backgroundColor)||s.backgroundImage!=='none'||bordered||s.boxShadow!=='none'\n"
+               '        '
+               "if(interactive||painted||a.hasAttribute('data-icon-inset')||a===document.documentElement)\n"
+               '          boxes.push({a,s,interactive})\n'
+               '      }\n'
+               "      if(hidden||(!inControl&&!e.hasAttribute('data-icon')&&\n"
+               "         (e.hasAttribute('data-art')||Math.max(r.width,r.height)>32)))continue\n"
+               '      for(const {a,s,interactive} of boxes){\n'
+               '        const q=a.getBoundingClientRect()\n'
+               '        if(!q.width||!q.height)continue\n'
+               "        const min=Math.max(4,Number(a.getAttribute('data-icon-inset'))||0)\n"
+               '        const gaps=[r.left-q.left,r.top-q.top,q.right-r.right,q.bottom-r.bottom]\n'
+               "        // Test a scroller's own content edges rather than its current crop.\n"
+               '        if(/auto|scroll/.test(s.overflowY)&&a!==document.documentElement){\n'
+               '          gaps[1]+=a.scrollTop\n'
+               '          gaps[3]+=a.scrollHeight-a.clientHeight-a.scrollTop\n'
+               '        }\n'
+               '        if(/auto|scroll/.test(s.overflowX)&&a!==document.documentElement){\n'
+               '          const range=a.scrollWidth-a.clientWidth\n'
+               "          const left=s.direction==='rtl'?range+a.scrollLeft:a.scrollLeft\n"
+               '          gaps[0]+=left\n'
+               '          gaps[2]+=range-left\n'
+               '        }\n'
+               '        const failures={}\n'
+               '        sides.forEach((side,i)=>{\n'
+               "          const px=gaps[i]-parseFloat(s.getPropertyValue('border-'+side+'-width'))\n"
+               '          if(px<min-0.01)failures[side]=Math.round(px*100)/100\n'
+               '        })\n'
+               '        '
+               'if(Object.keys(failures).length)problems.push({icon:label(e),container:label(a),min,px:failures})\n'
+               "        if(interactive||a.hasAttribute('data-icon-inset'))break\n"
+               '        // A scrolling list may legitimately have items beyond its visible window.\n'
+               "        if(/auto|scroll/.test(s.overflowX+' '+s.overflowY))break\n"
+               '      }\n'
+               '    }\n'
+               '  }\n'
+               '  visit(document)\n'
+               '  return problems\n'
+               '}\n'
+               '\n'
+               '// Run in each live document. Return selectors and geometry only, never values.\n'
+               'function controlDefects(required) {\n'
+               '  const issues={}\n'
+               '  const hit=(key,detail)=>(issues[key]??=[]).push(detail)\n'
+               "  const clear=v=>v==='transparent'||/rgba\\([^)]*,\\s*0\\)|\\/\\s*0%?\\)/.test(v)\n"
+               '  const '
+               'shown=e=>e&&e.getClientRects().length&&e.checkVisibility({opacityProperty:true,visibilityProperty:true})\n'
+               '  // Computed pseudo styles in Chromium can alias the host input. Check matched\n'
+               '  // author rules for BOTH slider parts, including stylesheets in open shadows.\n'
+               '  function sliderSkin(root,el){\n'
+               '    const skin={thumb:{},track:{}}\n'
+               '    function visit(rules){\n'
+               '      for(const rule of rules){\n'
+               '        if(rule.media&&!matchMedia(rule.media.mediaText).matches)continue\n'
+               '        '
+               "if(rule.constructor.name==='CSSSupportsRule'&&!CSS.supports(rule.conditionText))continue\n"
+               '        if(rule.cssRules)visit(rule.cssRules)\n'
+               '        if(!rule.selectorText)continue\n'
+               "        for(const sel of rule.selectorText.split(',')){\n"
+               '          const '
+               'm=sel.trim().match(/^(.*)::-(webkit-slider-thumb|webkit-slider-runnable-track|moz-range-thumb|moz-range-track)$/)\n'
+               '          if(!m)continue\n'
+               "          try{if(!el.matches(m[1]||'*'))continue}catch{continue}\n"
+               "          const part=skin[m[2].endsWith('thumb')?'thumb':'track']\n"
+               '          for(const k of rule.style)part[k]=rule.style.getPropertyValue(k)\n'
+               '          // var() on a shorthand leaves longhands empty until computed-value time.\n'
+               '          if(rule.style.background)part.background=rule.style.background\n'
+               '        }\n'
+               '      }\n'
+               '    }\n'
+               '    for(const sheet of [...root.styleSheets,...(root.adoptedStyleSheets||[])]){\n'
+               '      '
+               'if(sheet.disabled||sheet.media?.mediaText&&!matchMedia(sheet.media.mediaText).matches)continue\n'
+               '      try{visit(sheet.cssRules)}catch{/* inaccessible styles cannot prove a custom skin */}\n'
+               '    }\n'
+               '    const '
+               "painted=part=>part.height&&(part.background||part['background-color']||part['background-image']||part['border-top-color'])\n"
+               '    return painted(skin.thumb)&&painted(skin.track)&&skin.thumb.width&&\n'
+               '      '
+               "(skin.thumb.appearance==='none'||skin.thumb['-webkit-appearance']==='none'||CSS.supports('-moz-appearance','none'))\n"
+               '  }\n'
+               '  const roots=[document]\n'
+               '  for(const root of roots){\n'
+               '    for(const node of '
+               "root.querySelectorAll('*'))if(node.shadowRoot)roots.push(node.shadowRoot)\n"
+               '    for(const el of '
+               "root.querySelectorAll('[title],form,dialog,audio[controls],video[controls],meter,progress,select,input[list],button,a[href],input,textarea,summary,[role=button],[role=combobox],[aria-haspopup=listbox],[role=switch],[role=option],[role=tab],[role=radio],[data-control]')){\n"
+               "      const id=el.id?'#'+el.id:el.localName\n"
+               "      if(el.matches('select,input[list]'))hit('system-select',id)\n"
+               '      // Hidden pickers and number inputs can still be activated programmatically.\n'
+               '      '
+               "if(el.localName==='input'&&['number','date','month','week','datetime-local','time','color','search'].includes(el.type))\n"
+               "        hit('system-input',{id,type:el.type})\n"
+               '      '
+               "if(el.matches('audio[controls],video[controls],meter,progress'))hit('system-widget',id)\n"
+               '      if(!shown(el))continue\n'
+               '      const s=getComputedStyle(el)\n'
+               '      '
+               "if(el.matches('[title]:not(iframe)')&&el.getAttribute('title').trim())hit('system-tooltip',id)\n"
+               "      if(el.matches('input[type=file]'))hit('system-file',id)\n"
+               '      '
+               "if(el.matches('button,input,textarea')&&(s.appearance!=='none'||['inset','outset'].includes(s.borderTopStyle)))\n"
+               "        hit('system-appearance',id)\n"
+               "      if(el.matches('textarea')&&s.resize!=='none')hit('system-resizer',id)\n"
+               '      '
+               "if(el.matches('summary')&&s.display.includes('list-item')&&s.listStyleType!=='none')hit('system-marker',id)\n"
+               "      if(el.matches('input[type=range]')&&!sliderSkin(root,el))hit('system-slider',id)\n"
+               '      '
+               "if(el.matches('form:not([novalidate])')&&el.querySelector('[required],[pattern],[type=email],[type=url],[minlength]'))\n"
+               "        hit('system-validation',id)\n"
+               '      '
+               "if(el.matches('dialog[open]')&&['outset','inset'].includes(s.borderTopStyle))hit('system-dialog',id)\n"
+               "      if(el.matches('[data-calendar]')){\n"
+               "        const field=root.getElementById(el.dataset.calendar),icon=el.querySelector('svg')\n"
+               "        if(!shown(field)||!shown(icon))hit('missing-field-icon',id)\n"
+               '        else{\n'
+               '          const r=field.getBoundingClientRect(),g=icon.getBoundingClientRect()\n'
+               '          const inset=r.right-g.right,dy=Math.abs(g.top+g.bottom-r.top-r.bottom)/2\n'
+               '          const gap=parseFloat(getComputedStyle(field).paddingRight)-inset-g.width\n'
+               "          if(inset<12||dy>1||gap<8)hit('field-icon-spacing',{id,inset,dy,gap})\n"
+               '        }\n'
+               '        if(required&&!required.some(selector=>{try{return el.matches(selector)}catch{return '
+               "false}}))hit('untested-calendar',id)\n"
+               "        if(el.getAttribute('aria-expanded')==='true'){\n"
+               "          const calendar=root.getElementById(el.getAttribute('aria-controls'))\n"
+               '          '
+               "if(!shown(calendar)||!calendar.matches('[role=dialog]')||!calendar.querySelector('[data-day]'))hit('missing-calendar',id)\n"
+               '        }\n'
+               '      }\n'
+               '      const '
+               "border=['Top','Bottom','Left','Right'].every(k=>parseFloat(s['border'+k+'Width'])>0&&!clear(s['border'+k+'Color']))\n"
+               '      const '
+               "outline=parseFloat(s.outlineWidth)>0&&s.outlineStyle!=='none'&&!clear(s.outlineColor)\n"
+               '      const rings=s.boxShadow.split(/,(?![^(]*\\))/).filter(v=>{\n'
+               '        const [x,y,blur,spread]=(v.match(/-?[\\d.]+px/g)||[]).map(parseFloat)\n'
+               '        return !clear(v)&&x===0&&y===0&&blur<1&&spread>0\n'
+               '      })\n'
+               "      if(+border + +outline + rings.length>1)hit('double-ring',id)\n"
+               "      if(!el.matches('[role=combobox],[aria-haspopup=listbox]'))continue\n"
+               '      if(required&&!required.some(selector=>{try{return el.matches(selector)}catch{return '
+               "false}}))hit('untested-choice',id)\n"
+               "      const svg=[...el.querySelectorAll('svg')].filter(shown).at(-1)\n"
+               '      '
+               "if(!svg||!svg.querySelector('path,polyline,polygon,line,use,image'))hit('missing-chevron',id)\n"
+               '      if(svg){\n'
+               '        const '
+               "box=el.getBoundingClientRect(),r=svg.getBoundingClientRect(),rtl=s.direction==='rtl'\n"
+               '        const inset=rtl?r.left-box.left:box.right-r.right\n'
+               '        const dy=Math.abs(r.top+r.bottom-box.top-box.bottom)/2\n'
+               '        let gap=Infinity\n'
+               '        const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT)\n'
+               '        for(let t=walker.nextNode();t;t=walker.nextNode()){\n'
+               "          if(!t.textContent.trim()||t.parentElement.closest('svg'))continue\n"
+               '          const range=document.createRange()\n'
+               '          range.selectNodeContents(t)\n'
+               '          const '
+               'b=t.parentElement===el?range.getBoundingClientRect():t.parentElement.getBoundingClientRect()\n'
+               '          if(b.width)gap=Math.min(gap,rtl?b.left-r.right:r.left-b.right)\n'
+               '        }\n'
+               '        if(![16,24,32].includes(r.width)||r.height!==r.width||inset<12||dy>1||gap<8)\n'
+               '          '
+               "hit('chevron-spacing',{id,inset,dy,gap:Number.isFinite(gap)?gap:null,width:r.width,height:r.height})\n"
+               '      }\n'
+               "      const expanded=el.getAttribute('aria-expanded')\n"
+               "      if(expanded==='true'){\n"
+               "        const popup=root.getElementById(el.getAttribute('aria-controls'))\n"
+               '        '
+               "if(!shown(popup)||!popup.matches('[role=listbox]')||![...popup.querySelectorAll('[role=option]')].some(shown))\n"
+               "          hit('missing-listbox',id)\n"
+               "      }else if(expanded!=='false')hit('missing-expanded',id)\n"
+               '    }\n'
+               '  }\n'
+               '  return issues\n'
+               '}\n'
+               '\n'
+               'async function auditControls(page,required){\n'
+               '  const found={}\n'
+               '  for(const frame of page.frames()){\n'
+               '    const results=await '
+               'frame.evaluate(controlDefects,frame===page.mainFrame()?required:undefined)\n'
+               '    for(const [code,items] of Object.entries(results))(found[code]??=[]).push(...items)\n'
+               '  }\n'
+               '  return found\n'
+               '}\n'
+               '\n'
+               '\n'
+               'module.exports = {controlDefects, auditControls, readSpacing, auditSpacing, '
+               'iconClearance};\n',
  'layers_js': '// Explicit, local test scenarios only. No UI actions on a regular scan.\n'
               "const fs = require('node:fs');\n"
               '\n'
@@ -2890,12 +3195,40 @@ DATA = {'version': '5.5.0',
               '  const start=bounds(), x=scrollX, y=scrollY, root=document.documentElement;\n'
               '  const beforeGutter=innerWidth-root.clientWidth;\n'
               '  const scrollable=root.scrollHeight>root.clientHeight;\n'
-              '  const peak=start.map(()=>[0,0,0,0]);\n'
-              '  let dx=0, dy=0, frames=0, raf, missing=false;\n'
+              '  const peak=start.map(()=>[0,0,0,0]), regions=[];\n'
+              '  const rootWidth=root.getBoundingClientRect().width;\n'
+              '  // Reconnect a replaced scroll region after a framework re-renders its children.\n'
+              '  function collect(scope){\n'
+              "    for(const el of scope.querySelectorAll('*')){\n"
+              '      if(el.shadowRoot)collect(el.shadowRoot);\n'
+              '      if(el===document.scrollingElement||!el.clientWidth||!el.clientHeight)continue;\n'
+              '      const style=getComputedStyle(el);\n'
+              '      if(!el.scrollTop&&!el.scrollLeft&&\n'
+              '        !(el.scrollHeight>el.clientHeight&&/auto|scroll/.test(style.overflowY))&&\n'
+              '        !(el.scrollWidth>el.clientWidth&&/auto|scroll/.test(style.overflowX)))continue;\n'
+              "      let selector='';\n"
+              '      for(let n=el;n;n=n.parentElement){\n'
+              '        const '
+              "label=n.id?'#'+CSS.escape(n.id):n.localName+':nth-child('+(Array.prototype.indexOf.call(n.parentNode.children,n)+1)+')';\n"
+              "        selector=label+(selector?' > '+selector:'');\n"
+              '        if(n.id)break;\n'
+              '      }\n'
+              '      regions.push({scope,el,selector,x:el.scrollLeft,y:el.scrollTop,dx:0,dy:0});\n'
+              '    }\n'
+              '  }\n'
+              '  collect(document);\n'
+              '  let dx=0, dy=0, widthDelta=0, frames=0, raf, missing=false;\n'
               '  function sample() {\n'
               '    frames++;\n'
               '    dx=Math.max(dx,Math.abs(scrollX-x));\n'
               '    dy=Math.max(dy,Math.abs(scrollY-y));\n'
+              '    widthDelta=Math.max(widthDelta,Math.abs(root.getBoundingClientRect().width-rootWidth));\n'
+              '    for(const r of regions){\n'
+              '      const el=r.el.isConnected?r.el:r.scope.querySelector(r.selector);\n'
+              '      if(!el||!el.getClientRects().length)continue;\n'
+              '      r.dx=Math.max(r.dx,Math.abs(el.scrollLeft-r.x));\n'
+              '      r.dy=Math.max(r.dy,Math.abs(el.scrollTop-r.y));\n'
+              '    }\n'
               '    bounds().forEach((box,i)=>{\n'
               '      if (!box || !start[i]) { missing=true; return; }\n'
               '      for(let j=0;j<4;j++) peak[i][j]=Math.max(peak[i][j],Math.abs(box[j]-start[i][j]));\n'
@@ -2907,10 +3240,30 @@ DATA = {'version': '5.5.0',
               '    snapshot(done) {\n'
               '      sample();\n'
               '      if(done)cancelAnimationFrame(raf);\n'
+              '      const '
+              'nested=regions.filter(r=>r.dx||r.dy).map(({selector,x,y,dx,dy})=>({selector,x,y,dx,dy}));\n'
+              '      const '
+              'maxDelta=Math.max(dx,dy,widthDelta,...nested.flatMap(r=>[r.dx,r.dy]),...peak.flat());\n'
               '      return {scrollable,beforeGutter,gutter:innerWidth-root.clientWidth,frames,missing,\n'
+              '        maxDelta,widthDelta,nested,regions:regions.length,start:{x,y},\n'
               '        peak:peak.map(([x,y,width,height])=>({x,y,width,height})),scrollDelta:{x:dx,y:dy}};\n'
               '    }\n'
               '  };\n'
+              '}\n'
+              '\n'
+              '// Exercise a non-zero reading position only where the trigger remains visible.\n'
+              'function seedScroll(el){\n'
+              '  const seeded=[];\n'
+              '  for(let a=el.parentElement;a;a=a.parentElement){\n'
+              '    if(a===document.body||a.scrollTop||a.scrollHeight<=a.clientHeight)continue;\n'
+              '    '
+              'if(a!==document.scrollingElement&&!/auto|scroll/.test(getComputedStyle(a).overflowY))continue;\n'
+              "    if(a===document.scrollingElement&&getComputedStyle(el).position==='fixed')continue;\n"
+              '    const top=a===document.scrollingElement?0:a.getBoundingClientRect().top+a.clientTop;\n'
+              '    const d=Math.floor(Math.min(48,el.getBoundingClientRect().top-top-8));\n'
+              "    if(d>0){a.scrollTo({top:d,behavior:'instant'});if(a.scrollTop)seeded.push(a.scrollTop)}\n"
+              '  }\n'
+              '  return seeded;\n'
               '}\n'
               '\n'
               'async function settle(page,ms) {\n'
@@ -2922,7 +3275,7 @@ DATA = {'version': '5.5.0',
               '  },ms);\n'
               '}\n'
               '\n'
-              'async function auditLayers(page,cfg,mobile=false) {\n'
+              'async function auditLayers(page,cfg,mobile=false,onOpen=null) {\n'
               "  const activate=mobile?'tap':'click';\n"
               '  const rows=[];\n'
               '  const opts={timeout:4000};\n'
@@ -2932,6 +3285,8 @@ DATA = {'version': '5.5.0',
               '    const trigger=page.locator(c.open), layer=page.locator(c.layer);\n'
               "    if(await layer.isVisible())throw Error('layers: overlay must initially be closed');\n"
               '    await trigger[activate]({...opts,trial:true});\n'
+              '    const seeded=await trigger.evaluate(seedScroll);\n'
+              '    await trigger[activate]({...opts,trial:true});\n'
               '    await settle(page,0);\n'
               '    const handle=await page.evaluateHandle(monitor,cfg.anchors);\n'
               '    try {\n'
@@ -2939,24 +3294,25 @@ DATA = {'version': '5.5.0',
               "      await layer.waitFor({state:'visible', ...opts});\n"
               '      await settle(page,cfg.settleMs);\n'
               '      const opened=await handle.evaluate(m=>m.snapshot(false));\n'
+              '      if(onOpen)await onOpen(c.name);\n'
               "      if(c.close==='Escape')await page.keyboard.press('Escape');\n"
               '      else await page.locator(c.close)[activate](opts);\n'
               "      await layer.waitFor({state:'hidden', ...opts});\n"
               '      await settle(page,cfg.settleMs);\n'
               '      const cycle=await handle.evaluate(m=>m.snapshot(true));\n'
-              '      const '
-              'maxDelta=Math.max(cycle.scrollDelta.x,cycle.scrollDelta.y,...cycle.peak.flatMap(Object.values));\n'
+              '      const maxDelta=cycle.maxDelta;\n'
               '      const focusReturned=await '
               'trigger.evaluate(el=>el===document.activeElement||el.contains(document.activeElement));\n'
-              '      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,\n'
-              '        shifted:maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});\n'
+              '      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,seeded,\n'
+              '        '
+              'shifted:cycle.missing||maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});\n'
               '    } finally { await handle.dispose(); }\n'
               '  }\n'
               '  return {rows, tolerance:cfg.tolerance,classicCovered:rows.some(r=>r.cycle.scrollable && '
               'r.cycle.beforeGutter>0)};\n'
               '}\n'
               '\n'
-              'module.exports={readLayers,auditLayers};\n',
+              'module.exports={readLayers,auditLayers,monitor,seedScroll,settle};\n',
  'content_js': '// The brief stays in Node. Only CSS selectors are passed to the page.\n'
                "const fs = require('node:fs');\n"
                "const read = file => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\\uFEFF/,''));\n"
@@ -4722,6 +5078,10 @@ DATA = {'version': '5.5.0',
                'личность автора, не читает содержание отчёта и не запускает продукт.\n',
  'training': '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" '
              'content="width=device-width,initial-scale=1"><title>Обучающие пары</title><style>\n'
+             'button,input,textarea{appearance:none}textarea{resize:none}\n'
+             'summary{list-style:none}summary::-webkit-details-marker{display:none}\n'
+             'button:focus-visible,summary:focus-visible{border-color:transparent;outline:2px solid '
+             'currentColor;outline-offset:2px}\n'
              '*{box-sizing:border-box}body{max-width:980px;margin:32px auto;padding:0 20px;font:16px/1.5 '
              'system-ui;color:#222831;background:#fafafa}h1,h2,p{margin:0 0 12px}section{margin:32px '
              '0}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}figure{margin:0;background:white;padding:16px;border:1px '
@@ -4746,11 +5106,12 @@ DATA = {'version': '5.5.0',
              'фрагменте верх текста и ось маркера сохраняют положение при переключении.</p></section>\n'
              '<section><h2>Содержание команды</h2><div class="pair"><figure><figcaption>До</figcaption><div '
              'class="over">УПРАВЛЕНИЕ ФИЛЬТРАМИ</div><b>Фильтры</b><p>Настройте параметры '
-             'фильтрации.</p><label>Статус '
-             '<select><option>Все</option><option>Готово</option></select></label></figure><figure><figcaption>После</figcaption><b>Фильтры</b><div><label>Статус '
-             '<select><option>Все</option><option>Готово</option></select></label></div></figure></div><p '
-             'class="note">Выбор статуса и его значение остаются понятными после удаления двух '
-             'строк.</p></section>\n'
+             'фильтрации.</p><div role="group" aria-label="Статус">Статус <button '
+             'aria-pressed="true">Все</button> <button '
+             'aria-pressed="false">Готово</button></div></figure><figure><figcaption>После</figcaption><b>Фильтры</b><div><div '
+             'role="group" aria-label="Статус">Статус <button aria-pressed="true">Все</button> <button '
+             'aria-pressed="false">Готово</button></div></div></figure></div><p class="note">Выбор статуса и '
+             'его значение остаются понятными после удаления двух строк.</p></section>\n'
              '<section><h2>Контур при наведении</h2><div class="pair"><figure><figcaption>До · образец '
              'состояния мыши</figcaption><button '
              'class="double">Применить</button></figure><figure><figcaption>После · образец состояния '
@@ -4760,7 +5121,405 @@ DATA = {'version': '5.5.0',
              '<script>let long=true;function '
              "draw(){document.querySelectorAll('.copy').forEach(e=>e.textContent=long?'Проверить комплект "
              'документов перед '
-             "согласованием':'Кратко')}draw();document.getElementById('length').onclick=()=>{long=!long;draw()}</script></html>\n",
+             "согласованием':'Кратко')}draw();document.getElementById('length').onclick=()=>{long=!long;draw()}</script></html>\n"
+             '<style>\n'
+             'button,input,textarea{appearance:none}textarea{resize:none}\n'
+             'summary{list-style:none}summary::-webkit-details-marker{display:none}\n'
+             'button:focus-visible,summary:focus-visible{border-color:transparent;outline:2px solid '
+             'currentColor;outline-offset:2px}[role=group] button{border:0;padding:8px '
+             '12px}[aria-pressed=true]{background:#222;color:white}</style>\n'
+             '<script>for(const group of '
+             "document.querySelectorAll('[role=group]'))group.onclick=e=>{if(e.target.matches('button'))for(const "
+             "b of group.children)b.setAttribute('aria-pressed',b===e.target)}</script>\n",
+ 'choice_css': 'button.dd-choice,.dd-pop{--dd-bg:var(--panel,#fff);--dd-ink:var(--fg,#191b1d);--dd-action:var(--accent,#283b33);--dd-line:var(--line,#ced1ca);--dd-radius:var(--radius,8px);color:var(--dd-ink);background:var(--dd-bg);font:500 '
+               '14px/1.3 '
+               'var(--body,Onest),Arial,sans-serif;box-sizing:border-box;text-align:left;letter-spacing:normal}\n'
+               'button.dd-choice{appearance:none;display:inline-flex;align-items:center;justify-content:space-between;gap:12px;padding:0 '
+               '12px 0 14px;min-height:40px;height:42px;border:1px solid '
+               'var(--dd-line);border-radius:var(--dd-radius);max-width:100%;min-width:0;box-shadow:none;outline:none;cursor:pointer;white-space:nowrap;transform:none}\n'
+               'button.dd-choice span{overflow:hidden;text-overflow:ellipsis}\n'
+               'button.dd-choice svg,.dd-pop svg{display:block;width:16px;height:16px;flex:none;margin:0}\n'
+               'button.dd-choice[aria-expanded=true] svg{transform:rotate(180deg)}\n'
+               'button.dd-choice:enabled:hover{border-color:color-mix(in srgb,var(--dd-action) '
+               '65%,var(--dd-bg));background:var(--dd-bg)}\n'
+               'button.dd-choice[aria-expanded=true],button.dd-choice:focus-visible{border:2px solid '
+               'var(--dd-action);padding:0 11px 0 '
+               '13px;outline:none;box-shadow:none;background:var(--dd-bg)}\n'
+               '.dd-pop{position:fixed;z-index:2147483640;width:max-content;border:1px solid '
+               'var(--dd-line);padding:6px;border-radius:calc(var(--dd-radius) + 4px);box-shadow:0 8px 26px '
+               '#16233421;overflow:auto;overscroll-behavior:contain}\n'
+               '.dd-pop '
+               '[role=option]{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;box-sizing:border-box;padding:8px '
+               '10px;cursor:pointer;border-radius:var(--dd-radius);overflow-wrap:anywhere;user-select:none}\n'
+               '.dd-pop '
+               '[role=option][aria-selected=true]{font-weight:650;color:var(--dd-action);background:color-mix(in '
+               'srgb,var(--dd-action) 10%,var(--dd-bg))}\n'
+               '.dd-pop .dd-active:not([aria-selected=true]),.dd-pop '
+               '[role=option]:hover{background:color-mix(in srgb,var(--dd-action) 7%,var(--dd-bg))}\n'
+               '.dd-pop '
+               '.dd-active:not([aria-selected=true]){color:var(--dd-action);text-decoration:underline;text-underline-offset:3px}\n'
+               '@media(forced-colors:active){button.dd-choice:focus-visible,button.dd-choice[aria-expanded=true]{border-color:Highlight}.dd-pop '
+               '[aria-selected=true]{color:Highlight}}\n',
+ 'fields_css': '/* Form controls use the host palette, typography and corner radius. */\n'
+               'button,input,textarea{appearance:none;-webkit-appearance:none}\n'
+               'input,textarea{caret-color:var(--accent,currentColor)}\n'
+               'textarea{resize:none}\n'
+               'input::-ms-reveal,input::-ms-clear{display:none}\n'
+               'input[type=range]{width:100%;min-width:0;border:0;background:transparent;padding:0;cursor:pointer;height:32px;margin:0;--rail:linear-gradient(to '
+               'right,var(--accent) 0 var(--level,50%),color-mix(in srgb,var(--fg) 20%,var(--panel)) '
+               'var(--level,50%) 100%)}\n'
+               'input[type=range]::-webkit-slider-runnable-track{background:var(--rail);height:4px;border-radius:4px}\n'
+               'input[type=range]::-moz-range-track{background:var(--rail);height:4px;border-radius:4px}\n'
+               'input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;border:none;border-radius:50%;background:var(--accent);margin-top:-5px}\n'
+               'input[type=range]::-moz-range-thumb{width:14px;height:14px;border:none;border-radius:50%;background:var(--accent)}\n'
+               'input[type=range]:hover{filter:brightness(1.1)}\n'
+               'input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}\n'
+               '.dd-tip{position:fixed;z-index:2147483646;max-width:min(300px,90vw);border-radius:var(--radius,8px);padding:7px '
+               '10px;background:var(--fg,#202523);color:var(--panel,#fff);font:500 13px/1.35 '
+               'var(--body,Onest),Arial,sans-serif;pointer-events:none;overflow-wrap:anywhere;box-shadow:0 '
+               '4px 14px #0002}\n'
+               '.dd-date{align-self:start;position:relative;min-width:0;font:inherit}\n'
+               '.dd-date>label{display:block}\n'
+               '.dd-date input[data-date]{padding-inline:12px 42px;font-variant-numeric:tabular-nums}\n'
+               '.dd-date '
+               'button[data-calendar]{position:absolute;bottom:1px;right:1px;display:grid;place-items:center;min-height:0;width:40px;height:40px;padding:0;border:0;color:var(--muted);background:transparent;transform:none;cursor:pointer;border-radius:var(--radius)}\n'
+               '.dd-date '
+               '[data-calendar]:is(:focus-visible,:enabled:hover,[aria-expanded=true]){background:var(--tint);color:var(--accent);outline:none;box-shadow:none}\n'
+               '.dd-date:has([data-calendar]:is(:focus-visible,[aria-expanded=true])) '
+               'input[data-date]{border-color:var(--accent);background:var(--tint)}\n'
+               '.dd-cal{position:fixed;z-index:2147483641;box-sizing:border-box;width:min(316px,calc(100vw - '
+               '16px));max-height:calc(100vh - 16px);overflow:auto;overscroll-behavior:contain;border:1px '
+               'solid var(--line);border-radius:calc(var(--radius) + '
+               '4px);padding:12px;background:var(--panel);color:var(--fg);font:500 14px/1.3 '
+               'var(--body),Arial,sans-serif;font-variant-numeric:tabular-nums;box-shadow:0 10px 32px '
+               '#10223424}\n'
+               '.dd-cal .dd-month,.dd-cal .dd-actions{display:flex;align-items:center;gap:4px}\n'
+               '.dd-cal .dd-month{margin-bottom:6px;padding-left:8px}\n'
+               '.dd-cal .dd-month button{margin:0}\n'
+               '.dd-cal .dd-month strong{margin-right:auto;font-size:16px}\n'
+               '.dd-cal '
+               '.dd-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;text-align:center}\n'
+               '.dd-cal .dd-week>span{padding:7px 0;font-size:12px;color:var(--muted)}\n'
+               '.dd-cal '
+               'button{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:0;min-height:0;width:36px;height:36px;max-width:100%;margin:auto;border:0;border-radius:var(--radius);padding:0;cursor:pointer;color:inherit;background:transparent;font:inherit;transform:none}\n'
+               '.dd-cal button.dd-out{color:var(--muted)}\n'
+               '.dd-cal '
+               'button[aria-current=date]{font-weight:750;color:var(--accent);text-decoration:underline;text-underline-offset:4px}\n'
+               '.dd-cal button:enabled:hover{background:var(--tint);color:var(--accent)}\n'
+               '.dd-cal button[aria-pressed=true],.dd-cal '
+               'button[aria-pressed=true]:enabled:hover{background:var(--accent);color:var(--on);font-weight:650;text-decoration:none}\n'
+               '.dd-cal button:focus-visible{outline:2px solid '
+               'currentColor;outline-offset:-3px;box-shadow:none}\n'
+               '.dd-cal .dd-actions{justify-content:space-between;border-top:1px solid '
+               'var(--line);margin-top:8px;padding-top:8px}\n'
+               '.dd-cal .dd-actions button{width:auto;padding:0 '
+               '10px;color:var(--accent);font-weight:600;margin:0}\n'
+               '.dd-cal .dd-actions button:first-child{color:var(--muted)}\n'
+               '@media(forced-colors:active){.dd-cal button[aria-pressed=true],.dd-date '
+               'button[data-calendar]:focus-visible{forced-color-adjust:none;background:Highlight;color:HighlightText}input[type=range]{--rail:CanvasText}input[type=range]::-webkit-slider-thumb{background:Highlight;forced-color-adjust:none}}\n'
+               '@media(max-height:760px){\n'
+               '  .dd-cal .dd-week button{width:32px;height:32px}\n'
+               '  .dd-cal .dd-month{margin-bottom:2px}\n'
+               '  .dd-cal .dd-actions{margin-top:4px;padding-top:4px}\n'
+               '}\n',
+ 'choice_js': '// Standalone single-choice control. The popup lives outside clipped/scrolling panels.\n'
+              'function createChoiceControls(onChange){\n'
+              '  const options=new Map()\n'
+              '  const '
+              'safe=v=>String(v).replaceAll(\'&\',\'&amp;\').replaceAll(\'<\',\'&lt;\').replaceAll(\'"\',\'&quot;\')\n'
+              '  const icon=d=>\'<svg width="16" height="16" viewBox="0 0 16 16" fill="none" '
+              'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" '
+              'aria-hidden="true"><path d="\'+d+\'"/></svg>\'\n'
+              "  let current=null,menu=null,index=-1,search='',last=0\n"
+              '  function render(id,label,items,i){\n'
+              '    options.set(id,{label,items,i})\n'
+              '    return \'<button type="button" class="dd-choice" id="\'+id+\'" role="combobox" '
+              'aria-label="\'+safe(label)+\'" aria-haspopup="listbox" '
+              'aria-expanded="false"><span>\'+safe(items[i])+\'</span>\'+icon(\'M3.5 6 8 10.5 12.5 '
+              "6')+'</button>'\n"
+              '  }\n'
+              '  function close(focus=false){\n'
+              '    if(!current)return\n'
+              '    const old=current\n'
+              "    old.setAttribute('aria-expanded','false')\n"
+              "    old.removeAttribute('aria-controls')\n"
+              "    old.removeAttribute('aria-activedescendant')\n"
+              '    menu.remove()\n'
+              "    current=null;menu=null;search=''\n"
+              '    if(focus&&old.isConnected)old.focus({preventScroll:true})\n'
+              '  }\n'
+              '  function position(){\n'
+              '    if(!current)return\n'
+              '    if(!current.isConnected)return close()\n'
+              '    const r=current.getBoundingClientRect(),width=document.documentElement.clientWidth\n'
+              '    const '
+              'below=innerHeight-r.bottom-14,above=r.top-14,up=below<menu.scrollHeight+2&&above>below\n'
+              "    menu.style.minWidth=Math.min(r.width,width-16)+'px'\n"
+              "    menu.style.maxWidth=width-16+'px'\n"
+              "    menu.style.maxHeight=Math.max(0,up?above:below)+'px'\n"
+              "    menu.style.left=Math.max(8,Math.min(r.left,width-8-menu.offsetWidth))+'px'\n"
+              "    menu.style.top=(up?r.top-6-menu.offsetHeight:r.bottom+6)+'px'\n"
+              '  }\n'
+              '  function move(i){\n'
+              '    const rows=menu.children\n'
+              '    index=Math.max(0,Math.min(i,rows.length-1))\n'
+              "    for(const row of rows)row.classList.toggle('dd-active',row===rows[index])\n"
+              '    const row=rows[index]\n'
+              "    current.setAttribute('aria-activedescendant',row.id)\n"
+              '    if(row.offsetTop<menu.scrollTop+6)menu.scrollTop=row.offsetTop-6\n'
+              '    if(row.offsetTop+row.offsetHeight>menu.scrollTop+menu.clientHeight-6)\n'
+              '      menu.scrollTop=row.offsetTop+row.offsetHeight-menu.clientHeight+6\n'
+              '  }\n'
+              '  function open(el){\n'
+              '    close()\n'
+              '    current=el\n'
+              '    const {label,items,i}=options.get(el.id)\n'
+              "    menu=document.createElement('div')\n"
+              "    menu.className='dd-pop'\n"
+              "    menu.id=el.id+'-choices'\n"
+              "    menu.setAttribute('role','listbox')\n"
+              "    menu.setAttribute('aria-label',label)\n"
+              '    menu.innerHTML=items.map((value,j)=>\'<div id="\'+menu.id+\'-\'+j+\'" role="option" '
+              'aria-selected="\'+(i===j)+\'" '
+              'data-pos="\'+j+\'"><span>\'+safe(value)+\'</span>\'+(i===j?icon(\'M2.8 8.3 6.3 11.6 13 '
+              "4.7'):'')+'</div>').join('')\n"
+              '    document.body.append(menu)\n'
+              "    el.setAttribute('aria-expanded','true')\n"
+              "    el.setAttribute('aria-controls',menu.id)\n"
+              '    el.focus({preventScroll:true})\n'
+              '    position();move(i)\n'
+              '  }\n'
+              '  function choose(i){\n'
+              '    const id=current.id,previous=options.get(id).i\n'
+              "    current.querySelector('span').textContent=options.get(id).items[i]\n"
+              '    options.get(id).i=i\n'
+              '    close(true)\n'
+              '    if(i===previous)return\n'
+              '    onChange(id,i)\n'
+              '    document.getElementById(id)?.focus({preventScroll:true})\n'
+              '  }\n'
+              "  document.addEventListener('pointerdown',e=>{\n"
+              '    if(!current)return\n'
+              "    if(menu.contains(e.target)){if(e.pointerType==='mouse')e.preventDefault();return}\n"
+              '    if(!current.contains(e.target))close()\n'
+              '  },true)\n'
+              "  document.addEventListener('click',e=>{\n"
+              "    const row=e.target.closest('.dd-pop "
+              "[role=option]'),el=e.target.closest('button.dd-choice')\n"
+              '    if(!el&&!row)return\n'
+              '    e.preventDefault();e.stopImmediatePropagation()\n'
+              '    if(row&&menu?.contains(row))choose(+row.dataset.pos)\n'
+              '    else if(el)el===current?close(true):open(el)\n'
+              '  },true)\n'
+              "  document.addEventListener('keydown',e=>{\n"
+              "    const el=e.target.closest('button.dd-choice')\n"
+              '    if(!el)return\n'
+              '    const key=e.key\n'
+              "    if(key==='Tab'){close();return}\n"
+              "    if(key==='Escape'&&!current)return\n"
+              "    const letter=key.length===1&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&key!==' '\n"
+              "    if(!letter&&!['Enter',' "
+              "','Escape','ArrowDown','ArrowUp','Home','End'].includes(key))return\n"
+              '    e.preventDefault();e.stopImmediatePropagation()\n'
+              "    if(key==='Escape')return close(true)\n"
+              "    if(current&&(key==='Enter'||key===' '))return choose(index)\n"
+              '    const wasOpen=!!current\n'
+              '    if(!current)open(el)\n'
+              "    if(key==='Home')move(0)\n"
+              "    if(key==='End')move(menu.children.length-1)\n"
+              "    if(wasOpen&&key==='ArrowDown')move(index+1)\n"
+              "    if(wasOpen&&key==='ArrowUp')move(index-1)\n"
+              '    if(letter){\n'
+              "      const now=Date.now();search=(now-last>700?'':search)+key.toLocaleLowerCase();last=now\n"
+              '      const '
+              'i=options.get(el.id).items.findIndex(v=>String(v).toLocaleLowerCase().startsWith(search))\n'
+              '      if(i>=0)move(i)\n'
+              '    }\n'
+              '  },true)\n'
+              "  window.addEventListener('resize',position)\n"
+              "  document.addEventListener('scroll',e=>{if(menu&&e.target!==menu)position()},true)\n"
+              '  '
+              "document.addEventListener('focusin',e=>{if(current&&!current.contains(e.target)&&!menu.contains(e.target))close()},true)\n"
+              "  window.addEventListener('blur',()=>close())\n"
+              '  return render\n'
+              '}\n',
+ 'fields_js': '// Text stays editable. The model accepts only a valid local date, never a UTC conversion.\n'
+              'function fieldDate(text){\n'
+              '  const m=/^(\\d{2})\\.(\\d{2})\\.(\\d{4})$/.exec(text.trim())\n'
+              "  if(!m)return ''\n"
+              '  const [,d,b,y]=m,t=new Date(+y,b-1,+d)\n'
+              '  return '
+              "+y>=1000&&t.getFullYear()===+y&&t.getMonth()+1===+b&&t.getDate()===+d?y+'-'+b+'-'+d:''\n"
+              '}\n'
+              'function fieldInteger(text,max){\n'
+              "  const raw=String(text).trim().replace(/[\\u00a0\\u202f ]/g,'')\n"
+              '  return /^\\d+$/.test(raw)&&Number.isSafeInteger(+raw)&&+raw>=1&&+raw<=max?+raw:null\n'
+              '}\n'
+              'function installFieldUI(){\n'
+              '  let tip,target,timer\n'
+              '  const clamp=(n,max)=>Math.max(8,Math.min(n,max-8))\n'
+              '  function hideTip(){clearTimeout(timer);tip?.remove();tip=null;target=null}\n'
+              '  function hint(e){\n'
+              "    const el=e.target.closest('[data-tip]')\n"
+              '    if(!el||target===el||el.disabled)return\n'
+              '    hideTip();target=el\n'
+              '    timer=setTimeout(()=>{\n'
+              '      if(!el.isConnected||!el.dataset.tip)return\n'
+              '      '
+              "tip=document.createElement('div');tip.className='dd-tip';tip.setAttribute('role','tooltip')\n"
+              '      tip.textContent=el.dataset.tip;document.body.append(tip)\n'
+              '      const r=el.getBoundingClientRect()\n'
+              '      '
+              "tip.style.left=clamp(r.left+(r.width-tip.offsetWidth)/2,document.documentElement.clientWidth-tip.offsetWidth)+'px'\n"
+              '      '
+              "tip.style.top=(r.bottom+tip.offsetHeight+14<innerHeight?r.bottom+6:r.top-tip.offsetHeight-6)+'px'\n"
+              '    },400)\n'
+              '  }\n'
+              "  document.addEventListener('pointerover',hint)\n"
+              '  '
+              "document.addEventListener('pointerout',e=>{if(target&&!target.contains(e.relatedTarget))hideTip()})\n"
+              "  document.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))hint(e)})\n"
+              "  document.addEventListener('focusout',hideTip)\n"
+              "  document.addEventListener('pointerdown',hideTip,true)\n"
+              "  document.addEventListener('input',e=>{\n"
+              '    const t=e.target\n'
+              '    '
+              "if(t.type==='range')t.style.setProperty('--level',100*(+t.value-Number(t.min))/(Number(t.max)-Number(t.min))+'%')\n"
+              '  },true)\n'
+              "  document.addEventListener('keydown',e=>{if(e.key==='Escape')hideTip()},true)\n"
+              "  window.addEventListener('blur',hideTip)\n"
+              "  document.addEventListener('scroll',hideTip,true)\n"
+              '}\n'
+              '\n'
+              'function installCalendar(){\n'
+              '  let popup,anchor,field,cursor\n'
+              '  const clamp=(n,max)=>Math.max(8,Math.min(n,max-8))\n'
+              "  const pad=x=>String(x).padStart(2,'0')\n"
+              "  const iso=d=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-')\n"
+              "  const short=d=>d.split('-').reverse().join('.')\n"
+              "  const label=d=>d.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})\n"
+              '  const arrow=path=>\'<svg width="16" height="16" viewBox="0 0 16 16" '
+              'aria-hidden="true"><path d="\'+path+\'" stroke="currentColor" fill="none" stroke-width="1.7" '
+              'stroke-linecap="round" stroke-linejoin="round"/></svg>\'\n'
+              '  function position(){\n'
+              '    if(!popup)return\n'
+              '    if(!anchor.isConnected)return close()\n'
+              '    const '
+              'r=field.getBoundingClientRect(),width=document.documentElement.clientWidth,h=popup.offsetHeight,w=popup.offsetWidth\n'
+              '    let x=r.left,y=r.bottom+6\n'
+              '    if(y+h>innerHeight-8){\n'
+              '      if(r.top>=h+14)y=r.top-6-h\n'
+              '      else if(r.left>w+14||width-r.right>w+14){\n'
+              '        x=r.left>w+14?r.left-w-6:r.right+6\n'
+              '        y=r.top+(r.height-h)/2\n'
+              '      }else y=r.top>innerHeight-r.bottom?r.top-6-h:y\n'
+              '    }\n'
+              "    popup.style.left=clamp(x,width-w)+'px'\n"
+              "    popup.style.top=clamp(y,innerHeight-h)+'px'\n"
+              '  }\n'
+              '  function close(focus=false){\n'
+              '    if(!popup)return\n'
+              '    popup.remove();popup=null\n'
+              "    anchor.setAttribute('aria-expanded','false')\n"
+              "    anchor.removeAttribute('aria-controls')\n"
+              '    if(focus&&anchor.isConnected)anchor.focus({preventScroll:true})\n'
+              '  }\n'
+              '  function render(focus){\n'
+              '    const y=cursor.getFullYear(),m=cursor.getMonth()\n'
+              '    const first=(new Date(y,m,1).getDay()+6)%7,selected=fieldDate(field.value),today=iso(new '
+              'Date())\n'
+              "    let title=cursor.toLocaleDateString('ru-RU',{month:'long'})\n"
+              "    title=title[0].toUpperCase()+title.slice(1)+' '+y\n"
+              '    popup.innerHTML=\'<div class="dd-month"><strong '
+              'aria-live="polite">\'+title+\'</strong>\'+\n'
+              '      \'<button type="button" data-shift="-1" aria-label="Предыдущий месяц">\'+arrow(\'M10 3 '
+              "5 8l5 5')+'</button>'+\n"
+              '      \'<button type="button" data-shift="1" aria-label="Следующий месяц">\'+arrow(\'M6 3l5 '
+              "5-5 5')+'</button></div>'+\n"
+              "      '<div "
+              'class="dd-week">\'+[\'Пн\',\'Вт\',\'Ср\',\'Чт\',\'Пт\',\'Сб\',\'Вс\'].map(d=>\'<span>\'+d+\'</span>\').join(\'\')+\n'
+              '      Array.from({length:42},(_,i)=>{\n'
+              '        const date=new Date(y,m,i-first+1),key=iso(date)\n'
+              '        return \'<button type="button" class="\'+(date.getMonth()===m?\'\':\'dd-out\')+\'" '
+              'data-day="\'+key+\'" aria-label="\'+label(date)+\'" tabindex="\'+(key===iso(cursor)?0:-1)+\'" '
+              'aria-pressed="\'+(key===selected)+\'"\'+(key===today?\' '
+              'aria-current="date"\':\'\')+(date.getFullYear()<1000||date.getFullYear()>9999?\' '
+              "disabled':'')+'>'+date.getDate()+'</button>'\n"
+              '      }).join(\'\')+\'</div><div class="dd-actions"><button type="button" '
+              'data-day="">Очистить</button><button type="button" '
+              'data-day="\'+today+\'">Сегодня</button></div>\'\n'
+              '    position()\n'
+              '    popup.querySelector(focus||\'[tabindex="0"]\').focus({preventScroll:true})\n'
+              '  }\n'
+              '  function shift(n,focus){\n'
+              '    const day=cursor.getDate(),d=new Date(cursor.getFullYear(),cursor.getMonth()+n,1)\n'
+              '    if(d.getFullYear()<1000||d.getFullYear()>9999)return\n'
+              '    d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()))\n'
+              '    cursor=d;render(focus)\n'
+              '  }\n'
+              '  function open(el){\n'
+              '    close()\n'
+              '    anchor=el;field=document.getElementById(el.dataset.calendar)\n'
+              '    const value=fieldDate(field.value)\n'
+              "    cursor=value?new Date(value+'T12:00:00'):new Date()\n"
+              "    popup=document.createElement('div')\n"
+              "    popup.className='dd-cal';popup.id=field.id+'-panel'\n"
+              "    popup.setAttribute('role','dialog')\n"
+              "    popup.setAttribute('aria-label',el.getAttribute('aria-label'))\n"
+              '    document.body.append(popup)\n'
+              "    el.setAttribute('aria-expanded','true');el.setAttribute('aria-controls',popup.id)\n"
+              '    render()\n'
+              '  }\n'
+              "  document.addEventListener('click',e=>{\n"
+              "    const b=e.target.closest('button')\n"
+              '    if(!b)return\n'
+              "    if(b.hasAttribute('data-calendar')){\n"
+              '      e.preventDefault();e.stopImmediatePropagation()\n'
+              '      return popup&&b===anchor?close(true):open(b)\n'
+              '    }\n'
+              '    if(!popup?.contains(b))return\n'
+              '    e.stopImmediatePropagation()\n'
+              '    if(b.dataset.shift)return '
+              'shift(+b.dataset.shift,\'[data-shift="\'+b.dataset.shift+\'"]\')\n'
+              "    if(b.hasAttribute('data-day')){\n"
+              '      field.value=short(b.dataset.day)\n'
+              "      field.dispatchEvent(new Event('input',{bubbles:true}))\n"
+              "      field.dispatchEvent(new Event('change',{bubbles:true}))\n"
+              '      close(true)\n'
+              '    }\n'
+              '  },true)\n'
+              "  document.addEventListener('keydown',e=>{\n"
+              '    '
+              "if(e.target.matches('input[data-date]')&&((e.altKey&&e.key==='ArrowDown')||e.key==='F4')){\n"
+              '      e.preventDefault();e.stopImmediatePropagation()\n'
+              "      return open(e.target.closest('.dd-date').querySelector('[data-calendar]'))\n"
+              '    }\n'
+              '    if(!popup)return\n'
+              "    if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();return close(true)}\n"
+              "    if(e.key==='Tab'){\n"
+              '      const items=[...popup.querySelectorAll(\'button:not([tabindex="-1"])\')]\n'
+              '      if(e.target===items[e.shiftKey?0:items.length-1])close(true)\n'
+              '      return\n'
+              '    }\n'
+              "    if(!e.target.matches('.dd-week button'))return\n"
+              '    const weekday=(cursor.getDay()+6)%7\n'
+              '    const '
+              'n={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7,Home:-weekday,End:6-weekday}[e.key]\n'
+              "    if(typeof n==='number'){\n"
+              '      e.preventDefault()\n'
+              '      const d=new Date(cursor);d.setDate(d.getDate()+n)\n'
+              '      if(d.getFullYear()>=1000&&d.getFullYear()<=9999){cursor=d;render()}\n'
+              "    }else if(['PageUp','PageDown'].includes(e.key)){\n"
+              "      e.preventDefault();shift((e.key==='PageUp'?-1:1)*(e.shiftKey?12:1))\n"
+              '    }\n'
+              '  },true)\n'
+              '  const outside=e=>{if(popup&&!popup.contains(e.target)&&!anchor.contains(e.target))close()}\n'
+              "  document.addEventListener('pointerdown',outside,true)\n"
+              "  document.addEventListener('focusin',outside,true)\n"
+              "  window.addEventListener('blur',()=>close())\n"
+              "  window.addEventListener('resize',position)\n"
+              "  document.addEventListener('scroll',position,true)\n"
+              '}\n',
  'benchmarks': [{'id': 'ballet',
                  'name': 'New York City Ballet',
                  'title': 'Афиша и расписание',
@@ -4881,6 +5640,33 @@ DATA = {'version': '5.5.0',
            '\n'
            '## Приёмка 5.5\n'
            '\n'
+           '### Единое оформление всех элементов в 5.5.3\n'
+           '\n'
+           'До сборки перечисли элементы, которые браузер может нарисовать сам. Используй семантические '
+           'кнопки и поля с собственными стилями. Сверь покой, hover, нажатие, фокус клавиатурой, disabled, '
+           'ошибку и заполненное состояние. Непроверенное состояние нельзя объявлять пройденным.\n'
+           '\n'
+           '- Для целых чисел используй type="text" с inputmode="numeric", проверяй диапазон через '
+           'fieldInteger. Не используй number, ввод по колесу, системные стрелки и всплывающие ошибки '
+           'браузера. Ошибку свяжи с полем через aria-describedby, поставь aria-invalid и передай текст '
+           'через role="alert".\n'
+           '- Поле даты принимает ДД.ММ.ГГГГ. Вызови installCalendar() один раз. В обёртке .dd-date '
+           'расположи input с атрибутом data-date и кнопку с data-calendar, равным id поля, '
+           'aria-haspopup="dialog", aria-expanded="false" и SVG. В controls добавь кнопку и опиши открытие и '
+           'закрытие в layers. Выбор отправляет input и change. Проверь месяц, високосную дату, очистку, '
+           'ручной ввод, клавиатуру и отмену. Вариант CRM в tested служит примером подключения.\n'
+           '- Для ползунка оформи дорожку и бегунок в WebKit и Firefox. Задай начальную долю через --level. '
+           'Вызови installFieldUI() один раз для изменения доли и подсказок data-tip. Подключи fields.css, '
+           'задай --accent, --fg, --panel, --on, --muted, --line, --tint, --body и --radius из проекта.\n'
+           '- Проверь также очистку поиска, флажки, радиокнопки, файл, цвет, маркер раскрытия, изменение '
+           'размера, прогресс, скроллбары, подсказки, медиапанель и диалоги. Для управляемых страницей '
+           'элементов используй единые компоненты. Не заменяй системные окна разрешений или выбора файла. '
+           'Сохрани помощь клавиатуры и режим повышенной контрастности.\n'
+           '- Проверь итоговый файл в браузере. Автоматический поиск ловит известные дефекты в загруженных '
+           'документах. Обязательно просмотри каждый тип, каждую всплывающую часть и пограничное значение в '
+           'контексте. Сверь соседние элементы после исправления.\n'
+           '\n'
+           '\n'
            'Сначала проверь результат в том виде, в котором его откроет дизайнер. Для веб-интерфейса отдай в '
            'render сам конечный HTML. Если он открывается через меню, укажи путь до проекта в entry. Для '
            'автономного файла проверяется совпадение байтов. Внешние зависимости и изменения сервера эта '
@@ -4899,6 +5685,30 @@ DATA = {'version': '5.5.0',
            'instant. Для смыслового перехода укажи sequence и подготовь шаг с motion в direction.json до '
            'фиксации сравнительной доски. При выборе этого варианта финальная проверка потребует кадры '
            'движения. Оцени также обратный путь и сокращённое движение.\n'
+           '\n'
+           '### Прокрутка и границы в 5.5.1\n'
+           '\n'
+           'Включи в controls явно разрешённые действия, которые меняют длину списка, выбор или слой. В '
+           'layers укажи неподвижные опоры и сценарии закрытия. Используй реальный контейнер прокрутки. '
+           'Проверь смену длинного состояния на короткое и обратно, повторный вход и закрытие с клавиатуры. '
+           'Если открытую панель заменяет другая, добавь переход в steps. Приёмка проверяет указанные '
+           'действия в режимах с обычной и наложенной полосой. В отчёте видны стартовые координаты и '
+           'максимальное смещение, включая вложенные области. Если содержимое помещается или триггер не '
+           'позволяет начать ниже, проверь отдельно прокрученный вариант. Для перемещаемых панелей назначь '
+           'устойчивые id.\n'
+           '\n'
+           'Непредусмотренный сдвиг больше 0,5 CSS px, пропавшая опора и потеря позиции блокируют приёмку. '
+           'Смотри scroll-jump и layer-shift. В обычном scan используй --steps или --layers. При открытии '
+           'слоя резервируй место под полосу через scrollbar-gutter: stable на скроллере, восстанавливай '
+           'положение до отрисовки. При намеренной навигации отделяй переход на новую страницу от проверки '
+           'стабильности исходной.\n'
+           '\n'
+           'Проверка icon-edge измеряет зазоры от SVG до внутреннего края элемента управления или видимого '
+           'контейнера. Минимум 4 CSS px служит защитой от прилипания. Для более строгой границы задай '
+           'data-icon-inset="8" на контейнере. Помечай интерфейсную графику за пределами кнопок через '
+           'data-icon, самостоятельную иллюстрацию через data-art. У группы spacing можно задать minInner и '
+           'maxInner в пикселях по видимому интервалу. Отдельно проверь оптическое центрирование, '
+           'декоративные наложения, содержимое iframe и неохваченные состояния.\n'
            '\n'
            '### Настройка контроля\n'
            '\n'
@@ -4930,9 +5740,10 @@ DATA = {'version': '5.5.0',
            '- controls — по представителю каждого вида управления на начальном экране. Для каждого селектора '
            'на чистой странице проверяются Tab, изменение стиля фокуса, наведение и клик. Для открывшегося '
            'меню с aria-expanded и указанной ролью дополнительно проверь Escape и фокус. Отдельно пройди '
-           'нужные вложенные состояния, ошибку, длинное значение и смену ввода. При обязательном системном '
-           'выпадающем списке укажи systemSelect с основанием из требований проекта и quality.exception при '
-           'ревью. Это исключение не отменяет проверку фокуса.\n'
+           'нужные вложенные состояния, ошибку, длинное значение и смену ввода. В controls перечисли каждый '
+           'видимый combobox или кнопку с aria-haspopup=listbox по отдельному CSS-селектору. Системные '
+           'списки запрещены. Проверь один контур, шеврон SVG по центру высоты с отступами от 12 px до края '
+           'и от 8 px до текста, открытый listbox и выбор пункта. Для вложенных экранов используй entry.\n'
            '- layers — для каждого слоя задай открытие, закрытие и неподвижные опоры за ним. Допустимо close '
            '= Escape. Сопоставляются координаты по кадрам, две оси прокрутки и возврат фокуса. Обычная '
            'полоса проверяется с принудительной минимальной высотой документа, второй прогон выполняется без '
@@ -5368,12 +6179,41 @@ DATA = {'version': '5.5.0',
                    '  const start=bounds(), x=scrollX, y=scrollY, root=document.documentElement;\n'
                    '  const beforeGutter=innerWidth-root.clientWidth;\n'
                    '  const scrollable=root.scrollHeight>root.clientHeight;\n'
-                   '  const peak=start.map(()=>[0,0,0,0]);\n'
-                   '  let dx=0, dy=0, frames=0, raf, missing=false;\n'
+                   '  const peak=start.map(()=>[0,0,0,0]), regions=[];\n'
+                   '  const rootWidth=root.getBoundingClientRect().width;\n'
+                   '  // Reconnect a replaced scroll region after a framework re-renders its children.\n'
+                   '  function collect(scope){\n'
+                   "    for(const el of scope.querySelectorAll('*')){\n"
+                   '      if(el.shadowRoot)collect(el.shadowRoot);\n'
+                   '      if(el===document.scrollingElement||!el.clientWidth||!el.clientHeight)continue;\n'
+                   '      const style=getComputedStyle(el);\n'
+                   '      if(!el.scrollTop&&!el.scrollLeft&&\n'
+                   '        !(el.scrollHeight>el.clientHeight&&/auto|scroll/.test(style.overflowY))&&\n'
+                   '        !(el.scrollWidth>el.clientWidth&&/auto|scroll/.test(style.overflowX)))continue;\n'
+                   "      let selector='';\n"
+                   '      for(let n=el;n;n=n.parentElement){\n'
+                   '        const '
+                   "label=n.id?'#'+CSS.escape(n.id):n.localName+':nth-child('+(Array.prototype.indexOf.call(n.parentNode.children,n)+1)+')';\n"
+                   "        selector=label+(selector?' > '+selector:'');\n"
+                   '        if(n.id)break;\n'
+                   '      }\n'
+                   '      regions.push({scope,el,selector,x:el.scrollLeft,y:el.scrollTop,dx:0,dy:0});\n'
+                   '    }\n'
+                   '  }\n'
+                   '  collect(document);\n'
+                   '  let dx=0, dy=0, widthDelta=0, frames=0, raf, missing=false;\n'
                    '  function sample() {\n'
                    '    frames++;\n'
                    '    dx=Math.max(dx,Math.abs(scrollX-x));\n'
                    '    dy=Math.max(dy,Math.abs(scrollY-y));\n'
+                   '    '
+                   'widthDelta=Math.max(widthDelta,Math.abs(root.getBoundingClientRect().width-rootWidth));\n'
+                   '    for(const r of regions){\n'
+                   '      const el=r.el.isConnected?r.el:r.scope.querySelector(r.selector);\n'
+                   '      if(!el||!el.getClientRects().length)continue;\n'
+                   '      r.dx=Math.max(r.dx,Math.abs(el.scrollLeft-r.x));\n'
+                   '      r.dy=Math.max(r.dy,Math.abs(el.scrollTop-r.y));\n'
+                   '    }\n'
                    '    bounds().forEach((box,i)=>{\n'
                    '      if (!box || !start[i]) { missing=true; return; }\n'
                    '      for(let j=0;j<4;j++) '
@@ -5386,12 +6226,34 @@ DATA = {'version': '5.5.0',
                    '    snapshot(done) {\n'
                    '      sample();\n'
                    '      if(done)cancelAnimationFrame(raf);\n'
+                   '      const '
+                   'nested=regions.filter(r=>r.dx||r.dy).map(({selector,x,y,dx,dy})=>({selector,x,y,dx,dy}));\n'
+                   '      const '
+                   'maxDelta=Math.max(dx,dy,widthDelta,...nested.flatMap(r=>[r.dx,r.dy]),...peak.flat());\n'
                    '      return '
                    '{scrollable,beforeGutter,gutter:innerWidth-root.clientWidth,frames,missing,\n'
+                   '        maxDelta,widthDelta,nested,regions:regions.length,start:{x,y},\n'
                    '        '
                    'peak:peak.map(([x,y,width,height])=>({x,y,width,height})),scrollDelta:{x:dx,y:dy}};\n'
                    '    }\n'
                    '  };\n'
+                   '}\n'
+                   '\n'
+                   '// Exercise a non-zero reading position only where the trigger remains visible.\n'
+                   'function seedScroll(el){\n'
+                   '  const seeded=[];\n'
+                   '  for(let a=el.parentElement;a;a=a.parentElement){\n'
+                   '    if(a===document.body||a.scrollTop||a.scrollHeight<=a.clientHeight)continue;\n'
+                   '    '
+                   'if(a!==document.scrollingElement&&!/auto|scroll/.test(getComputedStyle(a).overflowY))continue;\n'
+                   "    if(a===document.scrollingElement&&getComputedStyle(el).position==='fixed')continue;\n"
+                   '    const '
+                   'top=a===document.scrollingElement?0:a.getBoundingClientRect().top+a.clientTop;\n'
+                   '    const d=Math.floor(Math.min(48,el.getBoundingClientRect().top-top-8));\n'
+                   '    '
+                   "if(d>0){a.scrollTo({top:d,behavior:'instant'});if(a.scrollTop)seeded.push(a.scrollTop)}\n"
+                   '  }\n'
+                   '  return seeded;\n'
                    '}\n'
                    '\n'
                    'async function settle(page,ms) {\n'
@@ -5403,7 +6265,7 @@ DATA = {'version': '5.5.0',
                    '  },ms);\n'
                    '}\n'
                    '\n'
-                   'async function auditLayers(page,cfg,mobile=false) {\n'
+                   'async function auditLayers(page,cfg,mobile=false,onOpen=null) {\n'
                    "  const activate=mobile?'tap':'click';\n"
                    '  const rows=[];\n'
                    '  const opts={timeout:4000};\n'
@@ -5413,6 +6275,8 @@ DATA = {'version': '5.5.0',
                    '    const trigger=page.locator(c.open), layer=page.locator(c.layer);\n'
                    "    if(await layer.isVisible())throw Error('layers: overlay must initially be closed');\n"
                    '    await trigger[activate]({...opts,trial:true});\n'
+                   '    const seeded=await trigger.evaluate(seedScroll);\n'
+                   '    await trigger[activate]({...opts,trial:true});\n'
                    '    await settle(page,0);\n'
                    '    const handle=await page.evaluateHandle(monitor,cfg.anchors);\n'
                    '    try {\n'
@@ -5420,24 +6284,25 @@ DATA = {'version': '5.5.0',
                    "      await layer.waitFor({state:'visible', ...opts});\n"
                    '      await settle(page,cfg.settleMs);\n'
                    '      const opened=await handle.evaluate(m=>m.snapshot(false));\n'
+                   '      if(onOpen)await onOpen(c.name);\n'
                    "      if(c.close==='Escape')await page.keyboard.press('Escape');\n"
                    '      else await page.locator(c.close)[activate](opts);\n'
                    "      await layer.waitFor({state:'hidden', ...opts});\n"
                    '      await settle(page,cfg.settleMs);\n'
                    '      const cycle=await handle.evaluate(m=>m.snapshot(true));\n'
-                   '      const '
-                   'maxDelta=Math.max(cycle.scrollDelta.x,cycle.scrollDelta.y,...cycle.peak.flatMap(Object.values));\n'
+                   '      const maxDelta=cycle.maxDelta;\n'
                    '      const focusReturned=await '
                    'trigger.evaluate(el=>el===document.activeElement||el.contains(document.activeElement));\n'
-                   '      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,\n'
-                   '        shifted:maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});\n'
+                   '      rows.push({name:c.name,opened,cycle,maxDelta,focusReturned,seeded,\n'
+                   '        '
+                   'shifted:cycle.missing||maxDelta>cfg.tolerance,restored:cycle.beforeGutter===cycle.gutter});\n'
                    '    } finally { await handle.dispose(); }\n'
                    '  }\n'
                    '  return {rows, tolerance:cfg.tolerance,classicCovered:rows.some(r=>r.cycle.scrollable '
                    '&& r.cycle.beforeGutter>0)};\n'
                    '}\n'
                    '\n'
-                   'module.exports={readLayers,auditLayers};\n'
+                   'module.exports={readLayers,auditLayers,monitor,seedScroll,settle};\n'
                    '\n'
                    'return module.exports})();\n'
                    'const ui_spacing=(()=>{const module={exports:{}};\n'
@@ -5459,10 +6324,13 @@ DATA = {'version': '5.5.0',
                    '        !pair(g.inner) || !pair(g.outer) || (g.minWidth ?? 0) > (g.maxWidth ?? '
                    'Infinity))\n'
                    "      throw Error('spacing: invalid or duplicate group');\n"
-                   "    for (const prop of ['minWidth','maxWidth','minDelta','maxOuter']) {\n"
+                   '    for (const prop of '
+                   "['minWidth','maxWidth','minDelta','maxOuter','minInner','maxInner']) {\n"
                    '      if (g[prop] !== undefined && (!Number.isFinite(g[prop]) || g[prop] < 0))\n'
                    "        throw Error('spacing: invalid ' + prop);\n"
                    '    }\n'
+                   "    if ((g.minInner??0)>(g.maxInner??Infinity)) throw Error('spacing: invalid inner "
+                   "range');\n"
                    '    names.add(g.name);\n'
                    '  }\n'
                    '  return cfg;\n'
@@ -5577,6 +6445,8 @@ DATA = {'version': '5.5.0',
                    '    else {\n'
                    '      row.deltaPx=outer.inkPx-inner.inkPx;\n'
                    "      if (Math.min(inner.inkPx,outer.inkPx)<0) row.issue='overlap';\n"
+                   "      else if (inner.inkPx<(g.minInner??1)) row.issue='tight-inner';\n"
+                   "      else if (inner.inkPx>(g.maxInner??Infinity)) row.issue='loose-inner';\n"
                    "      else if (row.deltaPx<=0) row.issue='weak-grouping';\n"
                    "      else if (row.deltaPx<(g.minDelta??0)) row.issue='low-separation';\n"
                    "      else if (outer.inkPx>(g.maxOuter??Infinity)) row.issue='excess-space';\n"
@@ -5594,7 +6464,229 @@ DATA = {'version': '5.5.0',
                    '  return {groups:groupsMeasured,visibility};\n'
                    '}\n'
                    '\n'
-                   'module.exports = {readSpacing, auditSpacing};\n'
+                   '// Runs in the inspected document. Measure the rendered box, including transforms.\n'
+                   '// A transparent, unpainted wrapper is not the edge of a button or a panel.\n'
+                   'function iconClearance() {\n'
+                   '  const problems=[]\n'
+                   '  const '
+                   "control='button,a[href],summary,[role=button],[role=tab],[role=switch],[role=menuitem],[role=option],[role=combobox]'\n"
+                   '  const parent=e=>e.parentElement||e.getRootNode().host\n'
+                   "  const sides=['left','top','right','bottom']\n"
+                   '  const '
+                   "label=e=>e.id?'#'+e.id:e.localName+':nth-child('+(Array.prototype.indexOf.call(e.parentNode.children,e)+1)+')'\n"
+                   "  const visibleColor=c=>c!=='transparent'&&!/[,/]\\s*0\\s*\\)$/.test(c)\n"
+                   '  function visit(root){\n'
+                   "    for(const e of root.querySelectorAll('*')){\n"
+                   '      if(e.shadowRoot)visit(e.shadowRoot)\n'
+                   '      if(!e.matches(\'svg,[data-icon],img[src*=".svg" '
+                   'i],img[src^="data:image/svg+xml"]\')||e.ownerSVGElement)continue\n'
+                   "      if(e.localName!=='svg'&&e.querySelector('svg,img'))continue\n"
+                   '      const r=e.getBoundingClientRect()\n'
+                   "      if(!r.width||!r.height||getComputedStyle(e).visibility!=='visible')continue\n"
+                   "      if(r.width>40&&r.width>=2*r.height&&!e.hasAttribute('data-icon')&&\n"
+                   '        e.closest(\'[data-logo],.logo,[class$="-logo" i],[class*="-logo " '
+                   "i]'))continue\n"
+                   '      const boxes=[]\n'
+                   '      let inControl=false,hidden=false\n'
+                   '      for(let a=e;a;a=parent(a)){\n'
+                   '        const s=getComputedStyle(a)\n'
+                   '        if(+s.opacity===0){hidden=true;break}\n'
+                   "        if(a===e||s.display==='contents')continue\n"
+                   '        const interactive=a.matches(control)\n'
+                   '        inControl ||= interactive\n'
+                   '        const '
+                   "bordered=sides.some(k=>parseFloat(s.getPropertyValue('border-'+k+'-width'))>0)\n"
+                   '        const '
+                   "painted=visibleColor(s.backgroundColor)||s.backgroundImage!=='none'||bordered||s.boxShadow!=='none'\n"
+                   '        '
+                   "if(interactive||painted||a.hasAttribute('data-icon-inset')||a===document.documentElement)\n"
+                   '          boxes.push({a,s,interactive})\n'
+                   '      }\n'
+                   "      if(hidden||(!inControl&&!e.hasAttribute('data-icon')&&\n"
+                   "         (e.hasAttribute('data-art')||Math.max(r.width,r.height)>32)))continue\n"
+                   '      for(const {a,s,interactive} of boxes){\n'
+                   '        const q=a.getBoundingClientRect()\n'
+                   '        if(!q.width||!q.height)continue\n'
+                   "        const min=Math.max(4,Number(a.getAttribute('data-icon-inset'))||0)\n"
+                   '        const gaps=[r.left-q.left,r.top-q.top,q.right-r.right,q.bottom-r.bottom]\n'
+                   "        // Test a scroller's own content edges rather than its current crop.\n"
+                   '        if(/auto|scroll/.test(s.overflowY)&&a!==document.documentElement){\n'
+                   '          gaps[1]+=a.scrollTop\n'
+                   '          gaps[3]+=a.scrollHeight-a.clientHeight-a.scrollTop\n'
+                   '        }\n'
+                   '        if(/auto|scroll/.test(s.overflowX)&&a!==document.documentElement){\n'
+                   '          const range=a.scrollWidth-a.clientWidth\n'
+                   "          const left=s.direction==='rtl'?range+a.scrollLeft:a.scrollLeft\n"
+                   '          gaps[0]+=left\n'
+                   '          gaps[2]+=range-left\n'
+                   '        }\n'
+                   '        const failures={}\n'
+                   '        sides.forEach((side,i)=>{\n'
+                   "          const px=gaps[i]-parseFloat(s.getPropertyValue('border-'+side+'-width'))\n"
+                   '          if(px<min-0.01)failures[side]=Math.round(px*100)/100\n'
+                   '        })\n'
+                   '        '
+                   'if(Object.keys(failures).length)problems.push({icon:label(e),container:label(a),min,px:failures})\n'
+                   "        if(interactive||a.hasAttribute('data-icon-inset'))break\n"
+                   '        // A scrolling list may legitimately have items beyond its visible window.\n'
+                   "        if(/auto|scroll/.test(s.overflowX+' '+s.overflowY))break\n"
+                   '      }\n'
+                   '    }\n'
+                   '  }\n'
+                   '  visit(document)\n'
+                   '  return problems\n'
+                   '}\n'
+                   '\n'
+                   '// Run in each live document. Return selectors and geometry only, never values.\n'
+                   'function controlDefects(required) {\n'
+                   '  const issues={}\n'
+                   '  const hit=(key,detail)=>(issues[key]??=[]).push(detail)\n'
+                   "  const clear=v=>v==='transparent'||/rgba\\([^)]*,\\s*0\\)|\\/\\s*0%?\\)/.test(v)\n"
+                   '  const '
+                   'shown=e=>e&&e.getClientRects().length&&e.checkVisibility({opacityProperty:true,visibilityProperty:true})\n'
+                   '  // Computed pseudo styles in Chromium can alias the host input. Check matched\n'
+                   '  // author rules for BOTH slider parts, including stylesheets in open shadows.\n'
+                   '  function sliderSkin(root,el){\n'
+                   '    const skin={thumb:{},track:{}}\n'
+                   '    function visit(rules){\n'
+                   '      for(const rule of rules){\n'
+                   '        if(rule.media&&!matchMedia(rule.media.mediaText).matches)continue\n'
+                   '        '
+                   "if(rule.constructor.name==='CSSSupportsRule'&&!CSS.supports(rule.conditionText))continue\n"
+                   '        if(rule.cssRules)visit(rule.cssRules)\n'
+                   '        if(!rule.selectorText)continue\n'
+                   "        for(const sel of rule.selectorText.split(',')){\n"
+                   '          const '
+                   'm=sel.trim().match(/^(.*)::-(webkit-slider-thumb|webkit-slider-runnable-track|moz-range-thumb|moz-range-track)$/)\n'
+                   '          if(!m)continue\n'
+                   "          try{if(!el.matches(m[1]||'*'))continue}catch{continue}\n"
+                   "          const part=skin[m[2].endsWith('thumb')?'thumb':'track']\n"
+                   '          for(const k of rule.style)part[k]=rule.style.getPropertyValue(k)\n'
+                   '          // var() on a shorthand leaves longhands empty until computed-value time.\n'
+                   '          if(rule.style.background)part.background=rule.style.background\n'
+                   '        }\n'
+                   '      }\n'
+                   '    }\n'
+                   '    for(const sheet of [...root.styleSheets,...(root.adoptedStyleSheets||[])]){\n'
+                   '      '
+                   'if(sheet.disabled||sheet.media?.mediaText&&!matchMedia(sheet.media.mediaText).matches)continue\n'
+                   '      try{visit(sheet.cssRules)}catch{/* inaccessible styles cannot prove a custom skin '
+                   '*/}\n'
+                   '    }\n'
+                   '    const '
+                   "painted=part=>part.height&&(part.background||part['background-color']||part['background-image']||part['border-top-color'])\n"
+                   '    return painted(skin.thumb)&&painted(skin.track)&&skin.thumb.width&&\n'
+                   '      '
+                   "(skin.thumb.appearance==='none'||skin.thumb['-webkit-appearance']==='none'||CSS.supports('-moz-appearance','none'))\n"
+                   '  }\n'
+                   '  const roots=[document]\n'
+                   '  for(const root of roots){\n'
+                   '    for(const node of '
+                   "root.querySelectorAll('*'))if(node.shadowRoot)roots.push(node.shadowRoot)\n"
+                   '    for(const el of '
+                   "root.querySelectorAll('[title],form,dialog,audio[controls],video[controls],meter,progress,select,input[list],button,a[href],input,textarea,summary,[role=button],[role=combobox],[aria-haspopup=listbox],[role=switch],[role=option],[role=tab],[role=radio],[data-control]')){\n"
+                   "      const id=el.id?'#'+el.id:el.localName\n"
+                   "      if(el.matches('select,input[list]'))hit('system-select',id)\n"
+                   '      // Hidden pickers and number inputs can still be activated programmatically.\n'
+                   '      '
+                   "if(el.localName==='input'&&['number','date','month','week','datetime-local','time','color','search'].includes(el.type))\n"
+                   "        hit('system-input',{id,type:el.type})\n"
+                   '      '
+                   "if(el.matches('audio[controls],video[controls],meter,progress'))hit('system-widget',id)\n"
+                   '      if(!shown(el))continue\n'
+                   '      const s=getComputedStyle(el)\n'
+                   '      '
+                   "if(el.matches('[title]:not(iframe)')&&el.getAttribute('title').trim())hit('system-tooltip',id)\n"
+                   "      if(el.matches('input[type=file]'))hit('system-file',id)\n"
+                   '      '
+                   "if(el.matches('button,input,textarea')&&(s.appearance!=='none'||['inset','outset'].includes(s.borderTopStyle)))\n"
+                   "        hit('system-appearance',id)\n"
+                   "      if(el.matches('textarea')&&s.resize!=='none')hit('system-resizer',id)\n"
+                   '      '
+                   "if(el.matches('summary')&&s.display.includes('list-item')&&s.listStyleType!=='none')hit('system-marker',id)\n"
+                   "      if(el.matches('input[type=range]')&&!sliderSkin(root,el))hit('system-slider',id)\n"
+                   '      '
+                   "if(el.matches('form:not([novalidate])')&&el.querySelector('[required],[pattern],[type=email],[type=url],[minlength]'))\n"
+                   "        hit('system-validation',id)\n"
+                   '      '
+                   "if(el.matches('dialog[open]')&&['outset','inset'].includes(s.borderTopStyle))hit('system-dialog',id)\n"
+                   "      if(el.matches('[data-calendar]')){\n"
+                   '        const '
+                   "field=root.getElementById(el.dataset.calendar),icon=el.querySelector('svg')\n"
+                   "        if(!shown(field)||!shown(icon))hit('missing-field-icon',id)\n"
+                   '        else{\n'
+                   '          const r=field.getBoundingClientRect(),g=icon.getBoundingClientRect()\n'
+                   '          const inset=r.right-g.right,dy=Math.abs(g.top+g.bottom-r.top-r.bottom)/2\n'
+                   '          const gap=parseFloat(getComputedStyle(field).paddingRight)-inset-g.width\n'
+                   "          if(inset<12||dy>1||gap<8)hit('field-icon-spacing',{id,inset,dy,gap})\n"
+                   '        }\n'
+                   '        if(required&&!required.some(selector=>{try{return '
+                   "el.matches(selector)}catch{return false}}))hit('untested-calendar',id)\n"
+                   "        if(el.getAttribute('aria-expanded')==='true'){\n"
+                   "          const calendar=root.getElementById(el.getAttribute('aria-controls'))\n"
+                   '          '
+                   "if(!shown(calendar)||!calendar.matches('[role=dialog]')||!calendar.querySelector('[data-day]'))hit('missing-calendar',id)\n"
+                   '        }\n'
+                   '      }\n'
+                   '      const '
+                   "border=['Top','Bottom','Left','Right'].every(k=>parseFloat(s['border'+k+'Width'])>0&&!clear(s['border'+k+'Color']))\n"
+                   '      const '
+                   "outline=parseFloat(s.outlineWidth)>0&&s.outlineStyle!=='none'&&!clear(s.outlineColor)\n"
+                   '      const rings=s.boxShadow.split(/,(?![^(]*\\))/).filter(v=>{\n'
+                   '        const [x,y,blur,spread]=(v.match(/-?[\\d.]+px/g)||[]).map(parseFloat)\n'
+                   '        return !clear(v)&&x===0&&y===0&&blur<1&&spread>0\n'
+                   '      })\n'
+                   "      if(+border + +outline + rings.length>1)hit('double-ring',id)\n"
+                   "      if(!el.matches('[role=combobox],[aria-haspopup=listbox]'))continue\n"
+                   '      if(required&&!required.some(selector=>{try{return '
+                   "el.matches(selector)}catch{return false}}))hit('untested-choice',id)\n"
+                   "      const svg=[...el.querySelectorAll('svg')].filter(shown).at(-1)\n"
+                   '      '
+                   "if(!svg||!svg.querySelector('path,polyline,polygon,line,use,image'))hit('missing-chevron',id)\n"
+                   '      if(svg){\n'
+                   '        const '
+                   "box=el.getBoundingClientRect(),r=svg.getBoundingClientRect(),rtl=s.direction==='rtl'\n"
+                   '        const inset=rtl?r.left-box.left:box.right-r.right\n'
+                   '        const dy=Math.abs(r.top+r.bottom-box.top-box.bottom)/2\n'
+                   '        let gap=Infinity\n'
+                   '        const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT)\n'
+                   '        for(let t=walker.nextNode();t;t=walker.nextNode()){\n'
+                   "          if(!t.textContent.trim()||t.parentElement.closest('svg'))continue\n"
+                   '          const range=document.createRange()\n'
+                   '          range.selectNodeContents(t)\n'
+                   '          const '
+                   'b=t.parentElement===el?range.getBoundingClientRect():t.parentElement.getBoundingClientRect()\n'
+                   '          if(b.width)gap=Math.min(gap,rtl?b.left-r.right:r.left-b.right)\n'
+                   '        }\n'
+                   '        if(![16,24,32].includes(r.width)||r.height!==r.width||inset<12||dy>1||gap<8)\n'
+                   '          '
+                   "hit('chevron-spacing',{id,inset,dy,gap:Number.isFinite(gap)?gap:null,width:r.width,height:r.height})\n"
+                   '      }\n'
+                   "      const expanded=el.getAttribute('aria-expanded')\n"
+                   "      if(expanded==='true'){\n"
+                   "        const popup=root.getElementById(el.getAttribute('aria-controls'))\n"
+                   '        '
+                   "if(!shown(popup)||!popup.matches('[role=listbox]')||![...popup.querySelectorAll('[role=option]')].some(shown))\n"
+                   "          hit('missing-listbox',id)\n"
+                   "      }else if(expanded!=='false')hit('missing-expanded',id)\n"
+                   '    }\n'
+                   '  }\n'
+                   '  return issues\n'
+                   '}\n'
+                   '\n'
+                   'async function auditControls(page,required){\n'
+                   '  const found={}\n'
+                   '  for(const frame of page.frames()){\n'
+                   '    const results=await '
+                   'frame.evaluate(controlDefects,frame===page.mainFrame()?required:undefined)\n'
+                   '    for(const [code,items] of Object.entries(results))(found[code]??=[]).push(...items)\n'
+                   '  }\n'
+                   '  return found\n'
+                   '}\n'
+                   '\n'
+                   '\n'
+                   'module.exports = {controlDefects, auditControls, readSpacing, auditSpacing, '
+                   'iconClearance};\n'
                    '\n'
                    'return module.exports})();\n'
                    'const ui_interaction=(()=>{const module={exports:{}};\n'
@@ -6026,15 +7118,17 @@ DATA = {'version': '5.5.0',
                    "el.querySelector('image,text,foreignObject')) svgIssues.push(r);\\n      }\\n    } else "
                    "if (declared && !el.querySelector('svg,img') && !el.closest('svg')) "
                    'reviewIcons.push(rect(el));\\n    if (el.matches(controlSelector) || declared || '
-                   "el.matches('label,[data-control]')) {\\n      const hasBorder = "
-                   "['Top','Right','Bottom','Left'].some(side => parseFloat(css['border'+side+'Width']) > 0 "
-                   "&& !['none','hidden'].includes(css['border'+side+'Style']));\\n      const outline = "
-                   "css.outlineStyle !== 'none' && parseFloat(css.outlineWidth) > 0;\\n      const shadows = "
-                   'css.boxShadow.split(/,(?![^()]*\\\\))/);\\n      const ringShadow = shadows.some(shadow '
-                   '=> {\\n        const px = shadow.match(/-?[\\\\d.]+px/g)?.map(parseFloat) || '
-                   '[];\\n        return px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && '
-                   'px[3] !== 0;\\n      });\\n      if ((hasBorder && (outline || ringShadow)) || (outline '
-                   '&& ringShadow)) '
+                   "el.matches('label,[data-control]')) {\\n      const clear = v => "
+                   "v==='transparent'||/rgba\\\\([^)]*,\\\\s*0\\\\)|\\\\/\\\\s*0%?\\\\)/.test(v);\\n      "
+                   "const hasBorder = ['Top','Right','Bottom','Left'].every(side => "
+                   "!clear(css['border'+side+'Color']) && parseFloat(css['border'+side+'Width']) > 0 && "
+                   "!['none','hidden'].includes(css['border'+side+'Style']));\\n      const outline = "
+                   "!clear(css.outlineColor) && css.outlineStyle !== 'none' && parseFloat(css.outlineWidth) "
+                   '> 0;\\n      const shadows = css.boxShadow.split(/,(?![^()]*\\\\))/);\\n      const '
+                   'ringShadow = shadows.some(shadow => {\\n        const px = '
+                   'shadow.match(/-?[\\\\d.]+px/g)?.map(parseFloat) || [];\\n        return !clear(shadow) '
+                   '&& px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;\\n      '
+                   '});\\n      if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) '
                    "extraRings.push({...rect(el),hover:el.matches(':hover'),active:el.matches(':active'),focusVisible:el.matches(':focus-visible')});\\n    "
                    '}\\n    if (el.matches(\'[class*=\\"eyebrow\\" i],[class*=\\"subtitle\\" '
                    'i],[class*=\\"kicker\\" i],[class*=\\"badge\\" i],[class~=\\"lead\\" i]\') && own) '
@@ -6096,12 +7190,10 @@ DATA = {'version': '5.5.0',
                    '  const '
                    "control='button,a[href],input,textarea,select,summary,[role=button],[role=tab],[role=combobox],[role=switch]'\n"
                    "  const name=e=>e.id?'#'+e.id:e.localName\n"
-                   '  const native=[],icons=[],controls=[],ends=[]\n'
+                   '  const icons=[],controls=[],ends=[]\n'
                    '  for(const e of elements){\n'
                    '    if(e.matches(control)){\n'
                    '      controls.push(name(e))\n'
-                   '      '
-                   "if(e.localName==='select'&&getComputedStyle(e).appearance!=='base-select')native.push(name(e))\n"
                    '      for(const icon of '
                    'e.querySelectorAll(\'svg[aria-hidden="true"],svg[data-icon]\')){\n'
                    '        const r=icon.getBoundingClientRect()\n'
@@ -6113,13 +7205,16 @@ DATA = {'version': '5.5.0',
                    "if(e.matches('h1,h2,h3,h4,h5,h6,[role=heading]')&&/[\\p{L}]\\.$/u.test(e.innerText.trim()))ends.push(name(e))\n"
                    '  }\n'
                    '  return '
-                   "{native,icons,controls,ends,layers:!!document.querySelector('dialog[open],dialog:not(:empty),[role=dialog],[popover],[aria-haspopup=dialog]'),\n"
+                   "{icons,controls,ends,layers:!!document.querySelector('dialog[open],dialog:not(:empty),[role=dialog],[popover],[aria-haspopup=dialog]'),\n"
                    '    '
                    'overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1}\n'
                    '}\n'
                    '\n'
-                   'async function inventory(page){\n'
+                   'async function inventory(page,required){\n'
                    '  const data=await page.evaluate(uiInventory)\n'
+                   '  data.controlsIssues=await ui_spacing.auditControls(page,required)\n'
+                   "  data.native=data.controlsIssues['system-select']||[]\n"
+                   '  data.iconInsets=await page.evaluate(ui_spacing.iconClearance)\n'
                    '  const probe=await page.evaluate(uiProbe)\n'
                    '  const hit=await page.evaluate(ui_interaction.touchAudit,24)\n'
                    '  data.hit={small:hit.targets,covered:hit.covered}\n'
@@ -6133,44 +7228,50 @@ DATA = {'version': '5.5.0',
                    '\n'
                    'function checkInventory(data,fail,cfg){\n'
                    "  if(data.overflow)fail('spacing','horizontal-overflow')\n"
-                   "  if(data.native.length&&!cfg.systemSelect)fail('controls','system-select',data.native)\n"
+                   '  for(const [code,items] of '
+                   "Object.entries(data.controlsIssues))fail('controls',code,items)\n"
                    "  if(data.icons.length)fail('icons','icon-size',data.icons)\n"
+                   "  if(data.iconInsets.length)fail('spacing','icon-edge',data.iconInsets)\n"
                    "  if(data.ends.length)fail('copy','heading-stop',data.ends)\n"
                    "  if(data.hit.covered.length)fail('controls','covered-control',data.hit.covered)\n"
                    "  if(data.layers&&!cfg.layers)fail('stability','missing-layer-cycle')\n"
                    '}\n'
                    '\n'
                    '// Record separate keyboard and pointer states. No arbitrary form submissions.\n'
-                   'async function controlCheck(page,selector) {\n'
+                   'async function controlCheck(page,selector,inspectEdges) {\n'
                    '  const target=page.locator(selector)\n'
+                   '  await target.click({trial:true})\n'
+                   '  const seeded=await target.evaluate(ui_layers.seedScroll)\n'
                    '  await target.hover()\n'
+                   '  await ui_layers.settle(page,160)\n'
+                   "  await inspectEdges('hover')\n"
                    '  const stats=()=>target.evaluate(e=>{\n'
                    '    const s=getComputedStyle(e)\n'
-                   '    const '
-                   "border=['Top','Bottom','Left','Right'].some(k=>parseFloat(s['border'+k+'Width'])>0)\n"
-                   "    const outline=parseFloat(s.outlineWidth)>0&&s.outlineStyle!=='none'\n"
-                   '    const spread=s.boxShadow.split(/,(?![^(]*\\))/).some(v=>{\n'
-                   '      const n=v.match(/-?[\\d.]+px/g)||[]\n'
-                   '      return n.length>=4&&parseFloat(n[3])>0&&parseFloat(n[2])<1\n'
-                   '    })\n'
                    '    return '
-                   '{border,outline,spread,double:[border,outline,spread].filter(Boolean).length>1,\n'
-                   "      focused:e===e.getRootNode().activeElement,keyboard:e.matches(':focus-visible'),\n"
+                   "{focused:e===e.getRootNode().activeElement,keyboard:e.matches(':focus-visible'),\n"
                    '      '
                    'paint:[s.borderColor,s.backgroundColor,s.color,s.outline,s.boxShadow,s.textDecoration]}\n'
                    '  })\n'
                    '  const hover=await stats()\n'
-                   '  await target.click()\n'
-                   '  await page.waitForTimeout(120)\n'
-                   '  const pointer=await stats()\n'
-                   "  const expanded=await target.getAttribute('aria-expanded')\n"
-                   "  const menu=expanded==='true'&&await "
-                   "target.evaluate(e=>e.matches('[aria-haspopup=menu],[aria-haspopup=listbox],[role=combobox]'))\n"
-                   "  await page.keyboard.press('Escape')\n"
-                   '  await page.waitForTimeout(80)\n'
-                   '  const escaped=!menu||await '
+                   '  const watcher=await page.evaluateHandle(ui_layers.monitor,[])\n'
+                   '  try{\n'
+                   '    await target.click()\n'
+                   '    await ui_layers.settle(page,250)\n'
+                   "    await inspectEdges('click')\n"
+                   '    const pointer=await stats()\n'
+                   '    const choice=await '
+                   "target.evaluate(e=>e.matches('[role=combobox],[aria-haspopup=listbox],[data-calendar]'))\n"
+                   "    const expanded=await target.getAttribute('aria-expanded')\n"
+                   "    const menu=expanded==='true'&&await "
+                   "target.evaluate(e=>e.matches('[aria-haspopup=menu],[aria-haspopup=listbox],[role=combobox],[data-calendar]'))\n"
+                   "    await page.keyboard.press('Escape')\n"
+                   '    await ui_layers.settle(page,250)\n'
+                   "    await inspectEdges('escape')\n"
+                   '    const escaped=!menu||await '
                    "target.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&e.getRootNode().activeElement===e)\n"
-                   '  return {selector,hover,pointer,menu,escaped}\n'
+                   '    const cycle=await watcher.evaluate(m=>m.snapshot(true))\n'
+                   '    return {selector,hover,pointer,choice,menu,escaped,seeded,cycle}\n'
+                   '  }finally{await watcher.dispose()}\n'
                    '}\n'
                    '\n'
                    'async function tabCheck(page,selector){\n'
@@ -6208,6 +7309,12 @@ DATA = {'version': '5.5.0',
                    '    const ctx=await '
                    "b.newContext({viewport,offline:true,locale:'ru-RU',reducedMotion:'no-preference'})\n"
                    '    const page=await ctx.newPage()\n'
+                   '    const inspectEdges=async state=>{\n'
+                   '      for(const [code,items] of Object.entries(await ui_spacing.auditControls(page)))\n'
+                   "        problem('controls',code,{state,mode,items})\n"
+                   '      const edges=await page.evaluate(ui_spacing.iconClearance)\n'
+                   "      if(edges.length)problem('spacing','icon-edge',{state,mode,edges})\n"
+                   '    }\n'
                    '    page.setDefaultTimeout(3500)\n'
                    "    page.on('pageerror',()=>problem('meaning','script-error'))\n"
                    "    await ctx.route(/^https?:/,r=>{problem('meaning','remote-dependency');return "
@@ -6218,7 +7325,7 @@ DATA = {'version': '5.5.0',
                    '    }\n'
                    '    try{\n'
                    '      await load()\n'
-                   '      row.inventory=await inventory(page)\n'
+                   '      row.inventory=await inventory(page,cfg.controls||[])\n'
                    '      checkInventory(row.inventory,problem,cfg)\n'
                    '      row.gutter=await '
                    'page.evaluate(()=>innerWidth-document.documentElement.clientWidth)\n'
@@ -6236,33 +7343,80 @@ DATA = {'version': '5.5.0',
                    "        }else problem('spacing','missing-spacing')\n"
                    '        '
                    "if(row.inventory.controls.length&&!cfg.controls?.length)problem('controls','missing-pointer-tab')\n"
-                   '        for(const selector of cfg.controls||[]){\n'
-                   '          await load()\n'
-                   '          const keyboard=await tabCheck(page,selector)\n'
-                   '          await load()\n'
-                   '          const pointer=await controlCheck(page,selector)\n'
-                   '          row.controls.push({...pointer,keyboard})\n'
-                   "          if(!keyboard.reached)problem('controls','tab-unreachable',selector)\n"
-                   '          '
-                   "if(pointer.hover.double||pointer.pointer.double)problem('controls','double-ring',selector)\n"
-                   "          if(!pointer.escaped)problem('controls','escape-or-focus',selector)\n"
-                   "          if(!keyboard.changed)problem('controls','no-visible-tab-style',selector)\n"
+                   '      }\n'
+                   '      for(const selector of cfg.controls||[]){\n'
+                   '        await load()\n'
+                   "        const keyboard=mode==='classic'?await tabCheck(page,selector):null\n"
+                   '        if(keyboard?.reached){\n'
+                   "          await inspectEdges('tab '+selector)\n"
+                   '          const target=page.locator(selector)\n'
+                   '          if(await '
+                   "target.evaluate(e=>e.matches('[role=combobox],[aria-haspopup=listbox],[data-calendar]'))){\n"
+                   '            await page.keyboard.press(await '
+                   "target.evaluate(e=>e.hasAttribute('data-calendar'))?'Enter':'ArrowDown')\n"
+                   '            await ui_layers.settle(page,200)\n'
+                   "            await inspectEdges('keyboard open '+selector)\n"
+                   "            keyboard.opened=await target.getAttribute('aria-expanded')==='true'\n"
+                   '            '
+                   "if(!keyboard.opened)problem('controls','keyboard-choice-not-opened',selector)\n"
+                   "            await page.keyboard.press('Escape')\n"
+                   '            await ui_layers.settle(page,200)\n'
+                   "            await inspectEdges('keyboard escape '+selector)\n"
+                   '            keyboard.returned=await '
+                   "target.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&e.getRootNode().activeElement===e)\n"
+                   '            '
+                   "if(!keyboard.returned)problem('controls','keyboard-escape-or-focus',selector)\n"
+                   '          }\n'
                    '        }\n'
+                   '        await load()\n'
+                   "        const pointer=await controlCheck(page,selector,state=>inspectEdges(state+' "
+                   "'+selector))\n"
+                   '        row.controls.push({...pointer,keyboard})\n'
+                   '        '
+                   "if(pointer.cycle.maxDelta>0.5)problem('stability','scroll-jump',{selector,mode,cycle:pointer.cycle})\n"
+                   "        if(keyboard&&!keyboard.reached)problem('controls','tab-unreachable',selector)\n"
+                   '        '
+                   "if(pointer.choice&&!pointer.menu)problem('controls','choice-not-opened',selector)\n"
+                   "        if(!pointer.escaped)problem('controls','escape-or-focus',selector)\n"
+                   '        '
+                   "if(keyboard&&!keyboard.changed)problem('controls','no-visible-tab-style',selector)\n"
                    '      }\n'
                    '      if(cfg.layers){\n'
                    '        await load()\n'
                    '        // A short document must exercise the same real browser gutter as a long one.\n'
                    "        if(mode==='classic')await page.addStyleTag({content:'body{min-height:calc(100vh "
                    "+ 128px)!important}'})\n"
-                   '        row.layers=await ui_layers.auditLayers(page,cfg.layers)\n'
+                   '        row.layers=await '
+                   "ui_layers.auditLayers(page,cfg.layers,false,name=>inspectEdges('layer '+name))\n"
                    '        '
                    "if(mode==='classic'&&!row.layers.classicCovered)problem('stability','classic-not-exercised')\n"
                    '        for(const c of row.layers.rows){\n'
                    '          '
                    "if(mode==='overlay'&&c.cycle.beforeGutter!==0)problem('stability','overlay-not-exercised')\n"
                    '          '
-                   "if(c.shifted||!c.restored)problem('stability','layer-shift',{name:c.name,mode,delta:c.maxDelta})\n"
+                   "if(c.shifted||!c.restored)problem('stability','layer-shift',{name:c.name,mode,delta:c.maxDelta,missing:c.cycle.missing,nested:c.cycle.nested})\n"
                    "          if(!c.focusReturned)problem('controls','focus-not-restored',c.name)\n"
+                   '        }\n'
+                   '      }\n'
+                   '      // Replay only declared local actions. Let Playwright reveal the target\n'
+                   '      // before measuring so its own auto-scroll is outside the observed cycle.\n'
+                   '      if(request.steps?.length){\n'
+                   '        await load()\n'
+                   '        row.transitions=[]\n'
+                   '        for(const [i,step] of request.steps.entries()){\n'
+                   '          const target=page.locator(step.selector)\n'
+                   '          await target.click({trial:true})\n'
+                   '          await ui_layers.settle(page,0)\n'
+                   '          const watcher=await page.evaluateHandle(ui_layers.monitor,[])\n'
+                   '          try{\n'
+                   '            await target.click()\n'
+                   '            await ui_layers.settle(page,350)\n'
+                   '            const cycle=await watcher.evaluate(m=>m.snapshot(true))\n'
+                   '            row.transitions.push({step:i+1,cycle})\n'
+                   '            '
+                   "if(cycle.maxDelta>0.5)problem('stability','scroll-jump',{step:i+1,mode,cycle})\n"
+                   "            await inspectEdges('step '+(i+1))\n"
+                   '          }finally{await watcher.dispose()}\n'
                    '        }\n'
                    '      }\n'
                    '    '
@@ -6681,7 +7835,7 @@ DATA = {'version': '5.5.0',
                    ' '
                    'header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}header{justify-content:space-between;gap:16px;margin-bottom:20px}\n'
                    ' '
-                   'h1{font-size:clamp(24px,3vw,42px);letter-spacing:-.04em;margin:0}button,select{cursor:pointer;background:white;color:inherit;border:1px '
+                   'h1{font-size:clamp(24px,3vw,42px);letter-spacing:-.04em;margin:0}button{appearance:none;cursor:pointer;background:white;color:inherit;border:1px '
                    'solid #ccc9c2;font:inherit;border-radius:6px;padding:9px 14px}\n'
                    ' '
                    '[aria-pressed=true]{color:white;background:#20241f;border-color:#20241f}main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}\n'
@@ -6692,12 +7846,15 @@ DATA = {'version': '5.5.0',
                    'img{max-width:100%;display:block}small{font-size:14px}aside{margin-top:24px;border-top:1px '
                    'solid #bbb;padding-top:16px}p{margin:6px 0}\n'
                    ' '
-                   '@media(max-width:840px){main{grid-template-columns:1fr}button,select{font-size:14px;padding:10px}}\n'
-                   ' </style><header><h1>Сравнение эскизов</h1><nav><select '
-                   'aria-label="Размер"></select></nav></header><main></main><aside></aside>\n'
+                   '@media(max-width:840px){main{grid-template-columns:1fr}button{font-size:14px;padding:10px}}\n'
+                   ' '
+                   '#sizes{display:flex;gap:6px;flex-wrap:wrap}button:focus-visible{border-color:transparent;outline:2px '
+                   'solid currentColor;outline-offset:2px}</style><header><h1>Сравнение '
+                   'эскизов</h1><nav><div id="sizes" role="group" '
+                   'aria-label="Размер"></div></nav></header><main></main><aside></aside>\n'
                    ' <script>\n'
                    ' const '
-                   "{sizes,report,images}=${payload},main=document.querySelector('main'),nav=document.querySelector('nav'),size=document.querySelector('select'),aside=document.querySelector('aside')\n"
+                   "{sizes,report,images}=${payload},main=document.querySelector('main'),nav=document.querySelector('nav'),size={value:sizes[0]},bar=document.querySelector('#sizes'),aside=document.querySelector('aside')\n"
                    " const modes=['Цвет','Без цвета','Шрифты','Без "
                    "графики'],labels={faces:'гарнитуры',tones:'близкие цвета',swatches:'порядок "
                    "акцентов',geometry:'расположение элементов',treatment:'оформление'}\n"
@@ -6706,13 +7863,15 @@ DATA = {'version': '5.5.0',
                    " if(single)document.querySelector('h1').textContent='Эскиз '+single\n"
                    ' function add(parent,tag,txt){let '
                    'e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}\n'
-                   " for(const s of sizes)size.add(new Option(s.replace('x',' × '),s))\n"
-                   ' size.onchange=draw\n'
+                   " for(const s of sizes)add(bar,'button',s.replace('x',' × "
+                   "')).onclick=()=>{size.value=s;draw()}\n"
                    " modes.forEach((m,i)=>add(nav,'button',m).onclick=()=>{mode=i;draw()})\n"
                    ' function draw(){\n'
                    '  main.replaceChildren();aside.replaceChildren()\n'
                    '  '
-                   "nav.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',mode===i))\n"
+                   "bar.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',size.value===sizes[i]))\n"
+                   '  '
+                   "nav.querySelectorAll(':scope>button').forEach((b,i)=>b.setAttribute('aria-pressed',mode===i))\n"
                    "  main.classList.toggle('zoom',!!zoom)\n"
                    '  for(const s of '
                    'report.states.filter(t=>t.size===size.value&&(!zoom||zoom===t.letter))){\n'
@@ -6966,7 +8125,7 @@ DATA = {'version': '5.5.0',
                    "fs.writeFileSync(path.join(request.output,'report.json'),JSON.stringify(report,null,2))\n"
                    ' }finally{await b.close()}\n'
                    '})().catch(err=>{console.error(err.message);process.exitCode=1})\n'}
-PROBE = '(() => {\n  const page = document.documentElement;\n  const elements = [];\n  function collect(root) {\n    for (const el of root.querySelectorAll(\'*\')) {\n      if (el.shadowRoot) collect(el.shadowRoot);\n      if (el.getClientRects().length && getComputedStyle(el).visibility === \'visible\') elements.push(el);\n    }\n  }\n  collect(document.body);\n  const controlSelector = \'button,a[href],input:not([type="hidden"]),select,textarea,summary,[role="button"],[role="tab"],[role="radio"]\';\n  const controls = elements.filter(el => el.matches(controlSelector));\n  // Only flag signs at a control\'s edge. Leave signed amounts and expressions alone.\n  function signIcon(el, text) {\n    const control = el.closest(controlSelector);\n    if (!control) return false;\n    const value = text.trim().replace(/^([\'"])(.*)\\1$/u, \'$2\').trim();\n    if (/^[+＋−﹣－-]$/u.test(value)) {\n      return !/^[+＋−﹣－-]\\s*\\d/u.test(control.textContent.trim());\n    }\n    return /^[+＋−﹣－-]\\s+(?!\\s|\\d)\\S/u.test(value) || /\\s[+＋−﹣－-]$/u.test(value);\n  }\n  const rect = el => {\n    const r = el.getBoundingClientRect();\n    return {element: el.localName, id: el.id, x: Math.round(r.x), y: Math.round(r.y),\n            width: r.width, height: r.height};\n  };\n  function label(el) {\n    const ids = (el.getAttribute(\'aria-labelledby\') || \'\').split(/\\s+/).filter(Boolean);\n    return ids.map(id => el.getRootNode().getElementById?.(id)?.textContent || \'\').join(\' \').trim()\n      || el.getAttribute(\'aria-label\')?.trim() || el.innerText?.trim()\n      || Array.from(el.labels || [], l => l.innerText).join(\' \').trim()\n      || el.getAttribute(\'value\') || el.querySelector(\'img[alt]\')?.alt || el.title || \'\';\n  }\n  const glyph = /[\\u2190-\\u21ff\\u2300-\\u23ff\\u25a0-\\u25ff\\u2600-\\u27bf\\ue000-\\uf8ff]|\\p{Extended_Pictographic}/u;\n  const iconFont = /material (icons|symbols)|font\\s*awesome|icomoon|bootstrap-icons|iconfont/i;\n  const textIcons = [], svgIssues = [], reviewIcons = [], extraRings = [], copyReview = [];\n  const headingStops = [], hangingWords = [];\n  const heading = \'h1,h2,h3,h4,h5,h6,[role="heading"],[data-subtitle],.subtitle\';\n  const textBlock = heading + \',p,li,dt,dd,label,figcaption,button,th,td\';\n  function checkRussianLines(el) {\n    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);\n    const spans = [];\n    let text = \'\';\n    for (let node = walker.nextNode(); node; node = walker.nextNode()) {\n      const owner = node.parentElement;\n      if (owner.closest(textBlock) !== el || owner.closest(\'script,style,code,pre,textarea,[contenteditable="true"]\')\n          || !owner.getClientRects().length || getComputedStyle(owner).visibility !== \'visible\') {\n        text += \'\\u0000\';\n        continue;\n      }\n      spans.push({node, start:text.length, end:text.length + node.length});\n      text += node.data;\n    }\n    const short = /(?:^|[^\\p{L}\\p{N}_])(без|для|при|про|над|под|из|на|по|от|до|за|со|во|об|ко|но|в|к|с|у|о|и|а)([ \\t\\r\\n]+)(?=[«„"(\\p{L}\\p{N}])/giu;\n    const range = document.createRange();\n    let index = 0;\n    function glyphAt(offset) {\n      while (index < spans.length && spans[index].end <= offset) index++;\n      const span = spans[index];\n      if (!span || span.start > offset) return null;\n      range.setStart(span.node, offset - span.start);\n      range.setEnd(span.node, offset - span.start + 1);\n      return range.getBoundingClientRect();\n    }\n    for (const match of text.matchAll(short)) {\n      const next = match.index + match[0].length;\n      const last = glyphAt(next - match[2].length - 1);\n      const first = glyphAt(next);\n      if (last?.width && first?.width && first.top >= last.bottom - 1)\n        hangingWords.push({...rect(el), word:match[1], context:text.slice(next, next + 24)});\n    }\n  }\n  const allowed = [16,24,32];\n  const clipped = [], broken = [], nested = [], headingGaps = [], actions = [];\n  const repeatedLabels = [], duplicateCopy = [];\n  const panels = new Set(), actionGroups = new Map();\n  const painted = color => color !== \'transparent\' && !/^rgba\\(.*,[\\s]*0\\)$/.test(color);\n  const headings = \'h1,h2,h3,h4,h5,h6,[role="heading"]\';\n  const panel = \'article,section,aside,li,div,fieldset,[data-card]\';\n  const readerOnly = (el,css) => [\'absolute\',\'fixed\'].includes(css.position) &&\n    el.offsetWidth<=1 && el.offsetHeight<=1 &&\n    (css.clip===\'rect(0px, 0px, 0px, 0px)\' || css.clipPath===\'inset(50%)\');\n  const markup = [], filler = [], generic = [], grids = new Map();\n  const excluded = \'pre,code,kbd,samp,textarea,select,script,style,[role="textbox"],[data-code-example]\';\n  const visible = el => {\n    if (el.checkVisibility && !el.checkVisibility({opacityProperty:true,visibilityProperty:true})) return false;\n    const r = el.getBoundingClientRect();\n    return r.width > 0 && r.height > 0;\n  };\n  // Keep the text out of the audit record. Never treat a copy heuristic as a defect.\n  function reviewCopy(el, own) {\n    if (!own || el.isContentEditable || el.closest(excluded) || !visible(el)) return;\n    const raw = /<\\/?(?:article|div|span|button|section|footer|header|script|input|img|strong|p|a|h[1-6])(?:\\s[^<>]*)?\\/?>/iu;\n    const attr = /(?:^|[\\s"\';])(?:aria-[\\w-]+|data-[\\w-]+|class(?:Name)?|on(?:click|input|change)|href|style)\\s*=\\s*(?:["\'][^"\']*["\']\\s*>|[^\\s<>]+>)/iu;\n    const js = /(?:\\bthis\\.(?:on\\w+|innerHTML|textContent)\\s*[+]?=|\\bdocument\\.(?:getElementById|querySelector)\\s*\\(|\\bclassList\\.(?:toggle|add|remove)\\s*\\()/u;\n    for (const [pattern,reason] of [[raw,\'tag\'],[attr,\'attribute\'],[js,\'script\']]) {\n      if (!pattern.test(own)) continue;\n      const location=rect(el);\n      for (const node of el.childNodes) {\n        if (node.nodeType!==3) continue;\n        const match=node.data.match(pattern);\n        if (!match) continue;\n        const range=document.createRange();\n        range.setStart(node,match.index);\n        range.setEnd(node,match.index+match[0].length);\n        const r=range.getBoundingClientRect();\n        if (r.width && r.height) markup.push({...location,x:Math.round(r.x),y:Math.round(r.y),\n          width:Math.ceil(r.width),height:Math.ceil(r.height),reason});\n        break;\n      }\n      break;\n    }\n    if (/lorem\\s+ipsum|рыба\\s+текста|(?:здесь будет|вставьте сюда) (?:ваш |ваша )?(?:текст|заголовок|описание|картинка)|\\{\\{\\s*[\\w.]+\\s*\\}\\}|\\$\\{[\\w.]+\\}/iu.test(own))\n      filler.push(rect(el));\n    if (el.matches(headings + \',strong,dt,[data-subtitle],.subtitle\') &&\n        /^(?:индивидуальный подход|высокое качество|команда профессионалов|инновационные решения|выгодные цены|почему выбирают нас|над[её]жный партн[её]р|новый уровень возможностей)[.!?]?$/iu.test(own))\n      generic.push(rect(el));\n  }\n  function reviewGrid(el, css) {\n    if (![\'grid\',\'flex\',\'inline-grid\'].includes(css.display) || el.children.length < 3 ||\n        el.closest(\'nav,table,form,[role="grid"],[role="listbox"],[role="navigation"],[data-comparison]\') ||\n        !visible(el)) return;\n    const cells = Array.from(el.children).filter(c=>c.matches(panel) && visible(c));\n    if (cells.length < 3 || !cells.every(c=>c.querySelector(headings) && c.querySelector(\'p\'))) return;\n    const boxes = cells.map(c=>c.getBoundingClientRect());\n    if (boxes.some(r=>r.width < 96 || r.height < 56 || Math.abs(r.width-boxes[0].width)>2)) return;\n    const shape = c => Array.from(c.children).map(child=>child.matches(headings) ? \'heading\' : child.localName).join(\'/\');\n    const pattern = shape(cells[0]);\n    if (!pattern || !cells.every(c=>shape(c)===pattern)) return;\n    const columns = boxes.filter(r=>Math.abs(r.top-boxes[0].top)<2).length;\n    const key = [columns,pattern].join(\':\');\n    if (!grids.has(key)) grids.set(key,[]);\n    grids.get(key).push({group:rect(el),columns,count:cells.length});\n  }\n  const normalizeTitle = s => s?.trim().toLowerCase().replace(/\\s+/gu,\' \').replace(/[.:]$/u,\'\');\n  function reviewLayout(el, css) {\n    if (el.matches(\'img\') && el.complete && !el.naturalWidth &&\n        (el.currentSrc || el.getAttribute(\'src\') || el.getAttribute(\'srcset\'))) broken.push(rect(el));\n    if (el.matches(textBlock + \',a[href],[role="button"]\') && el.innerText?.trim() &&\n        css.textOverflow !== \'ellipsis\' && css.webkitLineClamp === \'none\') {\n      const dx = el.scrollWidth - el.clientWidth, dy = el.scrollHeight - el.clientHeight;\n      const x = el.clientWidth && dx > 1 && /hidden|clip/.test(css.overflowX);\n      const y = el.clientHeight && dy > 1 && /hidden|clip/.test(css.overflowY);\n      if (x || y) clipped.push({...rect(el), excessX:x ? dx : 0, excessY:y ? dy : 0});\n    }\n    if (el.matches(headings)) {\n      const prev = el.previousElementSibling, next = el.nextElementSibling;\n      const title = el.innerText?.trim().toLowerCase();\n      for (const neighbor of [prev, next]) {\n        if (!neighbor?.matches(\'p,span,small,div,strong\') || !neighbor.getClientRects().length ||\n            neighbor.querySelector(\'a,button,input,img,svg\') || getComputedStyle(neighbor).visibility !== \'visible\') continue;\n        const text = neighbor.innerText?.trim();\n        if (text && normalizeTitle(title) === normalizeTitle(text)) {\n          duplicateCopy.push({heading:rect(el), copy:rect(neighbor)});\n        } else if (neighbor === prev && text && text.length <= 40 &&\n            neighbor.matches(\'small,span,strong,[data-eyebrow],.eyebrow,.kicker\') &&\n            parseFloat(getComputedStyle(neighbor).fontSize) < parseFloat(css.fontSize)) {\n          const labelBox = neighbor.getBoundingClientRect(), titleBox = el.getBoundingClientRect();\n          if (labelBox.bottom <= titleBox.top + 1 && titleBox.top - labelBox.bottom <= 24)\n            repeatedLabels.push(rect(neighbor));\n        }\n      }\n      if (prev?.matches(\'p,ul,ol,figure,table\') && next?.matches(\'p,ul,ol,figure,table\') &&\n          prev.getClientRects().length && next.getClientRects().length) {\n        const a = prev.getBoundingClientRect(), b = el.getBoundingClientRect(), c = next.getBoundingClientRect();\n        const above = Math.round(b.top - a.bottom), below = Math.round(c.top - b.bottom);\n        if (above >= 0 && below > above + 2 && Math.max(a.left,b.left,c.left) < Math.min(a.right,b.right,c.right))\n          headingGaps.push({...rect(el), above, below});\n      }\n    }\n    if (el.matches(panel) && el.clientWidth >= 80 && el.clientHeight >= 40 &&\n        parseFloat(css.borderTopLeftRadius) > 0 &&\n        ((parseFloat(css.borderTopWidth) > 0 && painted(css.borderTopColor)) || css.boxShadow !== \'none\')) {\n      panels.add(el);\n      const parent = el.parentElement;\n      const outer = panels.has(parent) ? parent : panels.has(parent?.parentElement) ? parent.parentElement : null;\n      if (outer) nested.push({outer:rect(outer), inner:rect(el)});\n    }\n    if (el.matches(\'button,a[href],[role="button"],input[type="submit"]\') &&\n        !el.matches(\':disabled,[aria-disabled="true"],[aria-pressed],[aria-expanded]\') &&\n        !el.closest(\'nav,[role="toolbar"],[role="navigation"]\') && el.parentElement &&\n        css.backgroundImage === \'none\' && painted(css.backgroundColor) && label(el)) {\n      const parent = el.parentElement;\n      if (!actionGroups.has(parent)) actionGroups.set(parent, new Map());\n      const group = actionGroups.get(parent), key = [css.backgroundColor,css.color,css.fontWeight].join(\'|\');\n      if (!group.has(key)) group.set(key, []);\n      group.get(key).push(rect(el));\n    }\n  }\n  for (const el of elements) {\n    const css = getComputedStyle(el);\n    if (readerOnly(el,css)) continue;\n    if (el.matches(heading) && /(?<!\\.)\\.$/u.test(el.innerText?.trim() || \'\')) headingStops.push(rect(el));\n    if (el.matches(textBlock) && /[А-Яа-яЁё]/u.test(el.textContent) && !el.isContentEditable) checkRussianLines(el);\n    reviewLayout(el, css);\n    const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(\'\').trim();\n    reviewCopy(el, own);\n    reviewGrid(el, css);\n    if (own && (glyph.test(own) || signIcon(el, own) || iconFont.test(css.fontFamily) || (/^[x×<>]$/i.test(own) && el.closest(controlSelector)))) {\n      textIcons.push({...rect(el), reason:\'текст или иконочный шрифт\'});\n    }\n    for (const pseudo of [\'::before\',\'::after\',\'::marker\']) {\n      const p = getComputedStyle(el, pseudo);\n      if (glyph.test(p.content) || (p.content && ![\'normal\',\'none\',\'""\'].includes(p.content) &&\n          (signIcon(el, p.content) || iconFont.test(p.fontFamily)))) {\n        textIcons.push({...rect(el), reason:pseudo});\n      }\n    }\n    const declared = el.matches(\'[data-icon],.icon,[class*="icon-" i]\');\n    if (el.localName === \'svg\' || (el.localName === \'img\' && (declared || el.closest(controlSelector)))) {\n      const r = rect(el);\n      const wordmark = r.width>40 && r.width>=2*r.height &&\n        el.closest(\'[data-logo],.logo,[class$="-logo" i],[class*="-logo " i]\');\n      const possible = declared || (!wordmark && !!el.closest(controlSelector)) || (r.width <= 40 && r.height <= 40);\n      if (possible) {\n        const isSvg = el.localName === \'svg\' || /\\.svg(?:[?#]|$)|^data:image\\/svg\\+xml/i.test(el.currentSrc || el.src);\n        if (!isSvg || !allowed.includes(r.width) || r.width !== r.height || el.querySelector(\'image,text,foreignObject\')) svgIssues.push(r);\n      }\n    } else if (declared && !el.querySelector(\'svg,img\') && !el.closest(\'svg\')) reviewIcons.push(rect(el));\n    if (el.matches(controlSelector) || declared || el.matches(\'label,[data-control]\')) {\n      const hasBorder = [\'Top\',\'Right\',\'Bottom\',\'Left\'].some(side => parseFloat(css[\'border\'+side+\'Width\']) > 0 && ![\'none\',\'hidden\'].includes(css[\'border\'+side+\'Style\']));\n      const outline = css.outlineStyle !== \'none\' && parseFloat(css.outlineWidth) > 0;\n      const shadows = css.boxShadow.split(/,(?![^()]*\\))/);\n      const ringShadow = shadows.some(shadow => {\n        const px = shadow.match(/-?[\\d.]+px/g)?.map(parseFloat) || [];\n        return px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;\n      });\n      if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) extraRings.push({...rect(el),hover:el.matches(\':hover\'),active:el.matches(\':active\'),focusVisible:el.matches(\':focus-visible\')});\n    }\n    if (el.matches(\'[class*="eyebrow" i],[class*="subtitle" i],[class*="kicker" i],[class*="badge" i],[class~="lead" i]\') && own) copyReview.push(rect(el));\n  }\n  for (const [parent, groups] of actionGroups) {\n    for (const buttons of groups.values()) {\n      if (buttons.length > 1) actions.push({group:rect(parent), buttons});\n    }\n  }\n  return {\n    viewport: [page.clientWidth, page.clientHeight], documentWidth: page.scrollWidth,\n    brokenImages: broken, possibleClippedText: clipped, possibleDetachedHeadings: headingGaps,\n    possibleNestedPanels: nested, possibleCompetingActions: actions,\n    possibleRepeatedEyebrows: repeatedLabels.length >= 3 ? repeatedLabels : [],\n    possibleDuplicateCopy: duplicateCopy,\n    possibleMarkupLeak: markup, possiblePlaceholderCopy: filler,\n    possibleGenericHeadings: generic.length >= 2 ? generic : [],\n    possibleRepeatedGrids: Array.from(grids.values()).filter(group=>group.length>1).flat(),\n    horizontalOverflow: page.scrollWidth > page.clientWidth + 1,\n    possibleUnnamedControls: controls.filter(el => !label(el)).map(rect),\n    possibleTextIcons: textIcons, possibleSvgIssues: svgIssues, possibleNonSvgIcons: reviewIcons,\n    possibleDoubleRings: extraRings, copyToMatchAgainstBrief: copyReview,\n    possibleHeadingStops: headingStops, possibleHangingWords: hangingWords,\n    verticalScrollRegions: elements.filter(el => /auto|scroll/.test(getComputedStyle(el).overflowY)\n      && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1).map(rect),\n    missingImageAlternatives: elements.filter(el => el.matches(\'img:not([alt])\')).map(rect),\n    reducedMotion: matchMedia(\'(prefers-reduced-motion: reduce)\').matches,\n    note: \'Кандидаты в текущем состоянии. Сверьте роль знака, CSS-маски, вложенные рамки, фокус после реального ввода и ТЗ. Большие SVG-графики и логотипы требуют отдельной классификации.\'\n  };\n})()\n'
+PROBE = '(() => {\n  const page = document.documentElement;\n  const elements = [];\n  function collect(root) {\n    for (const el of root.querySelectorAll(\'*\')) {\n      if (el.shadowRoot) collect(el.shadowRoot);\n      if (el.getClientRects().length && getComputedStyle(el).visibility === \'visible\') elements.push(el);\n    }\n  }\n  collect(document.body);\n  const controlSelector = \'button,a[href],input:not([type="hidden"]),select,textarea,summary,[role="button"],[role="tab"],[role="radio"]\';\n  const controls = elements.filter(el => el.matches(controlSelector));\n  // Only flag signs at a control\'s edge. Leave signed amounts and expressions alone.\n  function signIcon(el, text) {\n    const control = el.closest(controlSelector);\n    if (!control) return false;\n    const value = text.trim().replace(/^([\'"])(.*)\\1$/u, \'$2\').trim();\n    if (/^[+＋−﹣－-]$/u.test(value)) {\n      return !/^[+＋−﹣－-]\\s*\\d/u.test(control.textContent.trim());\n    }\n    return /^[+＋−﹣－-]\\s+(?!\\s|\\d)\\S/u.test(value) || /\\s[+＋−﹣－-]$/u.test(value);\n  }\n  const rect = el => {\n    const r = el.getBoundingClientRect();\n    return {element: el.localName, id: el.id, x: Math.round(r.x), y: Math.round(r.y),\n            width: r.width, height: r.height};\n  };\n  function label(el) {\n    const ids = (el.getAttribute(\'aria-labelledby\') || \'\').split(/\\s+/).filter(Boolean);\n    return ids.map(id => el.getRootNode().getElementById?.(id)?.textContent || \'\').join(\' \').trim()\n      || el.getAttribute(\'aria-label\')?.trim() || el.innerText?.trim()\n      || Array.from(el.labels || [], l => l.innerText).join(\' \').trim()\n      || el.getAttribute(\'value\') || el.querySelector(\'img[alt]\')?.alt || el.title || \'\';\n  }\n  const glyph = /[\\u2190-\\u21ff\\u2300-\\u23ff\\u25a0-\\u25ff\\u2600-\\u27bf\\ue000-\\uf8ff]|\\p{Extended_Pictographic}/u;\n  const iconFont = /material (icons|symbols)|font\\s*awesome|icomoon|bootstrap-icons|iconfont/i;\n  const textIcons = [], svgIssues = [], reviewIcons = [], extraRings = [], copyReview = [];\n  const headingStops = [], hangingWords = [];\n  const heading = \'h1,h2,h3,h4,h5,h6,[role="heading"],[data-subtitle],.subtitle\';\n  const textBlock = heading + \',p,li,dt,dd,label,figcaption,button,th,td\';\n  function checkRussianLines(el) {\n    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);\n    const spans = [];\n    let text = \'\';\n    for (let node = walker.nextNode(); node; node = walker.nextNode()) {\n      const owner = node.parentElement;\n      if (owner.closest(textBlock) !== el || owner.closest(\'script,style,code,pre,textarea,[contenteditable="true"]\')\n          || !owner.getClientRects().length || getComputedStyle(owner).visibility !== \'visible\') {\n        text += \'\\u0000\';\n        continue;\n      }\n      spans.push({node, start:text.length, end:text.length + node.length});\n      text += node.data;\n    }\n    const short = /(?:^|[^\\p{L}\\p{N}_])(без|для|при|про|над|под|из|на|по|от|до|за|со|во|об|ко|но|в|к|с|у|о|и|а)([ \\t\\r\\n]+)(?=[«„"(\\p{L}\\p{N}])/giu;\n    const range = document.createRange();\n    let index = 0;\n    function glyphAt(offset) {\n      while (index < spans.length && spans[index].end <= offset) index++;\n      const span = spans[index];\n      if (!span || span.start > offset) return null;\n      range.setStart(span.node, offset - span.start);\n      range.setEnd(span.node, offset - span.start + 1);\n      return range.getBoundingClientRect();\n    }\n    for (const match of text.matchAll(short)) {\n      const next = match.index + match[0].length;\n      const last = glyphAt(next - match[2].length - 1);\n      const first = glyphAt(next);\n      if (last?.width && first?.width && first.top >= last.bottom - 1)\n        hangingWords.push({...rect(el), word:match[1], context:text.slice(next, next + 24)});\n    }\n  }\n  const allowed = [16,24,32];\n  const clipped = [], broken = [], nested = [], headingGaps = [], actions = [];\n  const repeatedLabels = [], duplicateCopy = [];\n  const panels = new Set(), actionGroups = new Map();\n  const painted = color => color !== \'transparent\' && !/^rgba\\(.*,[\\s]*0\\)$/.test(color);\n  const headings = \'h1,h2,h3,h4,h5,h6,[role="heading"]\';\n  const panel = \'article,section,aside,li,div,fieldset,[data-card]\';\n  const readerOnly = (el,css) => [\'absolute\',\'fixed\'].includes(css.position) &&\n    el.offsetWidth<=1 && el.offsetHeight<=1 &&\n    (css.clip===\'rect(0px, 0px, 0px, 0px)\' || css.clipPath===\'inset(50%)\');\n  const markup = [], filler = [], generic = [], grids = new Map();\n  const excluded = \'pre,code,kbd,samp,textarea,select,script,style,[role="textbox"],[data-code-example]\';\n  const visible = el => {\n    if (el.checkVisibility && !el.checkVisibility({opacityProperty:true,visibilityProperty:true})) return false;\n    const r = el.getBoundingClientRect();\n    return r.width > 0 && r.height > 0;\n  };\n  // Keep the text out of the audit record. Never treat a copy heuristic as a defect.\n  function reviewCopy(el, own) {\n    if (!own || el.isContentEditable || el.closest(excluded) || !visible(el)) return;\n    const raw = /<\\/?(?:article|div|span|button|section|footer|header|script|input|img|strong|p|a|h[1-6])(?:\\s[^<>]*)?\\/?>/iu;\n    const attr = /(?:^|[\\s"\';])(?:aria-[\\w-]+|data-[\\w-]+|class(?:Name)?|on(?:click|input|change)|href|style)\\s*=\\s*(?:["\'][^"\']*["\']\\s*>|[^\\s<>]+>)/iu;\n    const js = /(?:\\bthis\\.(?:on\\w+|innerHTML|textContent)\\s*[+]?=|\\bdocument\\.(?:getElementById|querySelector)\\s*\\(|\\bclassList\\.(?:toggle|add|remove)\\s*\\()/u;\n    for (const [pattern,reason] of [[raw,\'tag\'],[attr,\'attribute\'],[js,\'script\']]) {\n      if (!pattern.test(own)) continue;\n      const location=rect(el);\n      for (const node of el.childNodes) {\n        if (node.nodeType!==3) continue;\n        const match=node.data.match(pattern);\n        if (!match) continue;\n        const range=document.createRange();\n        range.setStart(node,match.index);\n        range.setEnd(node,match.index+match[0].length);\n        const r=range.getBoundingClientRect();\n        if (r.width && r.height) markup.push({...location,x:Math.round(r.x),y:Math.round(r.y),\n          width:Math.ceil(r.width),height:Math.ceil(r.height),reason});\n        break;\n      }\n      break;\n    }\n    if (/lorem\\s+ipsum|рыба\\s+текста|(?:здесь будет|вставьте сюда) (?:ваш |ваша )?(?:текст|заголовок|описание|картинка)|\\{\\{\\s*[\\w.]+\\s*\\}\\}|\\$\\{[\\w.]+\\}/iu.test(own))\n      filler.push(rect(el));\n    if (el.matches(headings + \',strong,dt,[data-subtitle],.subtitle\') &&\n        /^(?:индивидуальный подход|высокое качество|команда профессионалов|инновационные решения|выгодные цены|почему выбирают нас|над[её]жный партн[её]р|новый уровень возможностей)[.!?]?$/iu.test(own))\n      generic.push(rect(el));\n  }\n  function reviewGrid(el, css) {\n    if (![\'grid\',\'flex\',\'inline-grid\'].includes(css.display) || el.children.length < 3 ||\n        el.closest(\'nav,table,form,[role="grid"],[role="listbox"],[role="navigation"],[data-comparison]\') ||\n        !visible(el)) return;\n    const cells = Array.from(el.children).filter(c=>c.matches(panel) && visible(c));\n    if (cells.length < 3 || !cells.every(c=>c.querySelector(headings) && c.querySelector(\'p\'))) return;\n    const boxes = cells.map(c=>c.getBoundingClientRect());\n    if (boxes.some(r=>r.width < 96 || r.height < 56 || Math.abs(r.width-boxes[0].width)>2)) return;\n    const shape = c => Array.from(c.children).map(child=>child.matches(headings) ? \'heading\' : child.localName).join(\'/\');\n    const pattern = shape(cells[0]);\n    if (!pattern || !cells.every(c=>shape(c)===pattern)) return;\n    const columns = boxes.filter(r=>Math.abs(r.top-boxes[0].top)<2).length;\n    const key = [columns,pattern].join(\':\');\n    if (!grids.has(key)) grids.set(key,[]);\n    grids.get(key).push({group:rect(el),columns,count:cells.length});\n  }\n  const normalizeTitle = s => s?.trim().toLowerCase().replace(/\\s+/gu,\' \').replace(/[.:]$/u,\'\');\n  function reviewLayout(el, css) {\n    if (el.matches(\'img\') && el.complete && !el.naturalWidth &&\n        (el.currentSrc || el.getAttribute(\'src\') || el.getAttribute(\'srcset\'))) broken.push(rect(el));\n    if (el.matches(textBlock + \',a[href],[role="button"]\') && el.innerText?.trim() &&\n        css.textOverflow !== \'ellipsis\' && css.webkitLineClamp === \'none\') {\n      const dx = el.scrollWidth - el.clientWidth, dy = el.scrollHeight - el.clientHeight;\n      const x = el.clientWidth && dx > 1 && /hidden|clip/.test(css.overflowX);\n      const y = el.clientHeight && dy > 1 && /hidden|clip/.test(css.overflowY);\n      if (x || y) clipped.push({...rect(el), excessX:x ? dx : 0, excessY:y ? dy : 0});\n    }\n    if (el.matches(headings)) {\n      const prev = el.previousElementSibling, next = el.nextElementSibling;\n      const title = el.innerText?.trim().toLowerCase();\n      for (const neighbor of [prev, next]) {\n        if (!neighbor?.matches(\'p,span,small,div,strong\') || !neighbor.getClientRects().length ||\n            neighbor.querySelector(\'a,button,input,img,svg\') || getComputedStyle(neighbor).visibility !== \'visible\') continue;\n        const text = neighbor.innerText?.trim();\n        if (text && normalizeTitle(title) === normalizeTitle(text)) {\n          duplicateCopy.push({heading:rect(el), copy:rect(neighbor)});\n        } else if (neighbor === prev && text && text.length <= 40 &&\n            neighbor.matches(\'small,span,strong,[data-eyebrow],.eyebrow,.kicker\') &&\n            parseFloat(getComputedStyle(neighbor).fontSize) < parseFloat(css.fontSize)) {\n          const labelBox = neighbor.getBoundingClientRect(), titleBox = el.getBoundingClientRect();\n          if (labelBox.bottom <= titleBox.top + 1 && titleBox.top - labelBox.bottom <= 24)\n            repeatedLabels.push(rect(neighbor));\n        }\n      }\n      if (prev?.matches(\'p,ul,ol,figure,table\') && next?.matches(\'p,ul,ol,figure,table\') &&\n          prev.getClientRects().length && next.getClientRects().length) {\n        const a = prev.getBoundingClientRect(), b = el.getBoundingClientRect(), c = next.getBoundingClientRect();\n        const above = Math.round(b.top - a.bottom), below = Math.round(c.top - b.bottom);\n        if (above >= 0 && below > above + 2 && Math.max(a.left,b.left,c.left) < Math.min(a.right,b.right,c.right))\n          headingGaps.push({...rect(el), above, below});\n      }\n    }\n    if (el.matches(panel) && el.clientWidth >= 80 && el.clientHeight >= 40 &&\n        parseFloat(css.borderTopLeftRadius) > 0 &&\n        ((parseFloat(css.borderTopWidth) > 0 && painted(css.borderTopColor)) || css.boxShadow !== \'none\')) {\n      panels.add(el);\n      const parent = el.parentElement;\n      const outer = panels.has(parent) ? parent : panels.has(parent?.parentElement) ? parent.parentElement : null;\n      if (outer) nested.push({outer:rect(outer), inner:rect(el)});\n    }\n    if (el.matches(\'button,a[href],[role="button"],input[type="submit"]\') &&\n        !el.matches(\':disabled,[aria-disabled="true"],[aria-pressed],[aria-expanded]\') &&\n        !el.closest(\'nav,[role="toolbar"],[role="navigation"]\') && el.parentElement &&\n        css.backgroundImage === \'none\' && painted(css.backgroundColor) && label(el)) {\n      const parent = el.parentElement;\n      if (!actionGroups.has(parent)) actionGroups.set(parent, new Map());\n      const group = actionGroups.get(parent), key = [css.backgroundColor,css.color,css.fontWeight].join(\'|\');\n      if (!group.has(key)) group.set(key, []);\n      group.get(key).push(rect(el));\n    }\n  }\n  for (const el of elements) {\n    const css = getComputedStyle(el);\n    if (readerOnly(el,css)) continue;\n    if (el.matches(heading) && /(?<!\\.)\\.$/u.test(el.innerText?.trim() || \'\')) headingStops.push(rect(el));\n    if (el.matches(textBlock) && /[А-Яа-яЁё]/u.test(el.textContent) && !el.isContentEditable) checkRussianLines(el);\n    reviewLayout(el, css);\n    const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(\'\').trim();\n    reviewCopy(el, own);\n    reviewGrid(el, css);\n    if (own && (glyph.test(own) || signIcon(el, own) || iconFont.test(css.fontFamily) || (/^[x×<>]$/i.test(own) && el.closest(controlSelector)))) {\n      textIcons.push({...rect(el), reason:\'текст или иконочный шрифт\'});\n    }\n    for (const pseudo of [\'::before\',\'::after\',\'::marker\']) {\n      const p = getComputedStyle(el, pseudo);\n      if (glyph.test(p.content) || (p.content && ![\'normal\',\'none\',\'""\'].includes(p.content) &&\n          (signIcon(el, p.content) || iconFont.test(p.fontFamily)))) {\n        textIcons.push({...rect(el), reason:pseudo});\n      }\n    }\n    const declared = el.matches(\'[data-icon],.icon,[class*="icon-" i]\');\n    if (el.localName === \'svg\' || (el.localName === \'img\' && (declared || el.closest(controlSelector)))) {\n      const r = rect(el);\n      const wordmark = r.width>40 && r.width>=2*r.height &&\n        el.closest(\'[data-logo],.logo,[class$="-logo" i],[class*="-logo " i]\');\n      const possible = declared || (!wordmark && !!el.closest(controlSelector)) || (r.width <= 40 && r.height <= 40);\n      if (possible) {\n        const isSvg = el.localName === \'svg\' || /\\.svg(?:[?#]|$)|^data:image\\/svg\\+xml/i.test(el.currentSrc || el.src);\n        if (!isSvg || !allowed.includes(r.width) || r.width !== r.height || el.querySelector(\'image,text,foreignObject\')) svgIssues.push(r);\n      }\n    } else if (declared && !el.querySelector(\'svg,img\') && !el.closest(\'svg\')) reviewIcons.push(rect(el));\n    if (el.matches(controlSelector) || declared || el.matches(\'label,[data-control]\')) {\n      const clear = v => v===\'transparent\'||/rgba\\([^)]*,\\s*0\\)|\\/\\s*0%?\\)/.test(v);\n      const hasBorder = [\'Top\',\'Right\',\'Bottom\',\'Left\'].every(side => !clear(css[\'border\'+side+\'Color\']) && parseFloat(css[\'border\'+side+\'Width\']) > 0 && ![\'none\',\'hidden\'].includes(css[\'border\'+side+\'Style\']));\n      const outline = !clear(css.outlineColor) && css.outlineStyle !== \'none\' && parseFloat(css.outlineWidth) > 0;\n      const shadows = css.boxShadow.split(/,(?![^()]*\\))/);\n      const ringShadow = shadows.some(shadow => {\n        const px = shadow.match(/-?[\\d.]+px/g)?.map(parseFloat) || [];\n        return !clear(shadow) && px.length >= 4 && px[0] === 0 && px[1] === 0 && px[2] === 0 && px[3] !== 0;\n      });\n      if ((hasBorder && (outline || ringShadow)) || (outline && ringShadow)) extraRings.push({...rect(el),hover:el.matches(\':hover\'),active:el.matches(\':active\'),focusVisible:el.matches(\':focus-visible\')});\n    }\n    if (el.matches(\'[class*="eyebrow" i],[class*="subtitle" i],[class*="kicker" i],[class*="badge" i],[class~="lead" i]\') && own) copyReview.push(rect(el));\n  }\n  for (const [parent, groups] of actionGroups) {\n    for (const buttons of groups.values()) {\n      if (buttons.length > 1) actions.push({group:rect(parent), buttons});\n    }\n  }\n  return {\n    viewport: [page.clientWidth, page.clientHeight], documentWidth: page.scrollWidth,\n    brokenImages: broken, possibleClippedText: clipped, possibleDetachedHeadings: headingGaps,\n    possibleNestedPanels: nested, possibleCompetingActions: actions,\n    possibleRepeatedEyebrows: repeatedLabels.length >= 3 ? repeatedLabels : [],\n    possibleDuplicateCopy: duplicateCopy,\n    possibleMarkupLeak: markup, possiblePlaceholderCopy: filler,\n    possibleGenericHeadings: generic.length >= 2 ? generic : [],\n    possibleRepeatedGrids: Array.from(grids.values()).filter(group=>group.length>1).flat(),\n    horizontalOverflow: page.scrollWidth > page.clientWidth + 1,\n    possibleUnnamedControls: controls.filter(el => !label(el)).map(rect),\n    possibleTextIcons: textIcons, possibleSvgIssues: svgIssues, possibleNonSvgIcons: reviewIcons,\n    possibleDoubleRings: extraRings, copyToMatchAgainstBrief: copyReview,\n    possibleHeadingStops: headingStops, possibleHangingWords: hangingWords,\n    verticalScrollRegions: elements.filter(el => /auto|scroll/.test(getComputedStyle(el).overflowY)\n      && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1).map(rect),\n    missingImageAlternatives: elements.filter(el => el.matches(\'img:not([alt])\')).map(rect),\n    reducedMotion: matchMedia(\'(prefers-reduced-motion: reduce)\').matches,\n    note: \'Кандидаты в текущем состоянии. Сверьте роль знака, CSS-маски, вложенные рамки, фокус после реального ввода и ТЗ. Большие SVG-графики и логотипы требуют отдельной классификации.\'\n  };\n})()\n'
 GROUPS = DATA["groups"]
 ATOMS = DATA["atoms"]
 PROFILES = DATA["profiles"]
@@ -7361,12 +8520,10 @@ def _validate_run(folder):
 
 def _gate_config(file):
     cfg=_read(file) if file else {}
-    _need(set(cfg)<={"layers","controls","entry","spacing","systemSelect"},"Неизвестный параметр приёмки")
+    _need(set(cfg)<={"layers","controls","entry","spacing"},"Неизвестный параметр приёмки")
     for k in ("entry","controls"):
         if k in cfg:
             _need(isinstance(cfg[k],list) and cfg[k] and all(isinstance(s,str) and s.strip() for s in cfg[k]),"Нужны селекторы "+k)
-    if "systemSelect" in cfg:
-        _fields(cfg,"systemSelect")
     if "layers" in cfg:
         spec=cfg["layers"]
         _need(isinstance(spec,dict) and set(spec)<={"anchors","cases","settleMs","tolerance"},"Проверь layers")
@@ -7386,6 +8543,10 @@ def _gate_config(file):
         for g in s["groups"]:
             _fields(g,"name axis")
             _need(g["axis"] in ("x","y"),"Нужна ось x или y")
+            for prop in ("minWidth","maxWidth","minDelta","maxOuter","minInner","maxInner"):
+                if prop in g:
+                    _need(type(g[prop]) in (int,float) and 0<=g[prop]<float("inf"),"Проверь spacing."+prop)
+            _need(g.get("minInner",0)<=g.get("maxInner",float("inf")),"Проверь пределы внутреннего отступа")
             for k in ("inner","outer"):
                 _need(isinstance(g.get(k),list) and len(g[k])==2 and all(isinstance(a,str) and a.strip() for a in g[k]),"Нужна пара "+k)
     return cfg
@@ -7439,8 +8600,7 @@ def _gate_accept(direction,report,form):
     _fields(craft,"level reference difference behavior risk")
     _need(craft["level"]=="ready","Эскиз ниже уровня показа")
     _need(craft["reference"] in [r.get("work") or r["source"] for r in direction["sources"]],"Сверь качество с работой из задания")
-    if gate["config"].get("systemSelect"):
-        _fields(craft,"exception")
+    _need("systemSelect" not in gate["config"],"Пересними макет без системных списков")
     _need(craft.get("motion") in ("instant","demonstrated"),"Оцени связь действия с идеей")
     if direction.get("interaction",{}).get("motion")=="sequence":
         _need(craft["motion"]=="demonstrated","Нужна проверка заявленного перехода")
@@ -8370,6 +9530,9 @@ def skill_files():
     files[f"{ROOT_SKILL}/references/measure.js"] = DATA["measure"]
     files[f"{ROOT_SKILL}/references/scan.cjs"] = DATA["scan"]
     files[f"{ROOT_SKILL}/references/spacing.cjs"] = DATA["spacing_js"]
+    for ext in ("css","js"):
+        files[f"{ROOT_SKILL}/references/choice.{ext}"] = DATA["choice_"+ext]
+        files[f"{ROOT_SKILL}/references/fields.{ext}"] = DATA["fields_"+ext]
     files[f"{ROOT_SKILL}/references/layers.cjs"] = DATA["layers_js"]
     files[f"{ROOT_SKILL}/references/content.cjs"] = DATA["content_js"]
     files[f"{ROOT_SKILL}/references/interaction.cjs"] = DATA["interaction_js"]

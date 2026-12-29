@@ -26,6 +26,9 @@ def resources():
     catalog["handoff_cli"] = (here / "handoff.py").read_text(encoding="utf-8")
     catalog["team_guide"] = (here / "team.md").read_text(encoding="utf-8")
     catalog["training"] = (here / "training.html").read_text(encoding="utf-8")
+    for ext in ("css","js"):
+        catalog["choice_"+ext] = (here / ("choice."+ext)).read_text(encoding="utf-8")
+        catalog["fields_"+ext] = (here / ("fields."+ext)).read_text(encoding="utf-8")
     catalog["benchmarks"] = json.loads((here / "benchmarks.json").read_text(encoding="utf-8"))
     catalog["studio"] = (here / "studio.md").read_text(encoding="utf-8")
     # Keep the numbered policy as the single source for prompts and review forms.
@@ -500,6 +503,9 @@ def skill_files():
     files[f"{ROOT_SKILL}/references/measure.js"] = DATA["measure"]
     files[f"{ROOT_SKILL}/references/scan.cjs"] = DATA["scan"]
     files[f"{ROOT_SKILL}/references/spacing.cjs"] = DATA["spacing_js"]
+    for ext in ("css","js"):
+        files[f"{ROOT_SKILL}/references/choice.{ext}"] = DATA["choice_"+ext]
+        files[f"{ROOT_SKILL}/references/fields.{ext}"] = DATA["fields_"+ext]
     files[f"{ROOT_SKILL}/references/layers.cjs"] = DATA["layers_js"]
     files[f"{ROOT_SKILL}/references/content.cjs"] = DATA["content_js"]
     files[f"{ROOT_SKILL}/references/interaction.cjs"] = DATA["interaction_js"]

@@ -6,7 +6,7 @@ const path = require('node:path');
 const {spawnSync} = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const work = fs.mkdtempSync(path.join(os.tmpdir(), 'desrid-scan-'));
-const doc = body => '<!doctype html><meta charset="utf-8"><style>p,h2{margin:0}button{background:#222;color:white}</style>' + body;
+const doc = body => '<!doctype html><meta charset="utf-8"><style>p,h2{margin:0}button,input,textarea{appearance:none;border:0;padding:8px;resize:none}button{background:#222;color:white}</style>' + body;
 function fixture(name, body) {
   const file = path.join(work, name + '.html');
   fs.writeFileSync(file, doc(body));
@@ -47,13 +47,36 @@ try {
     <p id="a">10&nbsp;дней</p><p id="b">Пример 30 ₽</p><p id="c">20%</p>
     <p id="d">15 мм</p><p style="opacity:0">100 ₽</p><p id="other">50 <strong>кг</strong></p>
     <p id="below" style="margin-top:1000px">Заявка</p>`);
+  const pickers=fixture('choices',`
+    <select hidden style="appearance:base-select"><option>Этап</option></select>
+    <input list="names"><datalist id="names"><option value="A"></datalist>
+    <button id="duplicate" style="border:1px solid;outline:2px solid blue">B</button>
+    <button id="single" style="border:1px solid transparent;outline:2px solid blue">C</button>
+    <button role="combobox" aria-expanded="true" style="padding:0"><span>Этап</span><svg width="16" height="16"><path d="M2 5L8 10L14 5"/></svg></button>
+    <button role="combobox" aria-expanded="false" id="noicon">Список</button>`);
+  const issues=run(false,1,pickers,'--widths','820').reports[0].defects;
+  assert.equal(issues['system-select'].length,2);
+  assert.deepEqual(issues['double-ring'],['#duplicate']);
+  assert.deepEqual(issues['missing-chevron'],['#noicon']);
+  assert(issues['chevron-spacing'][0].inset<12&&issues['missing-listbox'].length===1);
+  const defaults=fixture('native-widgets',`
+    <input type="number"><input hidden type="date"><input type="color"><input type="time">
+    <input type="range"><button style="appearance:auto" title="Открыть">Тест</button>
+    <details><summary>Читать</summary></details><form><input required></form>
+    <progress></progress><audio controls></audio><input type="file">
+    <textarea style="resize:both"></textarea>`);
+  const native=run(false,1,defaults,'--widths','820').reports[0].defects;
+  assert.deepEqual(native['system-input'].map(e=>e.type),['number','date','color','time']);
+  for(const key of ['appearance','slider','tooltip','marker','validation','widget','file','resizer'])
+    assert(native['system-'+key]?.length,key);
   const entries=[
     {id:'a',selector:'#a',text:'10 дней'}, {id:'b',selector:'#b',text:'Пример 30 ₽',kind:'example',marker:'Пример'},
     {id:'c',selector:'#c',text:'20%',kind:'assumption'}, {id:'d',selector:'#d',text:'private-token',source:'private-token'},
     {id:'absent',selector:'#absent',text:'нет'}, {id:'ambiguous',selector:'h2',text:'нет'}
   ];
   fs.writeFileSync(brief,JSON.stringify({facts:entries,firstScreen:['#below','h2','#absent']}));
-  const audit=run(false,0,planted,'--brief',brief,'--widths','820').reports[0];
+  const audit=run(false,1,planted,'--brief',brief,'--widths','820').reports[0];
+  assert.deepEqual(audit.defects.iconEdge.map(x=>x.icon),['#tiny']);
   assert.deepEqual(audit.brief.facts.map(f=>f.status),['source-missing','matched','label-missing','mismatch','missing','ambiguous']);
   assert.deepEqual(audit.brief.firstScreen.map(f=>f.issue),['outside-viewport','ambiguous','missing']);
   assert.equal(audit.review.content.filter(x=>x.issue==='unlisted-value').length,1);
@@ -125,6 +148,12 @@ try {
   const measured=run(true,0,good,'--widths','390','--spacing',map,'--before',weak,'--screens',annotated).reports[0];
   assert.equal(measured.spacing.groups[0].deltaPx,16);
   assert.equal(measured.baselineSpacing.groups[0].issue,'weak-grouping');
+  fs.writeFileSync(map,JSON.stringify({background:'#ffffff',groups:[
+    {...group,minInner:12},{...group,name:'wide',maxInner:8},{...group,name:'exact',minInner:10,maxInner:10}
+  ]}));
+  const gaps=run(true,1,good,'--widths','390','--spacing',map).reports[0];
+  assert.equal(gaps.defects.spacingBounds.length,2);
+  assert.deepEqual(gaps.spacing.groups.map(g=>g.issue),['tight-inner','loose-inner',undefined]);
   assert(fs.readFileSync(path.join(annotated,'current-390.spacing.svg'),'utf8').includes('1 · 26'));
   const row=fixture('row',layout(26).replace('column','row').replaceAll('margin-top','margin-left'));
   fs.writeFileSync(map,JSON.stringify({background:'#ffffff',groups:[
