@@ -5,6 +5,7 @@ import json
 import re
 import subprocess
 import tempfile
+import secrets
 from pathlib import Path
 
 
@@ -187,8 +188,177 @@ def _learn(args, data):
             "topicMentions":tags}
 
 
+def _six(d):
+    return d.get("schema")=="desrid-direction/6"
+
+
+_INTERACTIVE = {"dashboard","product","mobile","editor","widget","commerce","localization"}
+
+
+def _flow_steps(steps):
+    _need(isinstance(steps,list),"steps должен быть списком")
+    for step in steps:
+        _fields(step,"selector expect")
+        action=step.get("action","click")
+        _need(action in ("click","fill","press"),"Разрешены click, fill, press")
+        _need(set(step)<={"action","selector","expect","checks","input","key","phase","group","motion"},"Лишнее поле шага")
+        _need(("input" in step)==(action=="fill") and ("key" in step)==(action=="press"),"Для fill нужен input, для press нужен key")
+        if action=="fill":
+            _need(isinstance(step["input"],str),"input должен быть строкой")
+        if action=="press":
+            _fields(step,"key")
+        checks=step.get("checks")
+        _need(isinstance(checks,list) and checks,"Каждому шагу нужны адресные проверки")
+        for check in checks:
+            _fields(check,"selector")
+            keys=set(check)-{"selector","role"}
+            _need(keys and keys<={"value","exact","text","hidden","focused","pressed","disabled"},"Укажи результат проверки")
+            for key in keys:
+                _need(isinstance(check[key],str if key in ("text","exact","value") else bool),"Проверь тип "+key)
+            _need(not check.get("hidden") or keys=={"hidden"},"Скрытый узел проверяется отдельно")
+            if "text" in check:
+                _fields(check,"text")
+            if "role" in check:
+                _need(check["role"] in ("object","result","stored","draft","error"),"Неизвестная роль проверки")
+                _need(len(keys & {"exact","value"})==1 and any(isinstance(check.get(k),str) and check[k].strip() for k in ("exact","value")),
+                      "Для смысловой роли нужен точный текст exact или value")
+        if "motion" in step:
+            m=step["motion"]
+            _fields(m,"target")
+            _need(type(m.get("ms")) is int and 80<=m["ms"]<=10000,"motion.ms от 80 до 10000")
+            if "track" in m:
+                _fields(m,"track")
+        if "group" in step:
+            group=step["group"]
+            _fields(group,"input apply effect")
+            _need(set(group)=={"input","apply","effect"} and len(set(group.values()))==3,"Раздели поле, действие и эффект")
+
+
+def _flow(d,steps):
+    _flow_steps(steps)
+    spec=d.get("flow")
+    _fields(spec,"mode operation")
+    mode=spec["mode"]
+    _need(mode in ("edit","instant","browse","static"),"Выбери тип сценария")
+    if mode=="static":
+        _need(not steps and d["profile"] not in _INTERACTIVE,"Для рабочего интерфейса нужен сценарий")
+        return []
+    _need(steps,"Запиши последовательность действий")
+    phases=[]
+    milestones=[]
+    for step in steps:
+        phase=step.get("phase","step")
+        _need(phase in ("step","invalid","draft","commit","next","undo","open"),"Неизвестная фаза")
+        if phase=="step":
+            continue
+        phases.append(phase)
+        roles={c["role"]:c["selector"] for c in step["checks"] if "role" in c}
+        _need(len(roles)==sum("role" in c for c in step["checks"]),"Повтор смысловой роли")
+        required={"invalid":{"error","stored"},"draft":{"draft","stored"},"commit":{"object","result"},
+                  "next":{"object","result"},"undo":{"object","result"},"open":{"object"}}[phase]
+        _need(required<=set(roles) and len({roles[r] for r in required})==len(required),
+              phase+" — покажи раздельно "+", ".join(sorted(required)))
+        values={c["role"]:c.get("value",c.get("exact")) for c in step["checks"] if c.get("role") in required}
+        if phase=="draft" and milestones and milestones[-1][0]=="invalid":
+            _need(values["stored"]==milestones[-1][1]["stored"],"До подтверждения исходная запись должна сохраниться")
+        if phase=="next" and milestones:
+            _need(values!=milestones[-1][1],"Проверь другой объект или изменившийся результат")
+        milestones.append((phase,values))
+        if phase=="next":
+            _need(any(c.get("focused") is True for c in step["checks"]),"Проверь фокус на следующей операции")
+        if phase=="draft":
+            _need("group" in step,"Свяжи ввод, действие и эффект через group")
+    required={"edit":["draft","commit","next"],"instant":["commit","next"],"browse":["open","next"]}[mode]
+    for flag in ("invalid","undo"):
+        _need(type(spec.get(flag)) is bool,"Отметь применимость flow."+flag)
+    if spec["invalid"]:
+        required.insert(0,"invalid")
+    if spec["undo"]:
+        required.append("undo")
+    stream=iter(phases)
+    _need(all(k in stream for k in required),"Сценарий должен содержать по порядку "+" → ".join(required))
+    if mode=="browse":
+        _need(not any(s.get("action")=="fill" for s in steps),"Для формы выбери edit или instant")
+    return milestones
+
+
+def _evidence6(d):
+    flow=_flow(d,d["steps"])
+    if not _fresh(d):
+        return
+    for ref in d["sources"]:
+        _fields(ref,"evidence")
+        _need(ref["evidence"] in ("observed","recording","description"),"Укажи вид доказательства источника")
+        if ref["role"]=="task":
+            _fields(ref,"operation response")
+            _need(_identity(ref["operation"])==_identity(d["flow"]["operation"]),
+                  "Основной аналог должен показывать ту же операцию")
+        if ref["evidence"]!="description":
+            _fields(ref,"proof")
+    for route in d["routes"]:
+        _fields(route,"method")
+        if "steps" in route:
+            _need(_flow(d,route["steps"])==flow,"У вариантов должны совпадать контрольные этапы")
+    _need(len({_identity(r["method"]) for r in d["routes"]})==3,"Сравни три способа решить задачу")
+
+
+def _provisional(d):
+    return _six(d) and _fresh(d) and not any(
+        r["role"]=="task" and r["evidence"] in ("observed","recording") for r in d["sources"])
+
+
+def _disposition(d,report,form,prior=()):
+    _fields(form,"hierarchyProof")
+    risks=form.get("risks")
+    _need(isinstance(risks,list) and risks,"Разбери хотя бы один риск проверяемого решения")
+    for item in prior:
+        _need(any(isinstance(r,dict) and r.get("kind")==item["kind"] and r.get("observation")==item["observation"]
+                  for r in risks),"Закрой замечание прежней версии — "+item["observation"])
+    for risk in risks:
+        _fields(risk,"kind outcome observation resolution")
+        kind=risk["kind"]
+        _need(kind in ("write","state","interaction","visual"),"Укажи тип риска")
+        _need(risk["outcome"] in ("fixed","disproved","limited"),"Открытый риск требует повторной проверки")
+        if risk["outcome"]=="limited":
+            _need(kind=="visual","Ограничение допустимо только для визуального предпочтения")
+        step=risk.get("step")
+        _need(type(step) is int and 0<=step<=len(d["steps"]),"Укажи номер шага для доказательства")
+        views=[s for s in report["states"] if s["step"]==step]
+        _need({s["size"] for s in views}==set(d["sizes"]),"Нужен проверенный кадр каждого размера")
+        if kind!="visual":
+            _need(step and all(s["checks"] and all(c["pass"] for c in s["checks"]) for s in views),
+                  "Для риска поведения нужен успешный шаг")
+            if kind in ("write","state"):
+                allowed=("commit","next","undo") if kind=="write" else ("draft","invalid","commit","next","undo")
+                _need(all(s["phase"] in allowed for s in views),"Покажи соответствующий этап сценария")
+
+
+def _replay(args,data):
+    spec=_read(args.scenario)
+    _flow_steps(spec.get("steps"))
+    _need(spec["steps"] and args.html.is_file(),"Нужен HTML и непустой сценарий")
+    if "flow" in spec:
+        _flow(dict(spec,profile=spec.get("profile","product")),spec["steps"])
+    _need(len(set(args.sizes))==len(args.sizes) and all(re.fullmatch(r"[1-9]\d{2,3}x[1-9]\d{2,3}",s) for s in args.sizes),"Проверь размеры")
+    _need(not args.out.exists(),"Выбери новый каталог для отчёта")
+    args.out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=args.out.parent) as tmp:
+        stage=Path(tmp)/"run"
+        stage.mkdir()
+        source=_hash(args.html)
+        req=dict(replay=True,page=str(args.html.resolve()),output=str(stage.resolve()),sizes=args.sizes,steps=spec["steps"])
+        proc=subprocess.run(["node","-"],input=("const request="+json.dumps(req)+";\n"+data["studio_capture"]).encode(),capture_output=True)
+        _need(proc.returncode==0,proc.stderr.decode("utf8","replace")[:1300])
+        _need(source==_hash(args.html),"Во время проверки изменился файл")
+        report=_read(stage/"report.json")
+        _save(stage/"scenario.json",dict(source=source,scenario=spec))
+        stage.rename(args.out)
+    return dict(passed=report["passed"],report=str(args.out/"report.json"),
+                errors={v["size"]:v["errors"] for v in report["views"] if v["errors"]})
+
+
 def _concept(d):
-    return d.get("schema")=="desrid-direction/5" and d.get("mode")=="fresh"
+    return d.get("schema") in ("desrid-direction/5","desrid-direction/6") and d.get("mode")=="fresh"
 
 
 def _check_concept(item,decision):
@@ -201,7 +371,7 @@ def _check_concept(item,decision):
 
 
 def _bench(d):
-    return d.get("schema") in ("desrid-direction/4","desrid-direction/5") and d.get("mode")=="fresh"
+    return d.get("schema") in ("desrid-direction/4","desrid-direction/5","desrid-direction/6") and d.get("mode")=="fresh"
 
 
 def studio_taste(doc,data,profile=None):
@@ -249,14 +419,14 @@ def _study(d):
 
 
 def _fresh(d):
-    return d.get("schema") in ("desrid-direction/3","desrid-direction/4","desrid-direction/5") and d.get("mode")=="fresh"
+    return d.get("schema") in ("desrid-direction/3","desrid-direction/4","desrid-direction/5","desrid-direction/6") and d.get("mode")=="fresh"
 
 
 def _route_map(d):
     """Compare the declared reading order independently of font and paint."""
     routes=d["routes"]
-    modern=d.get("schema") in ("desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5")
-    _need(d.get("schema") in (None,"desrid-direction/1","desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5"),"Неизвестный формат направления")
+    modern=d.get("schema") in ("desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5","desrid-direction/6")
+    _need(d.get("schema") in (None,"desrid-direction/1","desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5","desrid-direction/6"),"Неизвестный формат направления")
     if not modern:
         return {"legacy":True,"note":"Старый формат. Сравнение силуэтов не проводилось."}
     if d["mode"]=="system":
@@ -320,20 +490,24 @@ def _direction(d, data):
           and len(set(d["sizes"]))==len(d["sizes"]),"Укажи разные размеры, например 390x844 и 1280x720")
     _need(isinstance(d.get("steps"),list),"Укажи steps, для статики пустой массив")
     _need(isinstance(d.get("subject",""),str),"subject должен быть CSS-селектором")
-    if d.get("schema") in ("desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5") and d["profile"] in ("product","mobile","dashboard","commerce","editor","widget"):
+    if d.get("schema") in ("desrid-direction/2","desrid-direction/3","desrid-direction/4","desrid-direction/5","desrid-direction/6") and d["profile"] in ("product","mobile","dashboard","commerce","editor","widget"):
         _need(d["steps"] and all(isinstance(s,dict) and s.get("checks") for s in d["steps"]),
               "Для продуктового сценария добавь шаги с проверкой конкретного элемента в checks")
+    if _six(d):
+        _evidence6(d)
     for step in d["steps"]:
         _fields(step,"selector expect")
         _need(isinstance(step.get("checks",[]),list),"checks должен быть списком")
-        for check in step.get("checks",[]):
+        if not _six(d):
+            _need(step.get("action","click")=="click","Для ввода нужен формат /6")
+        for check in ([] if _six(d) else step.get("checks",[])):
             _fields(check,"selector")
             fields=set(check)-{"selector"}
             _need(fields and fields<={"text","value","focused","disabled","pressed","hidden"},"Проверь поля checks")
             for k in fields:
                 _need(isinstance(check[k],str if k in ("text","value") else bool),"Проверь тип "+k)
             _need(not check.get("hidden") or fields=={"hidden"},"Для скрытого элемента оставь только hidden")
-        if "motion" in step:
+        if not _six(d) and "motion" in step:
             m=step["motion"]
             _fields(m,"target")
             _need(type(m.get("ms")) is int and 80<=m["ms"]<=10000,"motion.ms от 80 до 10000")
@@ -355,12 +529,15 @@ def _init(args):
                routes=[dict(name="",focus="",flow="",risk="",silhouette="",order=[]) for _ in range(2 if args.mode=="fresh" else 1)],
                tradeoff="",subject="",
                selected="",reason="",sizes=["390x844","1280x720"],steps=[])
+    draft["schema"]="desrid-direction/6"
+    draft["flow"]=dict(mode="edit" if args.profile in _INTERACTIVE else "static",operation="",invalid=False,undo=False)
     if args.mode=="fresh":
-        draft["schema"]="desrid-direction/5"
         for ref,role in zip(draft["sources"],("task","contrast")):
-            ref.update(work="",view="",role=role,criterion="")
+            ref.update(work="",view="",role=role,criterion="",evidence="description",proof="")
+            if role=="task":
+                ref.update(operation="",response="")
         draft["fontTrials"]=[dict(family="",source="",proof="") for _ in range(2)]
-        draft["routes"]=[dict(idea="",substitute="",hierarchy="",family="",paletteRole="",medium="",name="",focus="",flow="",risk="",silhouette="",order=[],html=k+".html",
+        draft["routes"]=[dict(idea="",substitute="",method="",hierarchy="",family="",paletteRole="",medium="",name="",focus="",flow="",risk="",silhouette="",order=[],html=k+".html",
                               typeSample="",colorSource="",artRole="") for k in "ABC"]
         for key in ("typography","graphics","palette","selected","reason","tradeoff"):
             draft.pop(key)
@@ -464,7 +641,7 @@ def _gate_accept(direction,report,form):
             if key=="spacing":
                 _need(size+"-spacing.spacing.svg" in gate["files"],"Нужна разметка интервалов")
     craft=form.get("quality")
-    _fields(craft,"level reference difference behavior risk")
+    _fields(craft,"level reference difference behavior" if _six(direction) else "level reference difference behavior risk")
     _need(craft["level"]=="ready","Эскиз ниже уровня показа")
     _need(craft["reference"] in [r.get("work") or r["source"] for r in direction["sources"]],"Сверь качество с работой из задания")
     _need("systemSelect" not in gate["config"],"Пересними макет без системных списков")
@@ -483,13 +660,21 @@ def _render(args,d,data):
     if _fresh(d):
         d=_approved(root,d)
     prev=_latest(root)
+    prior=[]
     number=1
     if prev:
         before=_validate_run(prev)
         old=_read(prev/"direction.json")
+        _need(not _six(old) or (_six(d) and old["flow"]==d["flow"]),"Сохрани формат и сценарий 6.0")
         _need(all(old.get(k,"")==d.get(k,"") for k in ("brief","profile","sizes","steps","subject")), "Для другого сценария создай новый каталог")
         _need(_status(prev)["stage"]!="restart","После отклонения концепции начни новое исследование с тем же брифом")
         _need(_status(prev)["stage"]!="review" and args.change.strip(), "Сначала проведи ревью и опиши правку в --change")
+        if _six(old) and _read(prev/"decision.json")["verdict"]=="revise":
+            prior=_read(prev/"critic/brief.json").get("prior",[])
+            for issue in _read(prev/"decision.json")["issues"]:
+                item={k:issue[k] for k in ("kind","observation")}
+                if item not in prior:
+                    prior.append(item)
         _need(_hash(args.html)!=before["source"] or args.repeat,"Исходник не изменился. При изменении зависимостей добавь --repeat")
         number=int(prev.name[1:])+1
     _need(number<1000,"Создай новый каталог исследования")
@@ -500,7 +685,7 @@ def _render(args,d,data):
         packet.mkdir(parents=True)
         source=_hash(args.html)
         _save(stage/"direction.json",d)
-        config=dict(concept=_concept(d),page=str(args.html.resolve()),output=str(packet.resolve()),sizes=d["sizes"],steps=d["steps"],
+        config=dict(six=_six(d),concept=_concept(d),page=str(args.html.resolve()),output=str(packet.resolve()),sizes=d["sizes"],steps=d["steps"],
                     subject=d.get("subject","").strip())
         guarded=d["profile"] not in ("brand","deck","series")
         if guarded:
@@ -511,6 +696,8 @@ def _render(args,d,data):
         _need(source==_hash(args.html),"Исходник изменился во время съёмки")
         report=_read(packet/"report.json")
         brief=dict(brief=d["brief"],sizes=d["sizes"],steps=d["steps"])
+        if _six(d):
+            brief.update(flow=d["flow"],standard="6.0",prior=prior)
         if guarded:
             brief.update(acceptance=data["acceptance"],sources=d["sources"],delivery=source)
             _need(report.get("acceptance"),"Нет отчёта обязательной приёмки")
@@ -533,6 +720,11 @@ def _render(args,d,data):
         if guarded:
             form.update(acceptance=_gate_form(report["acceptance"],d["sizes"]),
                         quality=dict(level="",reference="",difference="",behavior="",risk="",motion=""))
+        if _six(d):
+            if guarded:
+                form["quality"].pop("risk")
+            form.update(hierarchyProof="",risks=[dict(item,outcome="",resolution="",step=None)
+                        for item in prior or [dict(kind="",observation="")]])
         _save(packet/"feedback.json",form)
         stage.rename(out)
     return dict(folder=str(out/"critic"),id=ticket,technical=report["errors"],
@@ -570,8 +762,15 @@ def _review(path,feedback,save=True):
     _need(isinstance(issues,list),"Укажи список issues")
     for item in issues:
         _fields(item,"image observation impact fix")
+        if _six(direction):
+            _need(item.get("kind") in ("write","state","interaction","visual"),"Укажи вид замечания в kind")
         _need(item["image"] in frames,"Замечание без соответствующего снимка")
     if feedback["verdict"]=="accept":
+        if _six(direction):
+            _need(feedback["kind"]=="independent","Для 6.0 нужен независимый рецензент")
+            _disposition(direction,report,feedback,_read(path/"critic/brief.json").get("prior",[]))
+            if "acceptance" in report:
+                _need(isinstance(feedback.get("quality"),dict) and "risk" not in feedback["quality"],"Разнеси замечания в risks")
         _need(not issues and not report["errors"],"Остались замечания или ошибки сценария")
         if "acceptance" in report:
             _gate_accept(direction, report, feedback)
@@ -592,7 +791,7 @@ def _status(path):
         return dict(id=record["id"],stage="review")
     status=_review(path,_read(decision),save=False)
     gate=_read(path/"critic/report.json").get("acceptance")
-    status["acceptance"]="5.5" if gate else "legacy-or-non-ui"
+    status["acceptance"]=("6.0" if _six(_read(path/"direction.json")) else "5.5") if gate else "legacy-or-non-ui"
     return status
 
 
@@ -668,7 +867,7 @@ def _ticket(name,files):
 
 def _board(args,d,data):
     root=args.folder
-    _need(_fresh(d),"Для доски нужен новый язык формата desrid-direction/3, /4 или /5")
+    _need(_fresh(d),"Для доски нужен новый язык формата desrid-direction/3–6")
     pages=_sketches(root,d)
     prev=_current_board(root)
     number=1
@@ -679,6 +878,9 @@ def _board(args,d,data):
         _need(status["stage"] in ("restart","revise") and args.change.strip(),
               "Нужен вердикт restart или revise и описание --change")
         before=_read(prev/"direction.json")
+        _need(not _six(before) or _six(d),"Сохрани формат 6.0")
+        if _six(before):
+            _need(before["flow"]==d["flow"],"Не меняй проверяемую операцию")
         _need(not _concept(before) or _concept(d),"Сохрани проверку идеи")
         if _concept(before) and status["stage"]=="restart":
             previous={_identity(r["idea"]) for r in before["routes"]}
@@ -688,7 +890,8 @@ def _board(args,d,data):
               "Не меняй задачу и условия проверки")
         old=_read(prev/"sketches.json")
         stale=set(old.values()) & {x["sha"] for x in pages.values()}
-        _need(len(stale)<3,"Эскизы не изменились")
+        proof_added=_provisional(before) and not _provisional(d)
+        _need(len(stale)<3 or proof_added,"Эскизы не изменились")
         if status["stage"]=="restart":
             _need(not stale,"После restart нужны три новых эскиза")
         carry=dict(previous=status["id"],keep=status["keep"],requested=status["change"],change=args.change)
@@ -700,7 +903,16 @@ def _board(args,d,data):
         packet.mkdir(parents=True)
         _save(stage/"direction.json",d)
         _save(stage/"sketches.json",{k:v["sha"] for k,v in pages.items()})
-        config=dict(board=True,concept=_concept(d),solo=_bench(d),pages=pages,output=str(packet.resolve()),sizes=d["sizes"],sample=d["sample"])
+        order=list(range(3))
+        if _six(d):
+            secrets.SystemRandom().shuffle(order)
+            _save(stage/"order.json",dict(zip("ABC",order)))
+        routes=[d["routes"][i] for i in order]
+        blind={k:dict(pages["ABC"[i]]) for k,i in zip("ABC",order)}
+        if _six(d):
+            for k,route in zip("ABC",routes):
+                blind[k]["steps"]=route.get("steps",d["steps"])
+        config=dict(board=True,concept=_concept(d),solo=_bench(d),pages=blind,output=str(packet.resolve()),sizes=d["sizes"],sample=d["sample"])
         proc=subprocess.run(["node","-"],input=("const request="+json.dumps(config)+";\n"+data["studio_capture"]).encode(),
                             capture_output=True)
         _need(proc.returncode==0,proc.stderr.decode("utf-8","replace")[:1300])
@@ -712,16 +924,20 @@ def _board(args,d,data):
                   "После restart остались прежние кадры")
         brief={k:d[k] for k in ("brief","audience","goal","sample","sizes","material","emotion")}
         brief["intent"]={k:{field:r[field] for field in ("typeSample","colorSource","artRole")}
-                         for k,r in zip("ABC",d["routes"])}
+                         for k,r in zip("ABC",routes)}
         if _bench(d):
             brief.update(sources=d["sources"],fontTrials=d["fontTrials"])
-            for k,route in zip("ABC",d["routes"]):
+            for k,route in zip("ABC",routes):
                 brief["intent"][k].update({name:route[name] for name in ("hierarchy","family","paletteRole","medium")})
         if _concept(d):
-            for k,route in zip("ABC",d["routes"]):
+            for k,route in zip("ABC",routes):
                 brief["intent"][k].update(idea=route["idea"],substitute=route["substitute"])
         if _concept(d):
-            brief["standard"]="5.5"
+            brief["standard"]="6.0" if _six(d) else "5.5"
+        if _six(d):
+            brief.update(flow=d["flow"],preliminary=_provisional(d))
+            for k,route in zip("ABC",routes):
+                brief["intent"][k]["method"]=route["method"]
         if carry:
             brief["iteration"]=carry
         _save(packet/"brief.json",brief)
@@ -730,29 +946,31 @@ def _board(args,d,data):
         _save(stage/"record.json",dict(id=ticket,files=files))
         _save(packet/"feedback.json",dict(id=ticket,kind="independent",reviewer="",verdict="",choice="",
              evidence=[],findings={k:dict(type="",color="",art="",ux="") for k in "ABC"},
-             common="",reason="",keep="",change=""))
+             common="",reason="",keep="",change="",**({"alternative":""} if _six(d) else {})))
         if _bench(d):
             concept=dict(identity="",loss="",argument="",viewports={size:dict(first="",second="",risk="") for size in d["sizes"]}) if _concept(d) else {}
             if _concept(d):
+                if _six(d):
+                    concept.update(scenarioEvidence=[],firstAction="",hierarchyProof="")
                 concept["interaction"]=dict(level="",reference="",action="",response="",returnPath="",motion="",weakness="")
             _save(packet/"benchmark.json",dict(id=ticket,kind="independent",reviewer="",
                 candidates={k:dict(evidence=[],comparisons=[dict(work=r["work"],difference="") for r in d["sources"]],
                     composition="",type="",color="",art="",ux="",decision="",reason="",**concept) for k in "ABC"}))
         stage.rename(out)
     return dict(id=ticket,folder=str(out/"critic"),next="benchmark" if _bench(d) else "judge",
-                patterns=[] if _bench(d) else report["patterns"],errors=report["errors"])
+                preliminary=_provisional(d),patterns=[] if _bench(d) else report["patterns"],errors=report["errors"])
 
 
 def _benchmark(root,form,save=True):
     folder=_current_board(root)
     record=_board_record(folder)
     d=_read(folder/"direction.json")
-    _need(_bench(d) and form.get("id")==record["id"],"Нужна форма этой доски формата /4 или /5")
+    _need(_bench(d) and form.get("id")==record["id"],"Нужна форма этой доски формата /4–6")
     _fields(form,"reviewer kind")
     _need(form["kind"] in ("independent","self"),"Проверь вид ревью")
     _need(form["kind"]=="self" or _identity(form["reviewer"])!=_identity(d["author"]),"Отметь самопроверку")
     states=_read(folder/"critic/report.json")["states"]
-    strict=_read(folder/"critic/brief.json").get("standard")=="5.5"
+    strict=_read(folder/"critic/brief.json").get("standard") in ("5.5","6.0")
     items=form.get("candidates")
     _need(isinstance(items,dict) and set(items)==set("ABC"),"Проверь каждый эскиз")
     for k,item in items.items():
@@ -761,6 +979,14 @@ def _benchmark(root,form,save=True):
         if _concept(d):
             _check_concept(item,item["decision"])
             if strict and item["decision"]=="pass":
+                if _six(d):
+                    _fields(item,"firstAction hierarchyProof")
+                    runs=[s["flow"] for s in states if s["letter"]==k]
+                    _need(not any(v["errors"] for v in runs),"Есть ошибки сценария эскиза "+k)
+                    frames=[f["image"] for v in runs for f in v["frames"]]
+                    evidence=item.get("scenarioEvidence")
+                    _need(isinstance(evidence,list) and all(isinstance(v,str) for v in evidence)
+                          and sorted(evidence)==sorted(frames),"Сверь кадры сценария "+k)
                 interaction=item.get("interaction")
                 _fields(interaction,"level reference action response returnPath motion weakness")
                 _need(interaction["reference"] in [r["work"] for r in d["sources"]],"Выбери работу для сверки уровня")
@@ -821,6 +1047,12 @@ def _judge(root,feedback,save=True):
               "Оценки и выбор должен подписать один рецензент")
         _need(not outcome["restart"] or verdict=="restart","Все три отклонены, нужен restart")
         if verdict=="select":
+            direction=_read(folder/"direction.json")
+            if _six(direction):
+                _need(not _provisional(direction),"Только предварительная доска. Нужен проверенный аналог операции")
+                if len(outcome["eligible"])==1:
+                    _fields(feedback,"alternative")
+                    _need(_identity(feedback["alternative"])!=_identity(feedback["reason"]),"Сравни с ближайшей альтернативой")
             _need(kind=="independent" and choice in outcome["eligible"],"Нужен независимый допуск pass")
         if save:
             feedback["assessment"]=_hash(path)
@@ -834,8 +1066,11 @@ def _judge(root,feedback,save=True):
         _fields(feedback,"change")
     if save:
         _save(folder/"decision.json",feedback)
-    return dict(id=record["id"],stage=verdict,choice=choice,kind=kind,keep=feedback["keep"],
+    result=dict(id=record["id"],stage=verdict,choice=choice,kind=kind,keep=feedback["keep"],
                 change=feedback.get("change",""),designerApproval=None)
+    if verdict=="select" and _six(_read(folder/"direction.json")):
+        result["selectedFile"]=_read(folder/"direction.json")["routes"][_read(folder/"order.json")[choice]]["html"]
+    return result
 
 
 def _board_status(root):
@@ -853,12 +1088,15 @@ def _board_status(root):
 def _approved(root,d):
     board=_current_board(root)
     status=_board_status(root)
-    _need(status["stage"]=="select","Сначала заверши отбор направления. Для форматов /4 и /5 нужен независимый допуск")
+    _need(status["stage"]=="select","Сначала заверши отбор направления. Для форматов /4–6 нужен независимый допуск")
     _need(d==_read(board/"direction.json") and
           {k:v["sha"] for k,v in _sketches(root,d).items()}==_read(board/"sketches.json"),
           "После оценки изменились эскизы или задание. Сохрани одобренные исходники отдельно")
-    selected=d["routes"]["ABC".index(status["choice"])]
-    if _read(board/"critic/brief.json").get("standard")=="5.5":
+    index=_read(board/"order.json")[status["choice"]] if _six(d) else "ABC".index(status["choice"])
+    selected=d["routes"][index]
+    if _six(d):
+        d=dict(d,steps=selected.get("steps",d["steps"]))
+    if _read(board/"critic/brief.json").get("standard") in ("5.5","6.0"):
         d=dict(d,interaction=_read(board/"assessment.json")["candidates"][status["choice"]]["interaction"])
     return dict(d,selected=selected["name"],board=status["id"],decision=_hash(board/"decision.json"),
                 keep=status["keep"],reason=_read(board/"decision.json")["reason"])
@@ -873,6 +1111,11 @@ def studio_cli(argv, data):
     p.add_argument("--config",type=Path)
     p.add_argument("--sizes",nargs="+",default=["390x844","1440x900"])
     p.add_argument("--out",required=True,type=Path)
+    p=sub.add_parser("replay",help="Проверить действия и состояния в отдельном HTML")
+    p.add_argument("html",type=Path)
+    p.add_argument("scenario",type=Path)
+    p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--sizes",nargs="+",default=["1280x720","1440x900","1920x1080"])
     p=sub.add_parser("references")
     p.add_argument("--profile",choices=data["profiles"])
     p=sub.add_parser("taste")
@@ -906,6 +1149,12 @@ def studio_cli(argv, data):
     p.add_argument("--preview",action="store_true",help="Проверить слияние без изменения памяти")
     p.add_argument("--context",type=Path)
     args=parser.parse_args(argv)
+    if args.action=="replay":
+        result=_replay(args,data)
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+        if not result["passed"]:
+            raise SystemExit(2)
+        return
     if args.action=="preflight":
         result=_preflight(args,data)
         print(json.dumps(result,ensure_ascii=False,indent=2))
@@ -952,5 +1201,5 @@ def studio_cli(argv, data):
     else:
         d=_read(args.folder/"direction.json")
         analysis=_direction(d,data)
-        result=_render(args,d,data) if args.action=="render" else dict(valid=True,selected=d.get("selected"),analysis=analysis)
+        result=_render(args,d,data) if args.action=="render" else dict(valid=True,selected=d.get("selected"),analysis=analysis,preliminary=_provisional(d))
     print(json.dumps(result,ensure_ascii=False,indent=2))

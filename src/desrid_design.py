@@ -38,7 +38,7 @@ def resources():
     for item,(_,rule) in zip(catalog["acceptance"],rules):
         item["rule"]=rule
     catalog["studio_capture"] = "\n".join((here / file).read_text(encoding="utf-8")
-                                          for file in ("motion.cjs","vision.cjs","board.cjs","studio.cjs"))
+                                          for file in ("flow.cjs","motion.cjs","vision.cjs","board.cjs","studio.cjs"))
     probe = (here / "probe.js").read_text(encoding="utf-8")
     helpers = ""
     for part in ("layers", "spacing", "interaction"):

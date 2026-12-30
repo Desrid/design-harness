@@ -75,13 +75,15 @@ async function renderBoard(browser,request){
     }
     await strip.evaluate(e=>e.remove())
     if(facts.artCount){
-     await page.addStyleTag({content:'[data-art],[data-art] *{visibility:hidden!important}'})
+     const mask=await page.addStyleTag({content:'[data-art],[data-art] *{visibility:hidden!important}'})
      const withoutArt=await snapshot(stem+'-plain.png')
+     await mask.evaluate(e=>e.remove())
      if(visual)visual.artDelta=await pixelDifference(page,original,withoutArt)
     }
     if(stats.overflow>1||stats.broken)issue('Проверь ширину и загрузку изображений')
     if(!facts.samplePresent)issue('Контрольная строка не найдена в тексте')
-    report.states.push({letter,size,image,imageHash,actual,faces,visual,...facts,...stats})
+    const flow=src.steps?await captureFlow(page,src.steps,stem,snapshot):undefined
+    report.states.push({letter,size,image,imageHash,actual,faces,visual,flow,...facts,...stats})
    }finally{await page.close()}
   }
   const group=report.states.filter(s=>s.size===size)
@@ -149,6 +151,27 @@ async function renderBoard(browser,request){
     if(mode===3&&s.artCount)add(box,'small','Изменено пикселей при скрытии · '+v.artDelta+'%')
     for(const entry of v.contrast)if(entry.ratio!==null&&entry.ratio<entry.target)add(box,'small','Слабый контраст · '+entry.role+' · '+entry.ratio)
    }
+   if(mode===0&&s.flow?.frames.length){
+    const steps=add(box,'div','')
+    const info=add(box,'small','')
+    info.setAttribute('aria-live','polite')
+    const show=(btn,f)=>{
+     img.src=images[f.image]
+     img.alt=s.letter+' · '+btn.textContent
+     for(const b of steps.children)b.setAttribute('aria-pressed',String(b===btn))
+     info.textContent=f.cluster?'От поля до действия '+f.cluster.inputToApply+' px, до результата '+f.cluster.inputToEffect+' px':''
+     for(const c of f.checks||[])if(!c.pass)add(info,'p',c.check.selector+' · получено '+JSON.stringify(c.actual))
+    }
+    const first=add(steps,'button','Начало')
+    first.onclick=()=>show(first,s)
+    const names={draft:'Черновик',commit:'Сохранение',next:'Дальше',invalid:'Ошибка',undo:'Отмена',open:'Открытие',step:'Шаг'}
+    s.flow.frames.forEach((f,i)=>{
+     const btn=add(steps,'button',String(i+1)+' · '+(names[f.phase]||'Шаг'))
+     btn.onclick=()=>show(btn,f)
+    })
+    show(first,s)
+   }
+   for(const err of s.flow?.errors||[])add(box,'small',err)
    if(s.nested)add(box,'small','Вложенные рамки · '+s.nested)
   }
   const entries=report.patterns.filter(t=>t.size===size.value)

@@ -90,7 +90,9 @@ def verify():
         assert "getBoundingClientRect" in call(isolated, "measure")
         snap = {"viewport":[1280,600],"dpr":1,"boxes":{"button":{"top":20,"right":40,"centerY":30},"steps":{"left":52,"centerY":30}}}
         rows = json.loads(call(isolated, "cases", "--json"))
-        assert rows == src["decisions"]() and len(rows) == 25
+        assert rows == src["decisions"]() and len(rows) == 32
+        assert {"focus-after-filter","pending-time","shared-resource","edit-boundary",
+                "live-tokens","return-to-row","unit-step"} <= {r["id"] for r in rows}
         assert {r["origin"] for r in rows} == {"правка", "замер", "проект", "гипотеза", "выбор"}
         assert json.loads(call(isolated, "cases", "--origin", "правка", "--card", "spacing", "--json")) == [
             r for r in rows if r["origin"] == "правка" and r["card"] == "spacing"]
@@ -247,6 +249,7 @@ def verify():
     runpy.run_path(str(ROOT / "tests" / "benchmark.py"))["verify"]()
     runpy.run_path(str(ROOT / "tests" / "benchmark.py"))["verify"](modern=True)
     runpy.run_path(str(ROOT / "tests" / "acceptance.py"))["verify"]()
+    runpy.run_path(str(ROOT / "tests" / "six.py"))["verify"]()
     print("OK: routes, policies, catalog privacy, CSS2, portable build, links, both installers and recovery.")
 
 

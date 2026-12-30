@@ -95,7 +95,7 @@ async function traceMotion(browser,request,size,report){
    const step=idx+1,button=p.locator(action.selector)
    await button.scrollIntoViewIfNeeded()
    if(!action.motion){
-    await button.click()
+    await performStep(p,action)
     await p.clock.runFor(500)
     continue
    }
@@ -119,7 +119,7 @@ async function traceMotion(browser,request,size,report){
    await snap()
    const points=[]
    if(track)points.push({ms:0,...await p.evaluate(motionPoint,track)})
-   await button.click()
+   await performStep(p,action)
    let t=0
    const shots=Array.from({length:8},(_,i)=>Math.round(ms*(i+1)/8))
    const times=new Set(shots)

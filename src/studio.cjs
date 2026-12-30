@@ -74,6 +74,10 @@ async function fonts(session){
 }
 ;(async()=>{
  const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined})
+ if(request.replay){
+  try{await runReplay(b,request)}finally{await b.close()}
+  return
+ }
  if(request.preflight){
    try{fs.writeFileSync(path.join(request.output,'report.json'),JSON.stringify(await gateRun(b,request),null,2))}
    finally{await b.close()}
@@ -101,39 +105,24 @@ async function fonts(session){
     await openDelivery(p,request)
     let before
     for(const [step,action] of [null,...request.steps].entries()){
+     let checks=[],cluster=null
      if(action){
-      await p.locator(action.selector).click()
-      try{await p.waitForFunction(text=>{
-       const normalize=s=>s.toLowerCase().replace(/\s+/g,' ')
-       return normalize(document.body.innerText).includes(normalize(text))
-      },action.expect,{timeout:1500})}
-      catch{issue('Шаг '+step+' — проверь видимость «'+action.expect+'»')}
+      const fail=msg=>issue('Шаг '+step+' · '+msg)
+      try{
+       await performStep(p,action)
+       await p.waitForTimeout(300)
+       checks=await readStep(p,action,fail)
+       cluster=await measureTaskGroup(p,action.group,fail)
+      }catch(e){fail(e.message.split('\n')[0]);break}
      }
      await p.evaluate(async()=>{await document.fonts.ready})
-     await p.waitForTimeout(300)
+     if(!action)await p.waitForTimeout(300)
      const image=size+'-'+step+'.png'
      const shot=await p.screenshot({path:path.join(request.output,image),animations:'disabled'})
-     if(before&&before.equals(shot))issue('После действия кадр не изменился '+image)
+     if(before&&before.equals(shot)&&!(request.six&&action.checks.some(c=>c.focused===true)))issue('После действия кадр не изменился '+image)
      before=shot
      const state=await p.evaluate(inspect)
      if(state.overflow>0||state.broken)issue('Проверь ширину и изображения '+image)
-     const checks=[]
-     for(const check of action?.checks||[]){
-      const el=p.locator(check.selector)
-      const count=await el.count()
-      const ok=count===1&&await el.isVisible()
-      const actual={hidden:!ok}
-      if(ok)Object.assign(actual,await el.evaluate(e=>({
-       text:e.innerText??e.textContent,value:e.value,focused:document.activeElement===e,
-       pressed:e.hasAttribute('aria-pressed')?e.getAttribute('aria-pressed')==='true':null,
-       disabled:e.matches(':disabled')||e.getAttribute('aria-disabled')==='true'
-      })))
-      const normalize=x=>typeof x==='string'?x.trim().replace(/\s+/g,' '):x
-      const pass=count<=1&&(ok||check.hidden===true)&&Object.keys(check).every(k=>
-       k==='selector'||(k==='text'?normalize(actual.text).includes(normalize(check.text)):actual[k]===check[k]))
-      if(!pass)issue('Шаг '+step+' — проверь '+check.selector)
-      checks.push({check,count,pass,actual:Object.fromEntries(Object.keys(check).filter(k=>k!=='selector').map(k=>[k,actual[k]]))})
-     }
      if(request.concept)state.visual=await measureScreen(p,shot)
      if(request.gate){
        state.inventory=await inventory(p)
@@ -142,7 +131,7 @@ async function fonts(session){
            report.acceptance.blockers.push({size,image,rule,code,data})
        },request.gate)
      }
-     report.states.push({size,step,image,...state,checks,fonts:await fonts(session)})
+     report.states.push({size,step,image,...state,checks,cluster,phase:action?.phase,fonts:await fonts(session)})
      if(!step&&request.subject){
       const subject=p.locator(request.subject)
       const box=await subject.count()===1&&await subject.boundingBox()

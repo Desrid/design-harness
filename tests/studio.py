@@ -40,7 +40,7 @@ def verify(browser=False):
         studio("check","trial",ok=False)
         dest="trial/direction.json"
         d=load(dest)
-        assert d["schema"]=="desrid-direction/5" and len(d["routes"])==3
+        assert d["schema"]=="desrid-direction/6" and len(d["routes"])==3
         d["schema"]="desrid-direction/2"  # compatibility with the earlier two-route project
         d.update(author="Автор",audience="Студенты",goal="Выбор",emotion="Спокойствие",material="План урока",
                  typography="Гротеск",sample="Язык и речь",palette="Цвет бумаги",graphics="Фрагмент тетради",

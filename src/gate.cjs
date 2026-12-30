@@ -197,12 +197,14 @@ async function gateRun(browser,request) {
         row.transitions=[]
         for(const [i,step] of request.steps.entries()){
           const target=page.locator(step.selector)
-          await target.click({trial:true})
+          if(!step.action||step.action==='click')await target.click({trial:true})
+          else await target.scrollIntoViewIfNeeded()
           await ui_layers.settle(page,0)
           const watcher=await page.evaluateHandle(ui_layers.monitor,[])
           try{
-            await target.click()
+            await performStep(page,step)
             await ui_layers.settle(page,350)
+            if(request.six)await readStep(page,step,message=>problem('meaning','flow-check',{step:i+1,message}))
             const cycle=await watcher.evaluate(m=>m.snapshot(true))
             row.transitions.push({step:i+1,cycle})
             if(cycle.maxDelta>0.5)problem('stability','scroll-jump',{step:i+1,mode,cycle})
